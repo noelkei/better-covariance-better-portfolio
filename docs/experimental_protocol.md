@@ -50,8 +50,9 @@ Estimators and losses are defined in the [report](../reports/paper/main.pdf).
 Estimators: **S** sample (divisor n, centred); **LW** linear Ledoit–Wolf (2004)
 via scikit-learn; **SPEC** the project's correlation clipping baseline;
 **QIS** quadratic-inverse shrinkage (Ledoit and Wolf, 2022); **ORC** the
-rotation-equivariant oracle `U_S diag(u_i' Sigma u_i) U_S'` (simulation only,
-an upper bound for eigenvalue-shrinking estimators); **EW** equal weight.
+rotation-equivariant oracle `U_S diag(u_i' Sigma u_i) U_S'` (simulation only;
+Frobenius-optimal among estimators that keep the sample eigenvectors, not a
+bound on their decision loss or calibration); **EW** equal weight.
 No estimator is tuned on any study outcome.
 
 **SC** (amendment A3) is not a new estimator or portfolio: it keeps the S

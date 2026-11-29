@@ -48,10 +48,11 @@ criteria:
 - **Historical walk-forward studies**, monthly rebalancing, each evaluated
   once after the method, data and inference were fixed:
   - B1: 49 US industry portfolios, 1990–2024;
-  - B2: 198 US-listed exchange-traded products plus bitcoin and ether
-    (p = 200), 2018–2026;
+  - B2: 198 exchange-traded products listed in the US in November 2026
+    plus bitcoin and ether (p = 200), 2018–2026;
   - H: a holdout of B1 on the same industry file in 1928–1971, specified
-    after the B results and before any of its returns were analysed.
+    after the B results and before any return or portfolio statistic on
+    those years was computed.
 - **Inference.** Autocorrelation-robust fixed-b (EWC) t-tests with Holm
   adjustment within prespecified families, plus checks that repeat each test
   with a robust scale measure and without crisis periods. Measured by
@@ -62,7 +63,7 @@ criteria:
 
 - **Matrix accuracy and portfolio risk can disagree.** In a population built
   from the industry covariance, the Frobenius-loss and decision-loss
-  rankings of S, LW and QIS are nearly unrelated (mean Kendall τ ≤ 0.15). In
+  rankings of S, LW and QIS are only weakly related (mean Kendall τ ≤ 0.15). In
   a supplementary analysis with 63-day windows, choosing the estimator with
   the smallest Frobenius loss gives a true variance on average 0.80
   population GMV variances above the best of the four candidates in the same
@@ -70,14 +71,15 @@ criteria:
 - **The forecast risk of the selected portfolio is too low.** Even with
   oracle eigenvalues, the predicted variance is 54–90% of the true variance
   in that population; the shortfall is associated with the alignment of the
-  budget vector with the market factor. The exact correction SC is
-  calibrated under iid Gaussian returns, not under heavy tails.
+  budget vector with the market factor. Under iid Gaussian returns the mean
+  forecast of the exact correction SC equals the mean true variance; under
+  heavy tails it falls short.
 - **Industry data, 1990–2024: shrinkage helps slightly; long-only makes the
   estimators equivalent.** Without constraints, LW has about 6% lower
   variance than S (Holm p = 0.005); long-only, all estimators give about
   12.4% annual volatility against 17.7% for equal weights. All four tested
-  risk forecasts under-predict: realised variance is 1.3 to 2.5 times the
-  forecast.
+  risk forecasts under-predict: at n = 252, the realised second moment is 1.3
+  to 2.5 times the forecast.
 - **Holdout, 1928–1971: the under-prediction replicates**, including the
   part that iid Gaussian theory does not explain (ℓ = 0.373 for SC, Holm
   p = 0.003), although without the crisis years the interval includes zero.
@@ -87,8 +89,9 @@ criteria:
 - **Multi-asset data, 2018–2026: scale matters.** With variances that differ
   by a factor of about 24,000, LW, whose identity target is not
   scale-equivariant, has higher variance than QIS and SPEC, while its
-  standardised version does not; a known-truth simulation with the panel's
-  volatilities reproduces this mechanism. The calibration tests are
+  standardised version does not, the known caveat of an identity target on
+  assets of very different scales; a known-truth simulation with the
+  panel's volatilities is consistent with this mechanism. The calibration tests are
   dominated by March 2020 and are inconclusive.
 
 The contribution is a controlled comparison and synthesis under a stated

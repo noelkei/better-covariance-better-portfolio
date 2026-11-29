@@ -59,15 +59,15 @@ evaluated once after the method, data and inference were fixed: B1, 49 US
 industry portfolios, 1990--2024 (\BOneEvalMonths{} decisions); B2,
 \BTwoNEtp{} US-listed exchange-traded products plus bitcoin and ether
 (\BTwoP{} assets), 2018--2026; and H, a holdout on the same industry file in
-1928--1971, specified after the B results and before any of its returns were
-analysed.
+1928--1971, specified after the B results and before any return or
+portfolio statistic on those years was computed.
 \item \textbf{Inference:} autocorrelation-robust fixed-$b$ (EWC) $t$-tests
 with Holm adjustment within prespecified families, and checks that repeat
 each test with a robust scale measure and without crisis periods. Measured by
 resampling development data, the family-wise error is
 \FwerVarRescale\% (variance family) and \FwerRFive\% (calibration family) at
 a nominal 5\%, so borderline $p$-values are read with that in mind. Every
-number in the report is generated from run artifacts with recorded hashes.
+result number in the report is generated from run artifacts with recorded hashes.
 \end{itemize}
 
 \section{Findings}
@@ -75,7 +75,7 @@ number in the report is generated from run artifacts with recorded hashes.
 \item \textbf{A more accurate matrix need not give a better portfolio.} In
 identity and spiked populations the Frobenius loss ranks estimators well
 once $n\ge126$. In a population built from the 49 industry portfolios, the
-Frobenius and decision-loss rankings of S, LW and QIS are nearly unrelated
+Frobenius and decision-loss rankings of S, LW and QIS are only weakly related
 (mean Kendall $\tau\le\SupTauAFiveNoSpecMax$). In a supplementary analysis,
 choosing the estimator with the smallest Frobenius loss gives, at $n=63$, a
 true variance on average \RegFrobAFiveSixtyThree{} population GMV variances
@@ -89,7 +89,8 @@ variance is \ROrcAFiveMin--\ROrcAFiveMax{} of the true variance of its
 portfolio. This is associated with the alignment of the budget vector with
 the market eigenvector: in a rotated control that turns the budget vector
 away from it (and also changes the GMV problem) the under-prediction
-disappears. SC is calibrated under iid Gaussian returns but captures only
+disappears. Under iid Gaussian returns SC's mean forecast equals the mean true
+variance, but it captures only
 \RSCAFourSixtyThree--\RSCAFourFiveOhFour{} of the true variance under $t_5$
 returns.
 \item \textbf{Industry data, 1990--2024 (B1): shrinkage helps slightly,
@@ -100,7 +101,7 @@ volatility). Long-only, the tested contrasts are equivalent within a
 prespecified margin (\BOneVolCOneRange\% for all, against \BOneVolEw\% for
 equal weights). All four tested risk forecasts of the selected portfolio
 under-predict ($\ell$ from \BOneEllMin{} to \BOneEllMax{}, Holm-significant):
-realised variance is 1.3 to 2.5 times the forecast. A heavy-tailed simulation
+at $n=252$ the realised second moment is 1.3 to 2.5 times the forecast. A heavy-tailed simulation
 cell reproduces \BOneTfiveShareMin--\BOneTfiveShareMax\% of the shortfall.
 \item \textbf{Holdout, 1928--1971 (H): the under-prediction replicates.} It
 includes the part that iid Gaussian theory does not explain
@@ -113,7 +114,8 @@ shrinkage gain is not established: the test is too imprecise (standard error
 spans variances that differ by a factor of about 24{,}000. LW, whose identity
 target is not scale-equivariant, has higher variance than QIS and SPEC, while
 its standardised version has lower variance than both (unadjusted); a
-known-truth simulation with B2's volatilities reproduces this mechanism. The
+known-truth simulation with B2's volatilities is consistent with this
+mechanism. The
 sample covariance has the lowest unconstrained volatility (\BTwoVolSU\% a
 year against \BTwoVolLwU\% for LW), contrary to the iid-Gaussian expectation,
 but its realised variance is about \BTwoCalSU{} times its forecast. The
