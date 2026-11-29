@@ -1,0 +1,2795 @@
+{
+ "rules_sha256": "0541c443018ac51193c35d1606ec4e86ec28e1376c4415826ec16fa431cf6033",
+ "p": 200,
+ "universe": [
+  "SPY",
+  "IEF",
+  "VWO",
+  "LQD",
+  "VNQ",
+  "IAU",
+  "TIP",
+  "HYG",
+  "EMB",
+  "DBC",
+  "IJR",
+  "XLF",
+  "EWZ",
+  "MUB",
+  "USO",
+  "DBA",
+  "DBB",
+  "FXE",
+  "BTC",
+  "QQQ",
+  "SHY",
+  "VEA",
+  "VCSH",
+  "VTIP",
+  "BKLN",
+  "BNDX",
+  "GDX",
+  "FXI",
+  "SHM",
+  "UNG",
+  "CORN",
+  "ETH",
+  "TLT",
+  "VCIT",
+  "SLV",
+  "SJNK",
+  "PCY",
+  "XLE",
+  "EWJ",
+  "TFI",
+  "BSV",
+  "FXY",
+  "SHV",
+  "VCLT",
+  "CEF",
+  "STIP",
+  "HYS",
+  "EMLC",
+  "USCI",
+  "XLU",
+  "DXJ",
+  "HYD",
+  "PFF",
+  "FXB",
+  "RWX",
+  "STPZ",
+  "SHYG",
+  "BWX",
+  "XLI",
+  "EWW",
+  "VTEB",
+  "MBB",
+  "FXC",
+  "BIL",
+  "PPLT",
+  "TDTT",
+  "VWOB",
+  "EWY",
+  "ITM",
+  "FXA",
+  "GOVT",
+  "EZU",
+  "FLRN",
+  "VNQI",
+  "SRLN",
+  "IGOV",
+  "XLV",
+  "EWT",
+  "SUB",
+  "MINT",
+  "FXF",
+  "SCHO",
+  "TDTF",
+  "ANGL",
+  "LEMB",
+  "PZA",
+  "FLOT",
+  "VGSH",
+  "CORP",
+  "PALL",
+  "FTSL",
+  "EMHY",
+  "XLP",
+  "INDA",
+  "HYMB",
+  "CWB",
+  "GVI",
+  "ACWI",
+  "SLQD",
+  "REM",
+  "HYEM",
+  "USMV",
+  "XOP",
+  "MCHI",
+  "BAB",
+  "PGX",
+  "VGIT",
+  "IGHG",
+  "RWO",
+  "GLTR",
+  "WIP",
+  "EWH",
+  "CMF",
+  "VMBS",
+  "EMLP",
+  "EBND",
+  "XLY",
+  "EWU",
+  "FMB",
+  "NEAR",
+  "SCHR",
+  "HEDJ",
+  "IGF",
+  "IAGG",
+  "XBI",
+  "EWC",
+  "PWZ",
+  "PINC",
+  "AAXJ",
+  "AMZA",
+  "IBND",
+  "KRE",
+  "SCHZ",
+  "MLPA",
+  "PGHY",
+  "IBB",
+  "EWA",
+  "FPE",
+  "ELD",
+  "XLB",
+  "EWP",
+  "KBWY",
+  "DVY",
+  "SMH",
+  "EZA",
+  "FTSM",
+  "DBEF",
+  "VIG",
+  "XRT",
+  "EWI",
+  "BOND",
+  "XONE",
+  "OIH",
+  "EWL",
+  "GSY",
+  "EFAV",
+  "REZ",
+  "XME",
+  "VRP",
+  "NFRA",
+  "SDY",
+  "ASHR",
+  "LMBS",
+  "IWR",
+  "ITB",
+  "EIDO",
+  "PGF",
+  "MLPX",
+  "ISTB",
+  "WOOD",
+  "XHB",
+  "EWM",
+  "HDV",
+  "THD",
+  "IUSB",
+  "MTUM",
+  "IYT",
+  "ECH",
+  "PSK",
+  "VFH",
+  "PFXF",
+  "DBEU",
+  "ITA",
+  "EWS",
+  "AGZ",
+  "SCHD",
+  "FDN",
+  "TUR",
+  "FBND",
+  "EWD",
+  "SPFF",
+  "SPHD",
+  "EPHE",
+  "FLTR",
+  "EPOL",
+  "VPL",
+  "ACWV",
+  "IGV",
+  "EWN",
+  "EUFN"
+ ],
+ "universe_sha256": "6ecb5eec9f6a0adcb6c94365ee3f6812ba0133ce6b6fa144fab39f16587154e7",
+ "families": {
+  "equity_us_broad": 2,
+  "bond_treasury": 12,
+  "equity_region": 11,
+  "bond_corporate": 8,
+  "real_estate_infra": 14,
+  "precious_metals": 6,
+  "bond_inflation": 6,
+  "bond_high_yield": 8,
+  "bond_international": 16,
+  "broad_commodities": 2,
+  "equity_us_size_style": 10,
+  "equity_sector_theme": 25,
+  "equity_country": 28,
+  "bond_muni": 13,
+  "energy_commodities": 2,
+  "agriculture": 2,
+  "base_metals": 1,
+  "currencies": 6,
+  "crypto": 2,
+  "bond_other": 26
+ },
+ "validation_failed": {
+  "AMLP": [
+   "1 flagged days"
+  ],
+  "SPSB": [
+   "15 flagged days"
+  ],
+  "SPIB": [
+   "15 flagged days"
+  ],
+  "IFLN": [
+   "115 flagged days"
+  ],
+  "SPIP": [
+   "29 flagged days"
+  ],
+  "IGLB": [
+   "24 flagged days"
+  ],
+  "SPLB": [
+   "16 flagged days"
+  ],
+  "SPTM": [
+   "7 flagged days"
+  ],
+  "SPTI": [
+   "39 flagged days"
+  ],
+  "SPTL": [
+   "16 flagged days"
+  ],
+  "SPAB": [
+   "16 flagged days"
+  ]
+ },
+ "dropped_as_duplicates": {
+  "AGG": [
+   "IEF",
+   0.9515684152750197
+  ],
+  "IYR": [
+   "VNQ",
+   0.9847322441930704
+  ],
+  "GLD": [
+   "IAU",
+   0.9956896662636834
+  ],
+  "GSG": [
+   "DBC",
+   0.9589140278334563
+  ],
+  "IWM": [
+   "IJR",
+   0.9875076457216334
+  ],
+  "BND": [
+   "IEF",
+   0.9530940622470646
+  ],
+  "UUP": [
+   "FXE",
+   -0.9572092089426307
+  ],
+  "IVV": [
+   "SPY",
+   0.999203737039768
+  ],
+  "VSS": [
+   "VEA",
+   0.9542116049457149
+  ],
+  "SCHP": [
+   "TIP",
+   0.9639220603376032
+  ],
+  "PDBC": [
+   "DBC",
+   0.9857814941085621
+  ],
+  "MDY": [
+   "IJR",
+   0.9503284330810193
+  ],
+  "DBO": [
+   "USO",
+   0.9779843714862397
+  ],
+  "VOO": [
+   "SPY",
+   0.9993933269763035
+  ],
+  "EEM": [
+   "VWO",
+   0.9887920602468641
+  ],
+  "XLRE": [
+   "VNQ",
+   0.965118346761378
+  ],
+  "IWD": [
+   "SPY",
+   0.9591421720528046
+  ],
+  "BNO": [
+   "USO",
+   0.9541712951697612
+  ],
+  "VTI": [
+   "SPY",
+   0.9953334515389525
+  ],
+  "IEI": [
+   "IEF",
+   0.9646951091532113
+  ],
+  "EFA": [
+   "VEA",
+   0.9923912923272092
+  ],
+  "PHYS": [
+   "IAU",
+   0.9626088829885534
+  ],
+  "IJH": [
+   "IJR",
+   0.950434803269851
+  ],
+  "IWB": [
+   "SPY",
+   0.9982116917842359
+  ],
+  "IEMG": [
+   "VWO",
+   0.9898599174288575
+  ],
+  "SCHH": [
+   "VNQ",
+   0.9917728389280315
+  ],
+  "IWF": [
+   "SPY",
+   0.9669612124063295
+  ],
+  "DIA": [
+   "SPY",
+   0.9558958986090983
+  ],
+  "BIV": [
+   "IEF",
+   0.9625717124679243
+  ],
+  "OEF": [
+   "SPY",
+   0.9907362271126743
+  ],
+  "SGOL": [
+   "IAU",
+   0.959108900724586
+  ],
+  "IWN": [
+   "IJR",
+   0.978571097155742
+  ],
+  "ITOT": [
+   "SPY",
+   0.9940327408430052
+  ],
+  "IEFA": [
+   "VEA",
+   0.994122563799579
+  ],
+  "RWR": [
+   "VNQ",
+   0.9912957377086564
+  ],
+  "PSLV": [
+   "SLV",
+   0.9755029950506402
+  ],
+  "VTV": [
+   "SPY",
+   0.9697280488236572
+  ],
+  "GDXJ": [
+   "GDX",
+   0.9571570786590302
+  ],
+  "EWG": [
+   "EZU",
+   0.9634796071763408
+  ],
+  "SCHX": [
+   "SPY",
+   0.9985260633493652
+  ],
+  "VGK": [
+   "EZU",
+   0.9748002074263742
+  ],
+  "ICF": [
+   "VNQ",
+   0.9869231800482754
+  ],
+  "IWO": [
+   "IJR",
+   0.9549549039248849
+  ],
+  "SCHB": [
+   "SPY",
+   0.9945699487144952
+  ],
+  "SIVR": [
+   "SLV",
+   0.9982164701404629
+  ],
+  "IWV": [
+   "SPY",
+   0.9948782400424304
+  ],
+  "VEU": [
+   "VEA",
+   0.9880393322173607
+  ],
+  "VB": [
+   "IJR",
+   0.9685575755459312
+  ],
+  "XLK": [
+   "QQQ",
+   0.973485960202307
+  ],
+  "VV": [
+   "SPY",
+   0.9990567743584164
+  ],
+  "EDV": [
+   "TLT",
+   0.9897928415585621
+  ],
+  "FEZ": [
+   "EZU",
+   0.9926834078485874
+  ],
+  "VUG": [
+   "QQQ",
+   0.9658262324212824
+  ],
+  "ONEQ": [
+   "QQQ",
+   0.9733178459140825
+  ],
+  "IVW": [
+   "SPY",
+   0.9685859859736009
+  ],
+  "MGC": [
+   "SPY",
+   0.9959470787099101
+  ],
+  "VGLT": [
+   "TLT",
+   0.9820781392135204
+  ],
+  "IVE": [
+   "SPY",
+   0.9551458823784583
+  ],
+  "EPI": [
+   "INDA",
+   0.9742276827305043
+  ],
+  "IYY": [
+   "SPY",
+   0.9910217893946804
+  ],
+  "SCZ": [
+   "VEA",
+   0.9612023369177906
+  ],
+  "SPLV": [
+   "USMV",
+   0.9583961573076492
+  ],
+  "MLRG": [
+   "SPY",
+   0.9636761565651247
+  ],
+  "TLH": [
+   "IEF",
+   0.9763163644056948
+  ],
+  "SCHF": [
+   "VEA",
+   0.9962528324712123
+  ],
+  "IFGL": [
+   "RWX",
+   0.9619797659545022
+  ],
+  "VYM": [
+   "SPY",
+   0.9704957920013633
+  ],
+  "BLV": [
+   "TLT",
+   0.9630444022270563
+  ],
+  "VONE": [
+   "SPY",
+   0.9932482531987342
+  ],
+  "ZROZ": [
+   "TLT",
+   0.9871629674518422
+  ],
+  "VT": [
+   "ACWI",
+   0.9939686397597832
+  ],
+  "FREL": [
+   "VNQ",
+   0.9722303275620543
+  ],
+  "ILF": [
+   "EWZ",
+   0.960585319382326
+  ],
+  "REET": [
+   "RWO",
+   0.9649236339424704
+  ],
+  "RSP": [
+   "SPY",
+   0.9673865303876215
+  ],
+  "VO": [
+   "SPY",
+   0.9527786654213555
+  ],
+  "HEWJ": [
+   "DXJ",
+   0.9824594264674997
+  ],
+  "VXUS": [
+   "VEA",
+   0.9866651236379376
+  ],
+  "KBE": [
+   "KRE",
+   0.9928756365527843
+  ],
+  "EEMV": [
+   "VWO",
+   0.9566011734910517
+  ],
+  "FRI": [
+   "VNQ",
+   0.9932481290421493
+  ],
+  "HEFA": [
+   "DBEF",
+   0.9840879842530793
+  ],
+  "VBR": [
+   "IJR",
+   0.9691985341177952
+  ],
+  "SOXX": [
+   "SMH",
+   0.9821188834877932
+  ],
+  "EWQ": [
+   "EZU",
+   0.9840506748972435
+  ],
+  "IEV": [
+   "EZU",
+   0.9776189659965483
+  ],
+  "IWS": [
+   "IWR",
+   0.9790278918664378
+  ],
+  "ACWX": [
+   "VEA",
+   0.9857808312375563
+  ],
+  "VGT": [
+   "QQQ",
+   0.9733017320962944
+  ],
+  "IXUS": [
+   "VEA",
+   0.9832235887211612
+  ],
+  "HEZU": [
+   "HEDJ",
+   0.9857084300479786
+  ],
+  "IWP": [
+   "IWR",
+   0.9732694614451504
+  ],
+  "DBJP": [
+   "DXJ",
+   0.980099515967156
+  ],
+  "VOE": [
+   "IWR",
+   0.9807543923917675
+  ],
+  "EPP": [
+   "EWA",
+   0.9602663701580808
+  ],
+  "IDV": [
+   "VEA",
+   0.9552767056180356
+  ],
+  "SCHA": [
+   "IJR",
+   0.9818051317270321
+  ],
+  "IYF": [
+   "VFH",
+   0.9717961526964558
+  ],
+  "SCHE": [
+   "VWO",
+   0.9933039072157465
+  ],
+  "IYE": [
+   "XLE",
+   0.9958858497247904
+  ],
+  "EFV": [
+   "VEA",
+   0.9751801332227559
+  ],
+  "VXF": [
+   "IWR",
+   0.9658333067286989
+  ],
+  "VHT": [
+   "XLV",
+   0.9897276425822336
+  ],
+  "VBK": [
+   "IWR",
+   0.9501056083882709
+  ],
+  "IYW": [
+   "QQQ",
+   0.975355311030645
+  ],
+  "GXC": [
+   "MCHI",
+   0.992745677251088
+  ],
+  "IJK": [
+   "IWR",
+   0.9671340672525607
+  ],
+  "VDE": [
+   "XLE",
+   0.995116819151949
+  ],
+  "INDY": [
+   "INDA",
+   0.9736779663548133
+  ],
+  "EFG": [
+   "VEA",
+   0.9717579252684312
+  ],
+  "IJS": [
+   "IJR",
+   0.9885291119130164
+  ],
+  "DEM": [
+   "VWO",
+   0.9614230164782219
+  ],
+  "SCHG": [
+   "SPY",
+   0.9750944626243587
+  ],
+  "IEUR": [
+   "EZU",
+   0.9742749135777528
+  ],
+  "IJT": [
+   "IJR",
+   0.9888035048155592
+  ],
+  "VPU": [
+   "XLU",
+   0.9945243402039076
+  ],
+  "IMVP": [
+   "INDA",
+   0.9679753618901986
+  ],
+  "FNDF": [
+   "VEA",
+   0.9819000698469555
+  ],
+  "VDC": [
+   "XLP",
+   0.9935111528241918
+  ],
+  "FNDE": [
+   "VWO",
+   0.9588869141787819
+  ],
+  "NOBL": [
+   "VIG",
+   0.9591980043755091
+  ],
+  "CWI": [
+   "VEA",
+   0.9828191454713935
+  ],
+  "FVD": [
+   "SDY",
+   0.9570836441594538
+  ],
+  "QUAL": [
+   "SPY",
+   0.9766928989433649
+  ],
+  "SCHC": [
+   "VEA",
+   0.9565559037923843
+  ],
+  "IUSG": [
+   "SPY",
+   0.9721133455661277
+  ],
+  "VIS": [
+   "XLI",
+   0.991608570163063
+  ],
+  "DFJ": [
+   "SCJ",
+   0.9580837788639031
+  ],
+  "DGS": [
+   "VWO",
+   0.9537106419792238
+  ],
+  "SCHV": [
+   "SPY",
+   0.9777266598320301
+  ],
+  "DLS": [
+   "VEA",
+   0.9523586293124998
+  ],
+  "IYG": [
+   "VFH",
+   0.9829446818715062
+  ],
+  "VOT": [
+   "IWR",
+   0.9700253869721533
+  ],
+  "IYH": [
+   "XLV",
+   0.9940275675046747
+  ],
+  "JPIN": [
+   "VEA",
+   0.9735353045904649
+  ],
+  "DGRO": [
+   "SPY",
+   0.9780202855652791
+  ],
+  "QTEC": [
+   "SMH",
+   0.9508401001966579
+  ],
+  "PRF": [
+   "IUSV",
+   0.9881619855940861
+  ],
+  "KBWB": [
+   "VFH",
+   0.9696698293168228
+  ],
+  "FNDC": [
+   "VEA",
+   0.961062487805388
+  ],
+  "SCHM": [
+   "IWR",
+   0.9881774818532114
+  ],
+  "XES": [
+   "OIH",
+   0.9810163520263483
+  ],
+  "VYMI": [
+   "VEA",
+   0.9756205764968097
+  ],
+  "MGK": [
+   "QQQ",
+   0.9697568095768435
+  ],
+  "FEP": [
+   "DFE",
+   0.9561941560640559
+  ],
+  "VAW": [
+   "XLB",
+   0.9868683715827111
+  ],
+  "VLUE": [
+   "IUSV",
+   0.9593719520080283
+  ],
+  "FNDX": [
+   "IUSV",
+   0.9817695322328949
+  ],
+  "VCR": [
+   "XLY",
+   0.991719781284344
+  ],
+  "SPDW": [
+   "VEA",
+   0.9823753298532727
+  ],
+  "DON": [
+   "IWR",
+   0.9649753535134746
+  ],
+  "IDU": [
+   "XLU",
+   0.9955693363104584
+  ],
+  "PXH": [
+   "VWO",
+   0.9553807677199441
+  ],
+  "IYM": [
+   "XLB",
+   0.9838063761146811
+  ],
+  "FTEC": [
+   "QQQ",
+   0.9730957735174034
+  ],
+  "FDT": [
+   "VEA",
+   0.9515883792788341
+  ],
+  "IPAC": [
+   "VPL",
+   0.9721821674858855
+  ],
+  "FNDA": [
+   "IJJ",
+   0.9774866105793525
+  ],
+  "GEM": [
+   "VWO",
+   0.9782940765932734
+  ],
+  "VTWO": [
+   "IJR",
+   0.986104567929204
+  ],
+  "FNCL": [
+   "VFH",
+   0.9974926343107526
+  ],
+  "FDL": [
+   "HDV",
+   0.9659261154535915
+  ],
+  "XAR": [
+   "ITA",
+   0.9699023638506322
+  ],
+  "GSLC": [
+   "SPY",
+   0.9893514733195289
+  ],
+  "IAT": [
+   "KRE",
+   0.9843707538177516
+  ],
+  "AIA": [
+   "AAXJ",
+   0.9671831865112451
+  ],
+  "DES": [
+   "IJR",
+   0.9592345344178038
+  ],
+  "FXN": [
+   "XOP",
+   0.9644131626699554
+  ],
+  "IQDF": [
+   "VEA",
+   0.9696303800722058
+  ],
+  "VOOG": [
+   "SPY",
+   0.9661122457784304
+  ],
+  "RPV": [
+   "IUSV",
+   0.9562376051686959
+  ],
+  "IYJ": [
+   "XLI",
+   0.983896017961568
+  ],
+  "PXF": [
+   "VEA",
+   0.9771696826634038
+  ],
+  "DGRW": [
+   "SPY",
+   0.9710274529973
+  ],
+  "FCG": [
+   "XOP",
+   0.9712150811080197
+  ],
+  "DWM": [
+   "VEA",
+   0.9824699456130674
+  ],
+  "SLYV": [
+   "IJR",
+   0.9826742395857061
+  ],
+  "FEX": [
+   "IWR",
+   0.9821639363943202
+  ],
+  "IXC": [
+   "XLE",
+   0.9655619572003415
+  ],
+  "SLYG": [
+   "IJR",
+   0.984494699292782
+  ],
+  "IGE": [
+   "XLE",
+   0.974682289117541
+  ],
+  "IOO": [
+   "ACWI",
+   0.9714130899778495
+  ],
+  "RING": [
+   "GDX",
+   0.9826474362642674
+  ],
+  "GSIE": [
+   "VEA",
+   0.9783548080247916
+  ],
+  "VONG": [
+   "RPG",
+   0.9688782849026929
+  ],
+  "BBH": [
+   "IBB",
+   0.9730962449115726
+  ],
+  "GMF": [
+   "AAXJ",
+   0.9700396400464927
+  ],
+  "SPHQ": [
+   "VIG",
+   0.9603303950714368
+  ],
+  "IEO": [
+   "XOP",
+   0.9786946150057896
+  ],
+  "MGV": [
+   "IUSV",
+   0.9759003989953354
+  ],
+  "FXL": [
+   "RSPT",
+   0.9613617243813085
+  ],
+  "URTH": [
+   "ACWI",
+   0.9749903168909079
+  ],
+  "DLN": [
+   "SPY",
+   0.9742954593568676
+  ],
+  "FHLC": [
+   "XLV",
+   0.9882233833174321
+  ],
+  "TLTD": [
+   "VEA",
+   0.9635071602553424
+  ],
+  "SPYG": [
+   "SPY",
+   0.9639368516567417
+  ],
+  "PRFZ": [
+   "IJR",
+   0.9805823443684857
+  ],
+  "GNR": [
+   "GUNR",
+   0.9791374012348092
+  ],
+  "VONV": [
+   "IUSV",
+   0.9921592972165595
+  ],
+  "VIOO": [
+   "IJR",
+   0.9959799413537822
+  ],
+  "PPA": [
+   "ITA",
+   0.9752409272846777
+  ],
+  "IWC": [
+   "IJR",
+   0.9533045833050925
+  ],
+  "IXJ": [
+   "XLV",
+   0.9607586720073222
+  ],
+  "DOL": [
+   "VEA",
+   0.9757813758116314
+  ],
+  "PWV": [
+   "IUSV",
+   0.9502759865253311
+  ],
+  "IYC": [
+   "XLY",
+   0.9727204677390715
+  ],
+  "BKF": [
+   "VWO",
+   0.9549604919998976
+  ],
+  "FTA": [
+   "IUSV",
+   0.9508618895173101
+  ],
+  "DSI": [
+   "SPY",
+   0.9861243206501772
+  ],
+  "IXN": [
+   "QQQ",
+   0.9609964999820352
+  ],
+  "QDF": [
+   "IUSV",
+   0.9619894600866231
+  ],
+  "FENY": [
+   "XLE",
+   0.99415278667819
+  ],
+  "IGM": [
+   "QQQ",
+   0.9762838281709216
+  ],
+  "IWY": [
+   "QQQ",
+   0.9671214881712358
+  ],
+  "MDYG": [
+   "IWR",
+   0.9567218001634971
+  ],
+  "IVOO": [
+   "IJJ",
+   0.9839157452763503
+  ],
+  "DHS": [
+   "HDV",
+   0.9634106584009017
+  ],
+  "FTC": [
+   "RPG",
+   0.9622758639385467
+  ],
+  "MDYV": [
+   "IJJ",
+   0.9871243946214652
+  ],
+  "VOOV": [
+   "IUSV",
+   0.9893139851825017
+  ],
+  "PSI": [
+   "SMH",
+   0.9532294841058863
+  ],
+  "EZM": [
+   "IJJ",
+   0.9675854221730487
+  ],
+  "FNX": [
+   "IJJ",
+   0.9670370248838269
+  ],
+  "CFO": [
+   "IWR",
+   0.9739846046104516
+  ],
+  "XLG": [
+   "SPY",
+   0.9724709269698797
+  ],
+  "FIDU": [
+   "XLI",
+   0.9852875268808857
+  ],
+  "QQEW": [
+   "RPG",
+   0.9505354579100224
+  ],
+  "IHE": [
+   "XPH",
+   0.9540718852950747
+  ],
+  "FYX": [
+   "IJR",
+   0.9842798989314523
+  ],
+  "IMCB": [
+   "IWR",
+   0.9731223525335264
+  ],
+  "ILCG": [
+   "QQQ",
+   0.9574400631775002
+  ],
+  "CDC": [
+   "DVY",
+   0.9511313288205936
+  ],
+  "QABA": [
+   "KRE",
+   0.9656309061812881
+  ],
+  "OUSA": [
+   "SCHD",
+   0.962892141959995
+  ],
+  "FUTY": [
+   "XLU",
+   0.9924054998503464
+  ],
+  "IVOG": [
+   "IWR",
+   0.9625072462338445
+  ],
+  "FDIS": [
+   "XLY",
+   0.9872469518614534
+  ],
+  "IVOV": [
+   "IJJ",
+   0.993580582218925
+  ],
+  "IEZ": [
+   "OIH",
+   0.9931938416184727
+  ],
+  "FSTA": [
+   "XLP",
+   0.981855273134451
+  ],
+  "FMAT": [
+   "XLB",
+   0.9821642453517788
+  ],
+  "SUSA": [
+   "SPY",
+   0.9624693346909875
+  ],
+  "SPYV": [
+   "IUSV",
+   0.9809307318754816
+  ],
+  "RSPG": [
+   "XLE",
+   0.9653611521935224
+  ],
+  "TILT": [
+   "IWR",
+   0.9504157540916246
+  ],
+  "CFA": [
+   "IWR",
+   0.9712818247552388
+  ],
+  "EQAL": [
+   "IWR",
+   0.9671679734092394
+  ],
+  "EES": [
+   "IJR",
+   0.9621624654429238
+  ],
+  "FVC": [
+   "FV",
+   0.9869497616209701
+  ],
+  "VIOG": [
+   "IJR",
+   0.9696297906518658
+  ],
+  "RSPN": [
+   "XLI",
+   0.9602120229726447
+  ],
+  "SBIO": [
+   "XBI",
+   0.9501808556860911
+  ]
+ },
+ "stage1_excluded_counts": {
+  "coverage": 69,
+  "liquidity": 420
+ },
+ "stage1_excluded": {
+  "AAAP": "coverage: 2100 missing, 0 extra sessions",
+  "AIQ": "coverage: 493 missing, 0 extra sessions",
+  "ARIA": "coverage: 2381 missing, 0 extra sessions",
+  "AT": "coverage: 1338 missing, 0 extra sessions",
+  "AV": "coverage: 2352 missing, 0 extra sessions",
+  "BCOM": "coverage: 1524 missing, 0 extra sessions",
+  "BCOR": "coverage: 566 missing, 0 extra sessions",
+  "BREW": "coverage: 1405 missing, 0 extra sessions",
+  "CAPE": "coverage: 1472 missing, 0 extra sessions",
+  "CLUB": "coverage: 1409 missing, 0 extra sessions",
+  "COOL": "coverage: 535 missing, 0 extra sessions",
+  "DIVI": "coverage: 2 missing, 0 extra sessions",
+  "DIVY": "coverage: 1155 missing, 0 extra sessions",
+  "DRAM": "coverage: 2204 missing, 0 extra sessions",
+  "ECON": "coverage: 98 missing, 0 extra sessions",
+  "EGLE": "coverage: 256 missing, 0 extra sessions",
+  "EMAG": "coverage: 1258 missing, 0 extra sessions",
+  "EMES": "coverage: 1497 missing, 0 extra sessions",
+  "EYES": "coverage: 922 missing, 0 extra sessions",
+  "FID": "coverage: 1 missing, 0 extra sessions",
+  "FLAG": "coverage: 399 missing, 0 extra sessions",
+  "FLRT": "coverage: 1360 missing, 0 extra sessions",
+  "FPXI": "coverage: 651 missing, 0 extra sessions",
+  "FTCS": "coverage: 198 missing, 0 extra sessions",
+  "GEQ": "coverage: 2318 missing, 0 extra sessions",
+  "GGOV": "coverage: 1960 missing, 0 extra sessions",
+  "GK": "coverage: 1281 missing, 0 extra sessions",
+  "HACK": "coverage: 18 missing, 0 extra sessions",
+  "HAUZ": "coverage: 1 missing, 0 extra sessions",
+  "HH": "coverage: 2378 missing, 0 extra sessions",
+  "HLTH": "coverage: 1869 missing, 0 extra sessions",
+  "HYB": "coverage: 182 missing, 0 extra sessions",
+  "INCO": "coverage: 98 missing, 0 extra sessions",
+  "IND": "coverage: 2335 missing, 0 extra sessions",
+  "JNK": "coverage: 736 missing, 0 extra sessions",
+  "KTEC": "coverage: 1264 missing, 0 extra sessions",
+  "MFLX": "coverage: 84 missing, 0 extra sessions",
+  "MHY": "coverage: 2276 missing, 0 extra sessions",
+  "MLPI": "coverage: 1272 missing, 0 extra sessions",
+  "MN": "coverage: 989 missing, 0 extra sessions",
+  "NFTY": "coverage: 1 missing, 0 extra sessions",
+  "NYNY": "coverage: 1623 missing, 0 extra sessions",
+  "PCI": "coverage: 911 missing, 0 extra sessions",
+  "PCLN": "coverage: 1920 missing, 0 extra sessions",
+  "RDIV": "coverage: 751 missing, 0 extra sessions",
+  "RISE": "coverage: 1373 missing, 0 extra sessions",
+  "RWJ": "coverage: 751 missing, 0 extra sessions",
+  "RWK": "coverage: 751 missing, 0 extra sessions",
+  "RWL": "coverage: 751 missing, 0 extra sessions",
+  "SBND": "coverage: 1336 missing, 0 extra sessions",
+  "SCIN": "coverage: 1847 missing, 0 extra sessions",
+  "SDG": "coverage: 1 missing, 0 extra sessions",
+  "SEA": "coverage: 1420 missing, 0 extra sessions",
+  "SEMG": "coverage: 1366 missing, 0 extra sessions",
+  "SEMI": "coverage: 1468 missing, 0 extra sessions",
+  "SIFI": "coverage: 1333 missing, 0 extra sessions",
+  "SIX": "coverage: 586 missing, 0 extra sessions",
+  "SMCP": "coverage: 346 missing, 0 extra sessions",
+  "SPLS": "coverage: 2097 missing, 0 extra sessions",
+  "TIER": "coverage: 1515 missing, 0 extra sessions",
+  "TIME": "coverage: 1426 missing, 0 extra sessions",
+  "TINY": "coverage: 1362 missing, 0 extra sessions",
+  "TPYP": "coverage: 202 missing, 0 extra sessions",
+  "TRIL": "coverage: 969 missing, 0 extra sessions",
+  "USMD": "coverage: 2349 missing, 0 extra sessions",
+  "WBIE": "coverage: 1360 missing, 0 extra sessions",
+  "WR": "coverage: 1990 missing, 0 extra sessions",
+  "XCEM": "coverage: 98 missing, 0 extra sessions",
+  "XMHQ": "coverage: 1 missing, 0 extra sessions",
+  "AADR": "liquidity: median dollar volume 752147",
+  "AFK": "liquidity: median dollar volume 181252",
+  "AGGM": "liquidity: median dollar volume 451381",
+  "AGGY": "liquidity: median dollar volume 911873",
+  "AGNG": "liquidity: median dollar volume 10743",
+  "AGZD": "liquidity: median dollar volume 101656",
+  "AIRR": "liquidity: median dollar volume 635878",
+  "AIVC": "liquidity: median dollar volume 176088",
+  "AIVI": "liquidity: median dollar volume 527842",
+  "ARKG": "liquidity: median dollar volume 221911",
+  "ARKQ": "liquidity: median dollar volume 512928",
+  "ARKW": "liquidity: median dollar volume 972499",
+  "ASEA": "liquidity: median dollar volume 36293",
+  "ASHS": "liquidity: median dollar volume 246960",
+  "BBC": "liquidity: median dollar volume 249756",
+  "BBLU": "liquidity: median dollar volume 0",
+  "BBP": "liquidity: median dollar volume 193305",
+  "BFOR": "liquidity: median dollar volume 339715",
+  "BIZD": "liquidity: median dollar volume 797027",
+  "BMVP": "liquidity: median dollar volume 142701",
+  "BRAZ": "liquidity: median dollar volume 1954",
+  "BRF": "liquidity: median dollar volume 756966",
+  "BWZ": "liquidity: median dollar volume 624658",
+  "BYLD": "liquidity: median dollar volume 114199",
+  "CANE": "liquidity: median dollar volume 107182",
+  "CARZ": "liquidity: median dollar volume 100946",
+  "CAS": "liquidity: median dollar volume 0",
+  "CATH": "liquidity: median dollar volume 120400",
+  "CBON": "liquidity: median dollar volume 11294",
+  "CDL": "liquidity: median dollar volume 479481",
+  "CEMB": "liquidity: median dollar volume 278679",
+  "CEW": "liquidity: median dollar volume 84851",
+  "CHIQ": "liquidity: median dollar volume 439301",
+  "CMBS": "liquidity: median dollar volume 975074",
+  "CNXT": "liquidity: median dollar volume 258299",
+  "COLO": "liquidity: median dollar volume 966198",
+  "COMT": "liquidity: median dollar volume 849249",
+  "COPX": "liquidity: median dollar volume 806617",
+  "CPER": "liquidity: median dollar volume 49448",
+  "CRAK": "liquidity: median dollar volume 52329",
+  "CRBN": "liquidity: median dollar volume 858553",
+  "CSB": "liquidity: median dollar volume 113990",
+  "CSD": "liquidity: median dollar volume 471771",
+  "CUT": "liquidity: median dollar volume 458104",
+  "CXSE": "liquidity: median dollar volume 187012",
+  "CZA": "liquidity: median dollar volume 526420",
+  "DAX": "liquidity: median dollar volume 103512",
+  "DBAW": "liquidity: median dollar volume 247161",
+  "DBE": "liquidity: median dollar volume 997341",
+  "DBEM": "liquidity: median dollar volume 477778",
+  "DBEZ": "liquidity: median dollar volume 246288",
+  "DBP": "liquidity: median dollar volume 756406",
+  "DDIV": "liquidity: median dollar volume 108830",
+  "DDLS": "liquidity: median dollar volume 13996",
+  "DDWM": "liquidity: median dollar volume 754725",
+  "DEEF": "liquidity: median dollar volume 40318",
+  "DEEP": "liquidity: median dollar volume 151990",
+  "DEUS": "liquidity: median dollar volume 373079",
+  "DEW": "liquidity: median dollar volume 212274",
+  "DGRE": "liquidity: median dollar volume 246948",
+  "DGRS": "liquidity: median dollar volume 358719",
+  "DGT": "liquidity: median dollar volume 76632",
+  "DIM": "liquidity: median dollar volume 630826",
+  "DJD": "liquidity: median dollar volume 57587",
+  "DNL": "liquidity: median dollar volume 166414",
+  "DTD": "liquidity: median dollar volume 971309",
+  "DTH": "liquidity: median dollar volume 741409",
+  "DTRE": "liquidity: median dollar volume 156773",
+  "DVYA": "liquidity: median dollar volume 251627",
+  "DWAS": "liquidity: median dollar volume 854557",
+  "EAGL": "liquidity: median dollar volume 995",
+  "ECNS": "liquidity: median dollar volume 125048",
+  "EDEN": "liquidity: median dollar volume 733831",
+  "EDGE": "liquidity: median dollar volume 617332",
+  "EDOG": "liquidity: median dollar volume 210144",
+  "EEMO": "liquidity: median dollar volume 251658",
+  "EFAD": "liquidity: median dollar volume 475562",
+  "EFFE": "liquidity: median dollar volume 0",
+  "EFNL": "liquidity: median dollar volume 322535",
+  "EIRL": "liquidity: median dollar volume 457425",
+  "EIS": "liquidity: median dollar volume 471846",
+  "EMC": "liquidity: median dollar volume 0",
+  "EMCB": "liquidity: median dollar volume 253673",
+  "EMDV": "liquidity: median dollar volume 59546",
+  "EMGF": "liquidity: median dollar volume 268037",
+  "EMIF": "liquidity: median dollar volume 113717",
+  "ENFR": "liquidity: median dollar volume 176646",
+  "ENOR": "liquidity: median dollar volume 269654",
+  "EPRF": "liquidity: median dollar volume 75048",
+  "EPS": "liquidity: median dollar volume 262765",
+  "EQL": "liquidity: median dollar volume 266765",
+  "EQLT": "liquidity: median dollar volume 26694",
+  "EQWL": "liquidity: median dollar volume 115657",
+  "ERTH": "liquidity: median dollar volume 211920",
+  "ETHO": "liquidity: median dollar volume 64389",
+  "EUDG": "liquidity: median dollar volume 74714",
+  "EUDV": "liquidity: median dollar volume 48898",
+  "EUHY": "liquidity: median dollar volume 372558",
+  "EUSA": "liquidity: median dollar volume 354070",
+  "EVX": "liquidity: median dollar volume 18030",
+  "EWUS": "liquidity: median dollar volume 68316",
+  "EWZS": "liquidity: median dollar volume 546946",
+  "EXI": "liquidity: median dollar volume 813568",
+  "EYEG": "liquidity: median dollar volume 170498",
+  "FAB": "liquidity: median dollar volume 222922",
+  "FAD": "liquidity: median dollar volume 287241",
+  "FAN": "liquidity: median dollar volume 421720",
+  "FBDC": "liquidity: median dollar volume 277088",
+  "FCA": "liquidity: median dollar volume 14361",
+  "FCOM": "liquidity: median dollar volume 956594",
+  "FCOR": "liquidity: median dollar volume 371939",
+  "FCVT": "liquidity: median dollar volume 227212",
+  "FDIQ": "liquidity: median dollar volume 655090",
+  "FDIV": "liquidity: median dollar volume 383407",
+  "FDM": "liquidity: median dollar volume 374927",
+  "FDTS": "liquidity: median dollar volume 10802",
+  "FEMB": "liquidity: median dollar volume 212025",
+  "FEUZ": "liquidity: median dollar volume 95210",
+  "FFTY": "liquidity: median dollar volume 541075",
+  "FGM": "liquidity: median dollar volume 337615",
+  "FIW": "liquidity: median dollar volume 790482",
+  "FJP": "liquidity: median dollar volume 544944",
+  "FKU": "liquidity: median dollar volume 134935",
+  "FLN": "liquidity: median dollar volume 259814",
+  "FLTB": "liquidity: median dollar volume 655010",
+  "FNDB": "liquidity: median dollar volume 660725",
+  "FNK": "liquidity: median dollar volume 201583",
+  "FNY": "liquidity: median dollar volume 411096",
+  "FPA": "liquidity: median dollar volume 141724",
+  "FSZ": "liquidity: median dollar volume 309003",
+  "FTAG": "liquidity: median dollar volume 13391",
+  "FTDS": "liquidity: median dollar volume 23810",
+  "FTRI": "liquidity: median dollar volume 16263",
+  "FTSD": "liquidity: median dollar volume 321782",
+  "FYC": "liquidity: median dollar volume 596656",
+  "FYLD": "liquidity: median dollar volume 70155",
+  "FYT": "liquidity: median dollar volume 361351",
+  "GAMR": "liquidity: median dollar volume 300748",
+  "GCOW": "liquidity: median dollar volume 461675",
+  "GENZ": "liquidity: median dollar volume 159138",
+  "GGME": "liquidity: median dollar volume 284130",
+  "GHYG": "liquidity: median dollar volume 784999",
+  "GII": "liquidity: median dollar volume 447892",
+  "GLOF": "liquidity: median dollar volume 41361",
+  "GLOW": "liquidity: median dollar volume 16893",
+  "GMOM": "liquidity: median dollar volume 264686",
+  "GNMA": "liquidity: median dollar volume 772116",
+  "GOEX": "liquidity: median dollar volume 337350",
+  "GOVI": "liquidity: median dollar volume 555141",
+  "GQRE": "liquidity: median dollar volume 451018",
+  "GRID": "liquidity: median dollar volume 122516",
+  "GRPM": "liquidity: median dollar volume 268649",
+  "GSC": "liquidity: median dollar volume 4740",
+  "GSEU": "liquidity: median dollar volume 62636",
+  "GSJY": "liquidity: median dollar volume 26677",
+  "GTIP": "liquidity: median dollar volume 0",
+  "GTO": "liquidity: median dollar volume 281895",
+  "GURU": "liquidity: median dollar volume 192597",
+  "GVAL": "liquidity: median dollar volume 490943",
+  "GYLD": "liquidity: median dollar volume 350900",
+  "HAP": "liquidity: median dollar volume 220602",
+  "HAWX": "liquidity: median dollar volume 134614",
+  "HDEF": "liquidity: median dollar volume 0",
+  "HEEM": "liquidity: median dollar volume 746560",
+  "HERO": "liquidity: median dollar volume 0",
+  "HFXI": "liquidity: median dollar volume 341527",
+  "HISF": "liquidity: median dollar volume 383407",
+  "HSCZ": "liquidity: median dollar volume 12897",
+  "HYGH": "liquidity: median dollar volume 418337",
+  "HYHG": "liquidity: median dollar volume 628787",
+  "HYZD": "liquidity: median dollar volume 473593",
+  "IAK": "liquidity: median dollar volume 492436",
+  "ICLN": "liquidity: median dollar volume 457514",
+  "ICSH": "liquidity: median dollar volume 205404",
+  "ICVT": "liquidity: median dollar volume 336844",
+  "IDGT": "liquidity: median dollar volume 352541",
+  "IDHQ": "liquidity: median dollar volume 62881",
+  "IDMO": "liquidity: median dollar volume 0",
+  "IDOG": "liquidity: median dollar volume 943514",
+  "IDX": "liquidity: median dollar volume 648779",
+  "IEUS": "liquidity: median dollar volume 634415",
+  "IGBH": "liquidity: median dollar volume 36682",
+  "IGPT": "liquidity: median dollar volume 317703",
+  "IGRO": "liquidity: median dollar volume 144324",
+  "IHY": "liquidity: median dollar volume 643123",
+  "ILCV": "liquidity: median dollar volume 658298",
+  "ILTB": "liquidity: median dollar volume 896658",
+  "IMCG": "liquidity: median dollar volume 382326",
+  "IMOM": "liquidity: median dollar volume 59209",
+  "IMTM": "liquidity: median dollar volume 196250",
+  "INTF": "liquidity: median dollar volume 986622",
+  "INVN": "liquidity: median dollar volume 0",
+  "IPKW": "liquidity: median dollar volume 750814",
+  "IPO": "liquidity: median dollar volume 58373",
+  "IPOS": "liquidity: median dollar volume 0",
+  "IQDG": "liquidity: median dollar volume 52544",
+  "IQDY": "liquidity: median dollar volume 90079",
+  "IQLT": "liquidity: median dollar volume 92090",
+  "ISCF": "liquidity: median dollar volume 45040",
+  "ISCG": "liquidity: median dollar volume 305436",
+  "ISCV": "liquidity: median dollar volume 884010",
+  "ISHG": "liquidity: median dollar volume 186411",
+  "ISRA": "liquidity: median dollar volume 93211",
+  "ISRL": "liquidity: median dollar volume 67490",
+  "ITEQ": "liquidity: median dollar volume 217330",
+  "IVAL": "liquidity: median dollar volume 115507",
+  "IVLU": "liquidity: median dollar volume 184479",
+  "IWL": "liquidity: median dollar volume 249229",
+  "IWX": "liquidity: median dollar volume 480288",
+  "JETS": "liquidity: median dollar volume 882756",
+  "JHML": "liquidity: median dollar volume 615157",
+  "JHMM": "liquidity: median dollar volume 518565",
+  "JHMU": "liquidity: median dollar volume 0",
+  "JIVE": "liquidity: median dollar volume 252525",
+  "JPEM": "liquidity: median dollar volume 620672",
+  "JPME": "liquidity: median dollar volume 183227",
+  "JPXN": "liquidity: median dollar volume 164729",
+  "JSMD": "liquidity: median dollar volume 68635",
+  "JSML": "liquidity: median dollar volume 23960",
+  "JXI": "liquidity: median dollar volume 569624",
+  "KBWP": "liquidity: median dollar volume 493234",
+  "KCE": "liquidity: median dollar volume 252260",
+  "KNCT": "liquidity: median dollar volume 69896",
+  "KNO": "liquidity: median dollar volume 239697",
+  "KNOW": "liquidity: median dollar volume 837296",
+  "KSA": "liquidity: median dollar volume 137637",
+  "KWT": "liquidity: median dollar volume 14000",
+  "LDRH": "liquidity: median dollar volume 0",
+  "LDRI": "liquidity: median dollar volume 45953",
+  "LDUR": "liquidity: median dollar volume 579431",
+  "LENS": "liquidity: median dollar volume 17045",
+  "LGLV": "liquidity: median dollar volume 250045",
+  "LKOR": "liquidity: median dollar volume 62813",
+  "LQDH": "liquidity: median dollar volume 313849",
+  "LTPZ": "liquidity: median dollar volume 868484",
+  "MBSD": "liquidity: median dollar volume 98399",
+  "MEAR": "liquidity: median dollar volume 162638",
+  "MILN": "liquidity: median dollar volume 81482",
+  "MJ": "liquidity: median dollar volume 35107",
+  "MLN": "liquidity: median dollar volume 688889",
+  "MMTM": "liquidity: median dollar volume 28861",
+  "MORT": "liquidity: median dollar volume 584570",
+  "MOTI": "liquidity: median dollar volume 207134",
+  "MSML": "liquidity: median dollar volume 417368",
+  "MUNI": "liquidity: median dollar volume 918814",
+  "MXI": "liquidity: median dollar volume 954660",
+  "NANR": "liquidity: median dollar volume 957508",
+  "NFLT": "liquidity: median dollar volume 702063",
+  "NLR": "liquidity: median dollar volume 36929",
+  "NORW": "liquidity: median dollar volume 107370",
+  "NXTG": "liquidity: median dollar volume 35980",
+  "NYF": "liquidity: median dollar volume 840123",
+  "NZAC": "liquidity: median dollar volume 47490",
+  "OEFA": "liquidity: median dollar volume 246049",
+  "ONEO": "liquidity: median dollar volume 247507",
+  "ONEV": "liquidity: median dollar volume 48879",
+  "ONEY": "liquidity: median dollar volume 11718",
+  "OPPE": "liquidity: median dollar volume 664923",
+  "OPPJ": "liquidity: median dollar volume 973195",
+  "OUNZ": "liquidity: median dollar volume 594985",
+  "PBD": "liquidity: median dollar volume 88442",
+  "PBE": "liquidity: median dollar volume 691333",
+  "PBJ": "liquidity: median dollar volume 445907",
+  "PBW": "liquidity: median dollar volume 303161",
+  "PDN": "liquidity: median dollar volume 378519",
+  "PEJ": "liquidity: median dollar volume 418965",
+  "PEX": "liquidity: median dollar volume 34595",
+  "PEZ": "liquidity: median dollar volume 149074",
+  "PFI": "liquidity: median dollar volume 142485",
+  "PFIG": "liquidity: median dollar volume 361282",
+  "PFM": "liquidity: median dollar volume 473691",
+  "PGJ": "liquidity: median dollar volume 816450",
+  "PHO": "liquidity: median dollar volume 946912",
+  "PICB": "liquidity: median dollar volume 642177",
+  "PIO": "liquidity: median dollar volume 275520",
+  "PIZ": "liquidity: median dollar volume 905563",
+  "POWA": "liquidity: median dollar volume 403409",
+  "POWR": "liquidity: median dollar volume 97317",
+  "PRN": "liquidity: median dollar volume 239308",
+  "PSCC": "liquidity: median dollar volume 306784",
+  "PSCD": "liquidity: median dollar volume 149101",
+  "PSCE": "liquidity: median dollar volume 488374",
+  "PSCF": "liquidity: median dollar volume 570876",
+  "PSCH": "liquidity: median dollar volume 959396",
+  "PSCI": "liquidity: median dollar volume 260446",
+  "PSCM": "liquidity: median dollar volume 169435",
+  "PSCU": "liquidity: median dollar volume 330148",
+  "PSL": "liquidity: median dollar volume 352017",
+  "PSR": "liquidity: median dollar volume 58641",
+  "PTF": "liquidity: median dollar volume 360132",
+  "PTH": "liquidity: median dollar volume 553848",
+  "PUI": "liquidity: median dollar volume 318549",
+  "PVI": "liquidity: median dollar volume 128347",
+  "PXE": "liquidity: median dollar volume 188562",
+  "PXI": "liquidity: median dollar volume 557047",
+  "PXJ": "liquidity: median dollar volume 135413",
+  "PY": "liquidity: median dollar volume 0",
+  "PYZ": "liquidity: median dollar volume 402942",
+  "PZT": "liquidity: median dollar volume 160535",
+  "QAT": "liquidity: median dollar volume 129876",
+  "QCLN": "liquidity: median dollar volume 247911",
+  "QDEF": "liquidity: median dollar volume 482807",
+  "QEFA": "liquidity: median dollar volume 523456",
+  "QEMM": "liquidity: median dollar volume 306495",
+  "QHY": "liquidity: median dollar volume 0",
+  "QIG": "liquidity: median dollar volume 0",
+  "QLC": "liquidity: median dollar volume 34650",
+  "QLTA": "liquidity: median dollar volume 397077",
+  "QLTI": "liquidity: median dollar volume 0",
+  "QMOM": "liquidity: median dollar volume 34910",
+  "QQQE": "liquidity: median dollar volume 830357",
+  "QQXT": "liquidity: median dollar volume 225727",
+  "QSIG": "liquidity: median dollar volume 0",
+  "QUS": "liquidity: median dollar volume 113177",
+  "QVAL": "liquidity: median dollar volume 163640",
+  "QVMT": "liquidity: median dollar volume 35050",
+  "QWLD": "liquidity: median dollar volume 0",
+  "RAVI": "liquidity: median dollar volume 495613",
+  "RBLD": "liquidity: median dollar volume 45111",
+  "RDOG": "liquidity: median dollar volume 135938",
+  "RFG": "liquidity: median dollar volume 975046",
+  "RFV": "liquidity: median dollar volume 385994",
+  "RNRG": "liquidity: median dollar volume 37598",
+  "ROAM": "liquidity: median dollar volume 81822",
+  "RODM": "liquidity: median dollar volume 469405",
+  "ROSC": "liquidity: median dollar volume 26409",
+  "ROUS": "liquidity: median dollar volume 26753",
+  "RSPD": "liquidity: median dollar volume 357470",
+  "RSPM": "liquidity: median dollar volume 820331",
+  "RSPR": "liquidity: median dollar volume 83511",
+  "RSPU": "liquidity: median dollar volume 769973",
+  "RTH": "liquidity: median dollar volume 785309",
+  "RVNU": "liquidity: median dollar volume 163782",
+  "RXI": "liquidity: median dollar volume 781762",
+  "RZG": "liquidity: median dollar volume 695352",
+  "RZV": "liquidity: median dollar volume 678882",
+  "SDEM": "liquidity: median dollar volume 68715",
+  "SGDJ": "liquidity: median dollar volume 698086",
+  "SGDM": "liquidity: median dollar volume 871490",
+  "SHE": "liquidity: median dollar volume 151418",
+  "SHYD": "liquidity: median dollar volume 539254",
+  "SILJ": "liquidity: median dollar volume 995818",
+  "SIZE": "liquidity: median dollar volume 247463",
+  "SKOR": "liquidity: median dollar volume 88953",
+  "SLDR": "liquidity: median dollar volume 0",
+  "SLVP": "liquidity: median dollar volume 552053",
+  "SMB": "liquidity: median dollar volume 747167",
+  "SMLF": "liquidity: median dollar volume 135854",
+  "SMLL": "liquidity: median dollar volume 0",
+  "SMLV": "liquidity: median dollar volume 760272",
+  "SMMU": "liquidity: median dollar volume 207708",
+  "SMOG": "liquidity: median dollar volume 186291",
+  "SOYB": "liquidity: median dollar volume 360841",
+  "SPBO": "liquidity: median dollar volume 62268",
+  "SPGM": "liquidity: median dollar volume 231046",
+  "SPGP": "liquidity: median dollar volume 252299",
+  "SPHY": "liquidity: median dollar volume 192975",
+  "SPMB": "liquidity: median dollar volume 548080",
+  "SPMD": "liquidity: median dollar volume 425610",
+  "SPMO": "liquidity: median dollar volume 0",
+  "SPPP": "liquidity: median dollar volume 280714",
+  "SPTS": "liquidity: median dollar volume 897524",
+  "SPVM": "liquidity: median dollar volume 203523",
+  "SPXE": "liquidity: median dollar volume 8667",
+  "SPXN": "liquidity: median dollar volume 0",
+  "SPXT": "liquidity: median dollar volume 0",
+  "SPXV": "liquidity: median dollar volume 0",
+  "SPYM": "liquidity: median dollar volume 552876",
+  "SPYX": "liquidity: median dollar volume 319927",
+  "SRET": "liquidity: median dollar volume 375742",
+  "SURE": "liquidity: median dollar volume 370045",
+  "SYLD": "liquidity: median dollar volume 265522",
+  "SYSB": "liquidity: median dollar volume 401350",
+  "TAGS": "liquidity: median dollar volume 0",
+  "TDI": "liquidity: median dollar volume 79535",
+  "TFLO": "liquidity: median dollar volume 85331",
+  "TIPX": "liquidity: median dollar volume 174323",
+  "TIPZ": "liquidity: median dollar volume 183341",
+  "TLTE": "liquidity: median dollar volume 959012",
+  "TOK": "liquidity: median dollar volume 213988",
+  "TOLZ": "liquidity: median dollar volume 201988",
+  "TPZ": "liquidity: median dollar volume 476176",
+  "UAE": "liquidity: median dollar volume 60326",
+  "UBND": "liquidity: median dollar volume 0",
+  "UDN": "liquidity: median dollar volume 786997",
+  "UGA": "liquidity: median dollar volume 869005",
+  "ULST": "liquidity: median dollar volume 115218",
+  "UNL": "liquidity: median dollar volume 40676",
+  "UPGD": "liquidity: median dollar volume 286607",
+  "USDU": "liquidity: median dollar volume 873671",
+  "USFR": "liquidity: median dollar volume 0",
+  "USL": "liquidity: median dollar volume 913980",
+  "USRT": "liquidity: median dollar volume 556275",
+  "UTES": "liquidity: median dollar volume 13137",
+  "VAMO": "liquidity: median dollar volume 44173",
+  "VBND": "liquidity: median dollar volume 952294",
+  "VEGI": "liquidity: median dollar volume 81468",
+  "VIDI": "liquidity: median dollar volume 963892",
+  "VIOV": "liquidity: median dollar volume 997817",
+  "VLU": "liquidity: median dollar volume 15870",
+  "VMAX": "liquidity: median dollar volume 89638",
+  "VTHR": "liquidity: median dollar volume 639386",
+  "VTWG": "liquidity: median dollar volume 754924",
+  "VTWV": "liquidity: median dollar volume 691532",
+  "VUSE": "liquidity: median dollar volume 688139",
+  "WDIV": "liquidity: median dollar volume 682648",
+  "WEAT": "liquidity: median dollar volume 992318",
+  "WTRE": "liquidity: median dollar volume 335809",
+  "WTV": "liquidity: median dollar volume 131924",
+  "XHE": "liquidity: median dollar volume 839724",
+  "XHS": "liquidity: median dollar volume 474349",
+  "XITK": "liquidity: median dollar volume 137386",
+  "XMMO": "liquidity: median dollar volume 123408",
+  "XMVM": "liquidity: median dollar volume 173282",
+  "XSMO": "liquidity: median dollar volume 59754",
+  "XSOE": "liquidity: median dollar volume 40765",
+  "XSVM": "liquidity: median dollar volume 160551",
+  "XSW": "liquidity: median dollar volume 162293",
+  "XTL": "liquidity: median dollar volume 411547",
+  "YLD": "liquidity: median dollar volume 40745"
+ },
+ "validation": {
+  "SPY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IEF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VWO": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "LQD": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VNQ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IAU": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "TIP": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "HYG": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EMB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "DBC": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IJR": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XLF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWZ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "MUB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "USO": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "DBA": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "DBB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FXE": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "QQQ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SHY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VEA": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VCSH": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VTIP": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "BKLN": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "BNDX": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "GDX": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FXI": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SHM": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "UNG": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "CORN": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "TLT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VCIT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SLV": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SJNK": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PCY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XLE": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWJ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "TFI": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "BSV": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FXY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SHV": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VCLT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "CEF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "STIP": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "HYS": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EMLC": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "USCI": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XLU": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "DXJ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "HYD": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PFF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FXB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "RWX": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "STPZ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SHYG": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "BWX": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XLI": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWW": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VTEB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "MBB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FXC": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "BIL": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PPLT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "TDTT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VWOB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "ITM": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FXA": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "GOVT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EZU": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FLRN": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VNQI": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SRLN": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IGOV": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XLV": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SUB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "MINT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FXF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SCHO": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "TDTF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "ANGL": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "LEMB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PZA": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FLOT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VGSH": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "CORP": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PALL": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FTSL": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EMHY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XLP": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "INDA": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "HYMB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "CWB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "GVI": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "ACWI": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SLQD": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "REM": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "HYEM": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "USMV": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XOP": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "MCHI": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "BAB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PGX": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VGIT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IGHG": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "RWO": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "GLTR": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "WIP": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWH": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "CMF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VMBS": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EMLP": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EBND": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XLY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWU": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FMB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "NEAR": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SCHR": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "HEDJ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IGF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IAGG": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XBI": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWC": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PWZ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PINC": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "AAXJ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "AMZA": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IBND": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "KRE": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SCHZ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "MLPA": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PGHY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IBB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWA": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FPE": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "ELD": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XLB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWP": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "KBWY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "DVY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SMH": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EZA": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FTSM": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "DBEF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VIG": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XRT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWI": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "BOND": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XONE": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "OIH": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWL": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "GSY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EFAV": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "REZ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XME": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VRP": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "NFRA": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SDY": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "ASHR": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "LMBS": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IWR": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "ITB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EIDO": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PGF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "MLPX": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "ISTB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "WOOD": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "XHB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWM": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "HDV": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "THD": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IUSB": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "MTUM": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IYT": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "ECH": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PSK": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VFH": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "PFXF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "DBEU": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "ITA": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWS": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "AGZ": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SCHD": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FDN": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "TUR": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FBND": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWD": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SPFF": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "SPHD": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EPHE": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "FLTR": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EPOL": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "VPL": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "ACWV": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "IGV": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EWN": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  },
+  "EUFN": {
+   "flagged_days": 0,
+   "flags": [],
+   "max_abs_flag_bp": 0.0
+  }
+ },
+ "warmup_end": "2018-05-31",
+ "outcomes_computed": false,
+ "resolutions_sha256": "7da944554908aeeda088d3e3a419d9f7a13ae749d275dbe7c9261724a55d2f4f",
+ "script_sha256": "44c823fdac7908ec66339af9c6cb0b386801c14bcf8ec7dd776edbfc4eacdfec",
+ "source_manifests_sha256": {
+  "data/sources/alpaca/2026-11-13-actions/manifest.json": "c16875824daf62f3ad3853980db55223997ae5592320da753fbc7ec1eb6ec1ab",
+  "data/sources/alpaca/2026-11-13-adjusted-extra1/manifest.json": "b4c20d6cf50e3e8b91b7ae596304c4c777fbb6634291e9d0cb96dc32fd36564f",
+  "data/sources/alpaca/2026-11-13-adjusted-extra2/manifest.json": "79b9043d5349fdaeececbeb1840abba3376ab4a3c3b3dd476a3e7de464e4e5d2",
+  "data/sources/alpaca/2026-11-13-adjusted-fixtures/manifest.json": "71247729ba8f5435203ebd8e27fb1351adb6947b25ecbc9d1aa9598da41222eb",
+  "data/sources/alpaca/2026-11-13-adjusted/manifest.json": "f482fe92b808beee56f4a726e9dbd4c32b7b59bfec096ddef2dc463da60354d7",
+  "data/sources/alpaca/2026-11-13-availability-20160601/manifest.json": "c23a2680da830923f3c77880aa5be9e01985b873eb55703dca5e354d98db121d",
+  "data/sources/alpaca/2026-11-13-raw-full/manifest.json": "ecd38290d269ceff42cbc79f4e2cdca9d12dc5a417352e40e3efc84923e6d24e",
+  "data/sources/catalogue/2026-11-13-nasdaqtrader/manifest.json": "dcf981061f76599dd5c277c99e22c5eb21f3fad72d0b52f294006ca56d9b74c9",
+  "data/sources/kraken/2026-11-13-rest-240-ETHUSD/manifest.json": "84ee1fd3971da03ab376d20d71d6a3d6da51074091a71a532b2655b7ff7a3a3f",
+  "data/sources/kraken/2026-11-13-rest-240-XBTUSD/manifest.json": "31fcdf4e81da57577cee24d8f53e277587309e62e2a56983ea86523dd9e80bae"
+ },
+ "kraken_archive_sha256": "bc273e9027470b07d790a7fa4df9bb43f0dfc527c20c6ecae48402e123e7b1c7 (matches published value)",
+ "fixtures": {
+  "AGG": "127 cash events, 0 flagged days; dropped from universe as near-duplicate of IEF (0.9516)",
+  "IAU": "1-for-2 reverse split 2021-05-24 reconstructed (raw 17.92 -> 35.88, return +0.11%); 0 flagged days",
+  "VSS": "0 flagged days; dropped as near-duplicate of VEA (0.9542)"
+ },
+ "counts": {
+  "directory_etps": 5802,
+  "bar_on_2016_06_01": 1327,
+  "metadata_eligible": 1071,
+  "coverage_failed": 69,
+  "liquidity_failed": 420,
+  "passed_stage1_incl_crypto": 584,
+  "distinct_after_dedup": 328,
+  "validation_failed": 11,
+  "p": 200
+ },
+ "history": "v1 (sha 809c12bc...) replaced the same day after EWT's flags were resolved with issuer data (amendment A2): EWT in, GREK out by the cap."
+}

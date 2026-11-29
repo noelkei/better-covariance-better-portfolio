@@ -1,0 +1,24 @@
+\section{Reproducibility}\label{sec:repro}
+
+The study follows an internal prospective protocol (version 1.0), not a
+public preregistration; its amendments A1--A6 all preceded any Study B
+evaluation output, and A7 (Study H and the scale cell) was
+recorded after the Study B evaluation and before any 1926--1971 return was
+analysed; its reading band for the scale cell was added while that cell's
+full run was in progress, after a 20-replication smoke output existed, and
+was not changed afterwards (Appendix~\ref{app:amend}). A simulation freeze fixed the Study A replication
+count, random stream and solver settings after the pilot and before the
+scientific run (git tag \texttt{sf-2026-11-14}). Each run writes a manifest
+with the code revision, SHA-256 hashes of the code files, data and protocol
+as they were at run time, software versions and the random stream
+(Table~\ref{tab:repro}). Every table and every
+result number in this report is generated from the run artifacts by
+\texttt{reports/paper/scripts/make\_generated.py}, which also checks the
+transfer predictions against the values recorded before the evaluation; the
+figures are those written by the runs. Fixed constants of the procedure
+(crisis dates, margins, critical values) and a few diagnostic ranges quoted
+from the protocol are typed. Studies B1 and H use only the public French
+archive (Study H also reads the firm counts of the monthly archive of the
+same vintage), and their evaluation runners enforce a single run per panel.
+Study B2 and the scale cell require the reader's own Alpaca market-data
+access and Kraken's public archive; raw data are not included.

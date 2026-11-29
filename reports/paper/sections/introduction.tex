@@ -1,0 +1,116 @@
+\section{Introduction}\label{sec:intro}
+
+The global minimum-variance (GMV) portfolio is the one mean--variance
+portfolio that needs no expected returns: given a covariance matrix
+$\Sigma$ of $p$ asset returns, it minimises $w'\Sigma w$ subject to the
+budget $\one'w=1$ and, possibly, further constraints
+\citep{markowitz1952}. In practice $\Sigma$ is replaced by an estimate
+$\hat\Sigma$ computed from $n$ past returns, and the estimation error
+propagates into the weights. This paper asks a simple question: \emph{does
+a better covariance estimate give a better portfolio?}
+
+``Better'' has at least three meanings, and they need not coincide. A
+covariance estimate can be closer to $\Sigma$ in a matrix norm; the
+portfolio it selects can carry less true risk than the portfolio selected by
+another estimate; and the risk that the estimate forecasts for its own
+portfolio can be closer to the risk that portfolio actually carries. Matrix
+norms such as the Frobenius norm weight all entries of $\hat\Sigma-\Sigma$
+alike, whereas the budget-only GMV weights $\hat\Sigma^{-1}\one/\one'\hat\Sigma^{-1}\one$
+depend on the inverse, and so on the directions of smallest estimated
+variance.
+
+We therefore separate three properties of an estimate that are often merged,
+and, where $\Sigma$ is unknown, a fourth outcome: (i)~matrix loss;
+(ii)~decision loss, the excess true variance of the selected portfolio over
+the population GMV portfolio computed from $\Sigma$ under the \emph{same}
+constraints; (iii)~calibration, the ratio of the forecast variance of the
+selected portfolio to its true variance (in historical data, the log ratio
+$\ell$ of realised to forecast second moment, positive when risk is
+under-predicted); and (iv)~historical out-of-sample outcomes. Six questions were fixed in an internal
+prospective protocol before any study output: does the simulator reproduce
+exact theory (R1); does lower matrix loss imply lower decision loss (R2); how
+do estimators compare as $p/n$ varies (R3); how much do long-only constraints
+attenuate their differences (R4); are the risk forecasts of the selected
+portfolios calibrated (R5); and do the patterns transfer to historical data
+(R6)? No gate requires a preferred estimator to win. \textbf{Study T}
+answers R1, the paired simulation \textbf{Study A} answers R2--R5, and
+\textbf{Studies B1 and B2} apply the same rules walk-forward to the 49 US
+industry portfolios (\citetalias{frenchlibrary}; \citealp{famafrench1997}),
+dominated by one market factor, and to a multi-asset panel of US-listed
+exchange-traded products plus bitcoin and ether, organised in weakly
+correlated asset-class blocks. \textbf{Study H} repeats B1 on the 1928--1971
+part of the same file (R5, R6), and a known-truth Study A cell with B2's
+volatility profile tests the explanation offered for B2. Both were specified
+after the B results and before any 1928--1971 return was analysed
+(Section~\ref{sec:h}).
+
+\paragraph{Related work.} Every estimator and exact result used here comes
+from the literature. Linear shrinkage \citep{ledoitwolf2004}, spectral
+cleaning \citep{laloux1999} and nonlinear shrinkage
+\citep{ledoitwolf2022qis,ledoitwolf2022review} target the matrix;
+\citet{ledoitwolf2017rfs} and \citet{englelw2019} define a minimum-variance
+loss that targets the portfolio. \citet{jagannathanma2003} show that the
+long-only GMV solution is the budget-only solution of a modified covariance
+matrix, so the constraint itself shrinks. The in-sample bias of optimised
+portfolios was stated early by \citet{pafkakondor2003}, has exact
+finite-sample expressions under iid Gaussian returns
+\citep{okhrinschmid2006,frahmmemmel2010}, and
+has high-dimensional limits \citep{elkaroui2010}, including for elliptical
+returns (\citetalias{elkaroui_realized}). Practitioners correct the risk
+forecasts of optimised portfolios by adjusting ``eigenportfolios''
+\citep{mencherowangorr2012}. \citet{bunbouchaudpotters2017} derive the
+oracle rotationally invariant estimator for out-of-sample risk assuming a
+generic prediction vector; the GMV budget vector in a market-factor
+population is not generic (Section~\ref{sec:r5}).
+
+\paragraph{Main findings.} The simulator reproduces exact finite-sample
+theory. Matrix-loss and decision-loss rankings agree in simple populations
+but not in the factor and industry populations, where choosing by the
+Frobenius loss costs on average \RegFrobAFiveSixtyThree{} times the population
+GMV variance more than the best of the four candidates (industry population,
+$n=63$; supplementary analysis), mostly when it selects the sample
+covariance. In a population with a
+market-aligned budget vector, every estimator's own risk forecast
+under-predicts, even with oracle eigenvalues; a fixed exact correction of the
+sample forecast is calibrated under iid Gaussian returns only.
+% BEGIN-RESULTS
+In the 49 industry portfolios (B1), linear shrinkage beats the sample
+covariance without constraints by a small margin, the long-only constraint
+makes the tested estimators equivalent within a prespecified margin, and every
+tested risk forecast under-predicts; a heavy-tailed simulation cell
+reproduces most of the shortfall. The multi-asset panel (B2) is dominated by a
+short-bond block and by March 2020, and is less conclusive. On 1928--1971
+industry data not previously used (Study H) the under-prediction replicates,
+long-only LW and S are again equivalent within \HTostMargin{} in log
+variance, and the data are too noisy to test the unconstrained shrinkage
+gain.
+% END-RESULTS
+
+\paragraph{Contribution.} The contribution is a controlled comparison, not a
+new estimator or new theory, and it should be read as a replication and
+synthesis under a stated design. What the design adds is: (a)~a simulator
+checked against exact finite-sample theory before it compares estimators;
+(b)~paired reporting of matrix loss, decision loss against the matched
+constraint oracle and calibration on the same draws, including how often,
+and at what cost, the matrix-loss and decision-loss rankings disagree;
+(c)~an evaluation of the risk forecast each estimator attaches to its own
+portfolio, with a fixed exact correction of the sample forecast as a
+benchmark, and the finding that, in a population with a market-aligned
+budget vector (A5), oracle eigenvalues do not remove the under-prediction,
+an association with the alignment of the budget vector with the market
+eigenvector, supported by a rotated control that also changes other features
+of the problem;
+and (d)~a prespecified historical design with time-series calibration
+inference and transfer predictions from the simulation, recorded before any
+evaluation output, and, specified after the B evaluation, a time-disjoint
+holdout with directional hypotheses and reading rules for null results fixed
+before its data were analysed.
+
+Section~\ref{sec:setup} defines the portfolios, estimators and losses.
+Sections~\ref{sec:studyt} and~\ref{sec:studya} report Studies T and A.
+Section~\ref{sec:studyb} reports Studies B1 and B2, and Section~\ref{sec:h}
+the holdout Study H. Section~\ref{sec:discussion} discusses the evidence,
+Sections~\ref{sec:limits} and~\ref{sec:repro} give limitations and
+reproducibility, and the appendix holds the full tables, the Study A
+supplement and scale cell, the size studies, the Study H tables, the
+amendment history and the run manifests.

@@ -1,0 +1,90 @@
+{
+ "b2_version": "v3",
+ "run_id": "2026-11-14-dev-b2v3",
+ "started_utc": "2026-11-14T03:06:50.673300+00:00",
+ "runtime_s": 9.1,
+ "purpose": "pre-modelling data audit and EDA on development data only; descriptive",
+ "holdout_statement": "B1 rows after 1989-12-29 and B2 rows after 2018-05-31 are dropped immediately after parsing and every panel is asserted inside its window; no portfolio, strategy outcome or estimator comparison is computed",
+ "windows": {
+  "B1": {
+   "permitted": [
+    "1971-03-12",
+    "1989-12-29"
+   ],
+   "first": "1971-03-12",
+   "last": "1989-12-29",
+   "rows": 4752,
+   "p": 49,
+   "crash_excluded_sensitivity": [
+    "1987-10-01",
+    "1987-12-31"
+   ],
+   "rows_excl_crash": 4688
+  },
+  "B2": {
+   "permitted": [
+    "2016-06-02",
+    "2018-05-31"
+   ],
+   "first": "2016-06-02",
+   "last": "2018-05-31",
+   "rows": 503,
+   "p": 200
+  }
+ },
+ "record_fields_read": {
+  "reports/provenance/data/b2_universe_2026-11-14_v3.json": "universe, universe_sha256, excluded_v2, dropped_as_duplicates, validation_failed, close_quality",
+  "reports/provenance/data/b2_panel_2026-11-14_v3.json": "carried_sessions_per_product, extreme_returns_abs_gt_0.25 (counts and warm-up events only), first/last_return",
+  "reports/provenance/data/b2_universe_2026-11-13.json": "counts (stage counts of the pipeline only)",
+  "data/work/b2/stage1.json": "families, priority"
+ },
+ "rules_preregistered": {
+  "Q1": "concern if the median Hill alpha (k = 2.5% n) of a panel is below 4, or if more than 25% of its assets have the iid 95% CI upper bound below 4; also report whether the panel median lies below the 5th percentile of the same Hill rule applied to iid t(5) samples of the same n",
+  "Q2": "confirmatory for the EWC choice if the EW |r| ACF stays above the iid 95% band at lag 20; concern for the size-study null grid if the median fitted GARCH persistence exceeds 0.98",
+  "Q3": "concern for SPEC's fixed Gaussian edge if the 95th percentile of the circular-shift null largest eigenvalue exceeds the MP edge by more than 10%",
+  "Q4": "concern (non-stationarity) if the max/min ratio of the rolling 252-day lambda1 share exceeds 1.5",
+  "Q5": "concern for LW's scaled-identity target if the max/min annualized volatility ratio exceeds 10",
+  "Q6": "confirmatory of block structure if the mean within-family correlation exceeds the mean between-family correlation by at least 0.2; concern if any |off-diagonal correlation| > 0.95",
+  "Q7": "concern if any B1 value is missing in the development window, or if any B2 product has more than 5% exactly-zero warm-up returns",
+  "Q8": "informative only (no flag)"
+ },
+ "seed": 20261114,
+ "hill_fractions": [
+  0.025,
+  0.05
+ ],
+ "git_head_at_start": "a53e7b3826765d11fa161ab297599db23cea140d",
+ "git_dirty_at_start": [
+  "[private file, not code]",
+  "[private file, not code]",
+  "[private file, not code]",
+  " M scripts/run_eda.py"
+ ],
+ "code_sha256": {
+  "src/robust_portfolio/eda.py": "8c1035bd2d7d09e315301f295cefd2eb3bbc67fe62169507cc33d5c5f4c0f04b",
+  "scripts/run_eda.py": "00f50dfb57a2317cb6b44151e575db6daa8c87d7f63e0fe7a58bedba6de42645",
+  "tests/eda/test_eda.py": "7a836c0a81fda25b776265bc1a4b52c0ee83f4ad073068b7908c2284a2ae0d67",
+  "src/robust_portfolio/data/french.py": "d09f815201cfe363749ab6fcf2b13f2baeb9b849d788ba644ae129c9937a0eab",
+  "src/robust_portfolio/data/b2_returns.py": "c9f5c6cce0f3618029b2c12fbd15d3882545787c1ebec214d26c06f3491f9c5c",
+  "src/robust_portfolio/inference/garch.py": "02c5632764616838c7814d17ad1d27f229112611f55d89c986a52acfb0033ee7",
+  "src/robust_portfolio/simulation/population.py": "002535ba5192ab51290a5dec4b358aaa05f7ded2e0eb02aadd47a77cb9dec552",
+  "src/robust_portfolio/simulation/study_a.py": "3b1c45fa226d0aee4f2f70a8b74e1bd176faa611fb6d32762b85c103567c02f0"
+ },
+ "input_sha256": {
+  "data/sources/french/2026-11-13/49_Industry_Portfolios_daily_CSV.zip": "18c29af8ef5b7eb41a8d8e6c7653ac9319c9d3e7c27d88c252432fd1e08e2342",
+  "data/work/b2/v3/b2_panel_returns.npz": "fb78f27be18641d4cf99fa5d17636afa5329c987a4183a1e452fb3954c32471b",
+  "reports/provenance/data/b2_universe_2026-11-14_v3.json": "bf02248fe91cf294ff46fadf2b0d623b1002a353d190d21b9a809bf6f3df3da0",
+  "reports/provenance/data/b2_panel_2026-11-14_v3.json": "b9b96f02deb3a5b6bca46fabc4da2f91abb0f7a083a3cc165119a095fc3d8c56",
+  "reports/provenance/data/b2_universe_2026-11-13.json": "a5911bc9133195eb3b6f8b0ab7aaad011cf610d05fbd84b16042f90f2dbc5534",
+  "data/work/b2/stage1.json": "20bfa2676fa0b105a5092e8780652edbadae8a6e8c7209aba0bad082a3a8f9dc",
+  "reports/provenance/data/french_49_daily_2026-11-13.json": "5caa12b80b7e71720ca74b14492b833c3be556a94d9373580f43d4e762470fe9",
+  "reports/runs/size_study/size_study_b_v4_confirm.json": "6e1fe63839702addb112954653a5179e2c8fca05c8f07cb2554596acbb083a35"
+ },
+ "b2_npz_matches_panel_record": true,
+ "french_zip_matches_record": true,
+ "protocol_sha256": "fec68e7df372bd6ae73e18bb7871de3a6b8ab1c4e17b0acf90dca1c7afefe229",
+ "python": "3.12.3",
+ "numpy": "2.5.3",
+ "scipy": "1.18.1",
+ "matplotlib": "3.11.2"
+}

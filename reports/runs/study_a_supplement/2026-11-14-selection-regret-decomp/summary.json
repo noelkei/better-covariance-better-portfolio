@@ -1,0 +1,537 @@
+{
+ "manifest": {
+  "label": "exploratory decomposition after the final review; descriptive",
+  "source": "data/runs/study_a/2026-11-14-scientific",
+  "loss": "Frobenius",
+  "script_sha256": "d15c89b2e63d484142a96070e4b0496984703c31ee6ccf67c2e9b574d0ca9ed8",
+  "inputs_sha256": {
+   "A1_n126.npz": "86ff664b1293947bc6edd76722a83b04bd648c0b7da52f197dd6486ddf7737e3",
+   "A1_n252.npz": "c85b2d3efa8806d34fa8eda26a01f9950fa70a0dfc40a51e7fa8bf2a9cf964c8",
+   "A1_n40.npz": "04db02e0632148960f1e4dad91809c91e72c86b9c7c16964e5c2ca523119b8b0",
+   "A1_n504.npz": "ed2bf0dba61c88163229b410a64b7aad85bef17ffe1ad0b594aea7950ce6e9ce",
+   "A1_n63.npz": "a5f80d6aff97c0af87a8fa27788259cb8cc83af6698b857f3827b7f7823ae50c",
+   "A2_n126.npz": "72c84512d091cea47ce0d7e87b9d4210b77d7af1ff1acec76e88dda46032f7a6",
+   "A2_n252.npz": "cfd26873a0c73fa3e3797345b29cfee163cb13ec3ccd84e5a8e560f1f65b6e51",
+   "A2_n40.npz": "a3010f21f579a89685aff305fed31dabd16e28e4511686c616fdd841206705a1",
+   "A2_n504.npz": "f55dcd80026781d2dbefdbc5260510182c029697ad24054a33dcd91b3e95d607",
+   "A2_n63.npz": "0554f3f3b70605971bea8d29ed7f7b9080f2d538c91d53485578636fe9ec5b73",
+   "A3_n126.npz": "813d9daa6b5d829c86bacd129deaedf0e22e5f55cb5e8cb439f02cb3419cac80",
+   "A3_n252.npz": "c1c1f2753996b4bcf51ceb909c5c23bdc54e43cc561126b8b9c788c0828d1da5",
+   "A3_n40.npz": "c3ec5abb4bd469d310882e3c1cd35b09ca2279b49d38334c522ba092118b1e21",
+   "A3_n504.npz": "364dffdea3eeea130c2d2769ffc0a6f9225792f0af97471181a3eee604934829",
+   "A3_n63.npz": "0ce345268e66c9628709a1a8d9df426603e107f61aee283b3ea20c01bff20a0a",
+   "A4_n126.npz": "8ff38119b952050c3afa78f8e8e082ed8d9c00468c1457ed5a33b77dd737ae22",
+   "A4_n252.npz": "395f9fdcace9a766398a5defc9be2d32b3196fda51718a995c4c06367e62f95e",
+   "A4_n40.npz": "ac54857fda66c0b54fba72177006368ec1130439b762494d7d0a81776bf1b321",
+   "A4_n504.npz": "c26ddf30f84dd53ed33579b0f0f4a0c553f8fa6ca8637e41491e7c7089514a2e",
+   "A4_n63.npz": "99866acc1fa80e1c4c6a6a46b725b60bd1e4731a9f9b5a88f9a5af44da886ffd",
+   "A5_n126.npz": "0ed2c207a5bb07857f968f4f711181dad2164d5fbba04f0c1f032dcddb928246",
+   "A5_n252.npz": "7eb0c1e8e7e151e96460342d35e247098ee539cc797bbea96cc9c76857252bc3",
+   "A5_n40.npz": "6dc9d6e18c2b117ed620cda75ef9de176bb8b5e325f78785d8b09acb404c8b3b",
+   "A5_n504.npz": "521f38c783a545d2f46c62ef9ce319d8357211fb990776100350014e6c18b587",
+   "A5_n63.npz": "fe08f5431699aa19e400b495705f11ae8c94e14b602d76c1a2692c3b272310ce"
+  }
+ },
+ "cells": {
+  "A1_n126": {
+   "U": {
+    "regret_4": 0.0,
+    "regret_4_mcse": 0.0,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0,
+    "regret_without_S_mcse": 0.0,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.0,
+    "regret_4_mcse": 0.0,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0,
+    "regret_without_S_mcse": 0.0,
+    "reps": 2000
+   }
+  },
+  "A1_n252": {
+   "U": {
+    "regret_4": 0.0,
+    "regret_4_mcse": 0.0,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0,
+    "regret_without_S_mcse": 0.0,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.0,
+    "regret_4_mcse": 0.0,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0,
+    "regret_without_S_mcse": 0.0,
+    "reps": 2000
+   }
+  },
+  "A1_n40": {
+   "U": {
+    "regret_4": 0.0,
+    "regret_4_mcse": 0.0,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0,
+    "regret_without_S_mcse": 0.0,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.0,
+    "regret_4_mcse": 0.0,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0,
+    "regret_without_S_mcse": 0.0,
+    "reps": 2000
+   }
+  },
+  "A1_n504": {
+   "U": {
+    "regret_4": 0.0,
+    "regret_4_mcse": 0.0,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0,
+    "regret_without_S_mcse": 0.0,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.0,
+    "regret_4_mcse": 0.0,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0,
+    "regret_without_S_mcse": 0.0,
+    "reps": 2000
+   }
+  },
+  "A1_n63": {
+   "U": {
+    "regret_4": 0.0,
+    "regret_4_mcse": 0.0,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0,
+    "regret_without_S_mcse": 0.0,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.0,
+    "regret_4_mcse": 0.0,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0,
+    "regret_without_S_mcse": 0.0,
+    "reps": 2000
+   }
+  },
+  "A2_n126": {
+   "U": {
+    "regret_4": 0.0055735526781524655,
+    "regret_4_mcse": 0.00030191210275235897,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0055735526781524655,
+    "regret_without_S_mcse": 0.00030191210275235897,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.005503101208565916,
+    "regret_4_mcse": 0.0002864874592594806,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.005503101208565916,
+    "regret_without_S_mcse": 0.0002864874592594806,
+    "reps": 2000
+   }
+  },
+  "A2_n252": {
+   "U": {
+    "regret_4": 0.0017747958831006037,
+    "regret_4_mcse": 8.315489411273613e-05,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0017747958831006037,
+    "regret_without_S_mcse": 8.315489411273613e-05,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.0017726201279988092,
+    "regret_4_mcse": 8.311896920817789e-05,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0017726201279988092,
+    "regret_without_S_mcse": 8.311896920817789e-05,
+    "reps": 2000
+   }
+  },
+  "A2_n40": {
+   "U": {
+    "regret_4": 0.02536287704453521,
+    "regret_4_mcse": 0.0009112861368651368,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.02536287704453521,
+    "regret_without_S_mcse": 0.0009112861368651368,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.024722549513636036,
+    "regret_4_mcse": 0.0008694432399212153,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.024722549513636036,
+    "regret_without_S_mcse": 0.0008694432399212153,
+    "reps": 2000
+   }
+  },
+  "A2_n504": {
+   "U": {
+    "regret_4": 0.0007154527920336302,
+    "regret_4_mcse": 3.613977475766563e-05,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0007154527920336302,
+    "regret_without_S_mcse": 3.613977475766563e-05,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.0007140586244746329,
+    "regret_4_mcse": 3.6064544457591945e-05,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.0007140586244746329,
+    "regret_without_S_mcse": 3.6064544457591945e-05,
+    "reps": 2000
+   }
+  },
+  "A2_n63": {
+   "U": {
+    "regret_4": 0.04710175107760963,
+    "regret_4_mcse": 0.002625803932843672,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.04710175107760963,
+    "regret_without_S_mcse": 0.002625803932843672,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.037084125537204124,
+    "regret_4_mcse": 0.0014668717669312694,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.037084125537204124,
+    "regret_without_S_mcse": 0.0014668717669312694,
+    "reps": 2000
+   }
+  },
+  "A3_n126": {
+   "U": {
+    "regret_4": 0.2010214386391561,
+    "regret_4_mcse": 0.005231097281306091,
+    "share_S_chosen": 0.257,
+    "contribution_S_chosen": 0.14387834309220238,
+    "regret_without_S": 0.0760787192716312,
+    "regret_without_S_mcse": 0.0014416213339599414,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.15669813961955975,
+    "regret_4_mcse": 0.003447342093548411,
+    "share_S_chosen": 0.257,
+    "contribution_S_chosen": 0.10002002125414154,
+    "regret_without_S": 0.07540156371276344,
+    "regret_without_S_mcse": 0.0014079342316918456,
+    "reps": 2000
+   }
+  },
+  "A3_n252": {
+   "U": {
+    "regret_4": 0.08280849656901618,
+    "regret_4_mcse": 0.0014019057998681471,
+    "share_S_chosen": 0.2175,
+    "contribution_S_chosen": 0.038880915280538664,
+    "regret_without_S": 0.060639754365479206,
+    "regret_without_S_mcse": 0.00077383801561068,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.07887050490921393,
+    "regret_4_mcse": 0.0012475579084331773,
+    "share_S_chosen": 0.2175,
+    "contribution_S_chosen": 0.03511100016269103,
+    "regret_without_S": 0.06017339062840311,
+    "regret_without_S_mcse": 0.0007495080970149689,
+    "reps": 2000
+   }
+  },
+  "A3_n40": {
+   "U": {
+    "regret_4": 0.12174729552830763,
+    "regret_4_mcse": 0.00304389392028574,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.12174729552830763,
+    "regret_without_S_mcse": 0.00304389392028574,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.11605240379536702,
+    "regret_4_mcse": 0.002818354416050629,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.11605240379536702,
+    "regret_without_S_mcse": 0.002818354416050629,
+    "reps": 2000
+   }
+  },
+  "A3_n504": {
+   "U": {
+    "regret_4": 0.029387867329540084,
+    "regret_4_mcse": 0.0004926769793576524,
+    "share_S_chosen": 0.2075,
+    "contribution_S_chosen": 0.011409064376884954,
+    "regret_without_S": 0.023634100208135778,
+    "regret_without_S_mcse": 0.0003671880559780152,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.02919985226054713,
+    "regret_4_mcse": 0.00048549751951886834,
+    "share_S_chosen": 0.2075,
+    "contribution_S_chosen": 0.011235094858145228,
+    "regret_without_S": 0.023608254855013295,
+    "regret_without_S_mcse": 0.0003664672413467837,
+    "reps": 2000
+   }
+  },
+  "A3_n63": {
+   "U": {
+    "regret_4": 0.3698479832365364,
+    "regret_4_mcse": 0.025951086969120744,
+    "share_S_chosen": 0.0735,
+    "contribution_S_chosen": 0.28503517701763403,
+    "regret_without_S": 0.08821911004277519,
+    "regret_without_S_mcse": 0.0035720075327141296,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.1357174546601901,
+    "regret_4_mcse": 0.005130167232223864,
+    "share_S_chosen": 0.0735,
+    "contribution_S_chosen": 0.061095715296453273,
+    "regret_without_S": 0.07784275338284942,
+    "regret_without_S_mcse": 0.002444459801637385,
+    "reps": 2000
+   }
+  },
+  "A4_n126": {
+   "U": {
+    "regret_4": 0.2017172604293125,
+    "regret_4_mcse": 0.006273204406989307,
+    "share_S_chosen": 0.2095,
+    "contribution_S_chosen": 0.14458369871831586,
+    "regret_without_S": 0.07281321096442886,
+    "regret_without_S_mcse": 0.0019908865853848078,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.14749736506934996,
+    "regret_4_mcse": 0.003956024787374868,
+    "share_S_chosen": 0.2095,
+    "contribution_S_chosen": 0.09276132438928347,
+    "regret_without_S": 0.06977936300769705,
+    "regret_without_S_mcse": 0.00189379739081142,
+    "reps": 2000
+   }
+  },
+  "A4_n252": {
+   "U": {
+    "regret_4": 0.11307629784320175,
+    "regret_4_mcse": 0.002291611332982704,
+    "share_S_chosen": 0.2075,
+    "contribution_S_chosen": 0.05566360357463393,
+    "regret_without_S": 0.07890582951789066,
+    "regret_without_S_mcse": 0.0013025145567981495,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.10280219997997943,
+    "regret_4_mcse": 0.0019396389902233615,
+    "share_S_chosen": 0.2075,
+    "contribution_S_chosen": 0.047079036494718764,
+    "regret_without_S": 0.07682454584916751,
+    "regret_without_S_mcse": 0.0012629455997830799,
+    "reps": 2000
+   }
+  },
+  "A4_n40": {
+   "U": {
+    "regret_4": 0.08788304829371876,
+    "regret_4_mcse": 0.0026860358543090023,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.08788304829371876,
+    "regret_without_S_mcse": 0.0026860358543090023,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.082663711543335,
+    "regret_4_mcse": 0.0024642246394054263,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.082663711543335,
+    "regret_without_S_mcse": 0.0024642246394054263,
+    "reps": 2000
+   }
+  },
+  "A4_n504": {
+   "U": {
+    "regret_4": 0.05910009320408031,
+    "regret_4_mcse": 0.0009443737146518612,
+    "share_S_chosen": 0.156,
+    "contribution_S_chosen": 0.017250994677567136,
+    "regret_without_S": 0.05100372592518787,
+    "regret_without_S_mcse": 0.0007680345685331722,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.05742957950654399,
+    "regret_4_mcse": 0.0008995482423385319,
+    "share_S_chosen": 0.156,
+    "contribution_S_chosen": 0.016269987706662752,
+    "regret_without_S": 0.050224333065179774,
+    "regret_without_S_mcse": 0.0007519494573318014,
+    "reps": 2000
+   }
+  },
+  "A4_n63": {
+   "U": {
+    "regret_4": 0.48707845237576425,
+    "regret_4_mcse": 0.028526249741285675,
+    "share_S_chosen": 0.1085,
+    "contribution_S_chosen": 0.4003542342090199,
+    "regret_without_S": 0.09139570822198147,
+    "regret_without_S_mcse": 0.003547357728168218,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.16903493030203567,
+    "regret_4_mcse": 0.006227843318326793,
+    "share_S_chosen": 0.1085,
+    "contribution_S_chosen": 0.09448401294377667,
+    "regret_without_S": 0.07860109030153282,
+    "regret_without_S_mcse": 0.0024762268643819764,
+    "reps": 2000
+   }
+  },
+  "A5_n126": {
+   "U": {
+    "regret_4": 0.1498183187024204,
+    "regret_4_mcse": 0.0037400401478186428,
+    "share_S_chosen": 0.4245,
+    "contribution_S_chosen": 0.12835729362136095,
+    "regret_without_S": 0.030721355464753502,
+    "regret_without_S_mcse": 0.0010982415636365342,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.03431934128661446,
+    "regret_4_mcse": 0.0008895676261879557,
+    "share_S_chosen": 0.4245,
+    "contribution_S_chosen": 0.0009436325612980248,
+    "regret_without_S": 0.04279358178513058,
+    "regret_without_S_mcse": 0.0008212377391826441,
+    "reps": 2000
+   }
+  },
+  "A5_n252": {
+   "U": {
+    "regret_4": 0.02921499786273093,
+    "regret_4_mcse": 0.0006532772064468499,
+    "share_S_chosen": 0.4715,
+    "contribution_S_chosen": 0.02133025450513668,
+    "regret_without_S": 0.010869102537590268,
+    "regret_without_S_mcse": 0.0004470592395334036,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.008671511128457453,
+    "regret_4_mcse": 0.000293717706733202,
+    "share_S_chosen": 0.4715,
+    "contribution_S_chosen": 4.458778750163961e-05,
+    "regret_without_S": 0.016974987909890982,
+    "regret_without_S_mcse": 0.0003011291806580718,
+    "reps": 2000
+   }
+  },
+  "A5_n40": {
+   "U": {
+    "regret_4": 0.19883535941747407,
+    "regret_4_mcse": 0.005726267290295427,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.19883535941747407,
+    "regret_without_S_mcse": 0.005726267290295427,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.07340384226936361,
+    "regret_4_mcse": 0.0022168777293804873,
+    "share_S_chosen": 0.0,
+    "contribution_S_chosen": 0.0,
+    "regret_without_S": 0.07340384226936361,
+    "regret_without_S_mcse": 0.0022168777293804873,
+    "reps": 2000
+   }
+  },
+  "A5_n504": {
+   "U": {
+    "regret_4": 0.006903404114643483,
+    "regret_4_mcse": 0.00016917555318238898,
+    "share_S_chosen": 0.426,
+    "contribution_S_chosen": 0.004093503674308673,
+    "regret_without_S": 0.00378130006809297,
+    "regret_without_S_mcse": 0.00011527199015827768,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.002393049008770563,
+    "regret_4_mcse": 8.784769685209504e-05,
+    "share_S_chosen": 0.426,
+    "contribution_S_chosen": 7.811000836260628e-06,
+    "regret_without_S": 0.004648924026882847,
+    "regret_without_S_mcse": 0.00010416492531683407,
+    "reps": 2000
+   }
+  },
+  "A5_n63": {
+   "U": {
+    "regret_4": 0.7964690478366921,
+    "regret_4_mcse": 0.03433469254853066,
+    "share_S_chosen": 0.2115,
+    "contribution_S_chosen": 0.6953563386952085,
+    "regret_without_S": 0.11637914125947793,
+    "regret_without_S_mcse": 0.0034411581696771427,
+    "reps": 2000
+   },
+   "C1": {
+    "regret_4": 0.0719342053270051,
+    "regret_4_mcse": 0.0017926719473208088,
+    "share_S_chosen": 0.2115,
+    "contribution_S_chosen": 0.0027131478929762784,
+    "regret_without_S": 0.06902316233354151,
+    "regret_without_S_mcse": 0.0018147297473439072,
+    "reps": 2000
+   }
+  }
+ }
+}

@@ -1,0 +1,126 @@
+\section{Study H: a time-disjoint holdout, US industries 1928--1971}\label{sec:h}
+
+B1 was evaluated on 1990--2024 after a development period of 1971--1989.
+The same industry file reaches back to July 1926, and no return or
+portfolio statistic had been computed on those earlier years. Study H
+evaluates the B1 rules once on them, as a time-disjoint holdout of the B1
+results (R5, R6). Its design was fixed after the B1 and B2 evaluations, so
+its expected signs draw on B1, but before any pre-1971 return was analysed,
+and each panel was run once (Appendix~\ref{app:amend},
+Table~\ref{tab:repro-v11}).
+
+\subsection{Design}
+
+\paragraph{Data and panels.} The same frozen French file as B1, restricted to
+1926-07-01 to 1971-03-11, the day before the B1 development period starts.
+The panel rule was fixed on metadata only (missing values, calendar and the
+monthly firm counts of the same vintage): when a few assets would shorten the
+history drastically, drop the assets rather than the years. Nine industries
+have no data in the early years (six of them none before 1963--1969), so the
+primary panel H40 keeps the 40 industries that are complete over the whole
+span; with a 504-session warm-up it has \HFortyDecisions{} monthly decisions
+from \HFortyFirstDecision{} to 1971-02. Two descriptive sensitivity panels
+show the other side of the trade-off: H42 adds two industries and starts in
+1929 (\HFortyTwoDecisions{} decisions from \HFortyTwoFirstDecision, so without
+the 1929--31 crash), and H32 drops the eight industries whose median firm
+count is below five (two to four firms, close to single stocks). Data
+limitations (NYSE-only coverage before 1962, Saturday sessions, the 1933 bank
+closure) are in Section~\ref{sec:limits}.
+
+\paragraph{Rules and family.} Engine, estimators, windows and constraints U
+and C1 are those of B1. One Holm family of three two-sided EWC tests at
+$n=252$, U, with directions fixed by B1 and exact theory: H-a, LW$-$S $<0$;
+H-b, $\ell_{\mathrm{LW}}>0$; H-c, $\ell_{\mathrm{SC}}>0$. H-b is a sign check
+that Gaussian theory nearly guarantees (Study A predicts 0.32 in A5); H-c is
+the informative test, because SC is calibrated under iid Gaussian rows whatever
+$p$ is (T2), so $\ell_{\mathrm{SC}}>0$ is the part of the under-prediction
+that goes beyond iid Gaussian theory. H-c replaced
+$\ell_{\mathrm{QIS}}$ in the pre-freeze review, before any data were read. A
+test \emph{replicates} when it is significant and robust (tier 2 of
+Section~\ref{sec:studyb}: same sign in its companions) with the predicted
+sign, and is \emph{contradicted} when it is significant with the opposite
+sign. For H-a, exact theory scales the B1 effect by about 0.80 ($p=40$
+instead of 49), giving a reference range of \HRefFar{} to \HRefNear; a
+non-significant H-a whose interval contains \HRefNear{} is read as
+uninformative. If H-a does not replicate while LWZ$-$S is negative, the
+prespecified reading is ``target mismatch'', not ``no shrinkage gain'', with
+H32 as the check of the thin-industry route. One equivalence test (two
+one-sided tests, TOST) of LW$-$S under C1 with margin \HTostMargin{} sits
+outside Holm. The crisis windows (1929-09 to 1932-07 and 1937-08 to 1938-03,
+each followed by 252 echo sessions) were fixed from the historical record and
+cover \HFortyExclDays{} of \HFortyHoldDays{} holding sessions. Size evidence
+is borrowed from B1.
+
+\paragraph{Exposure.} Before A7 the project had computed no portfolio or risk
+statistic on 1926--1971. A metadata audit and a cell-by-cell comparison of two
+releases of the French file (how much the data change, no portfolio,
+variance or covariance) preceded it, and the choice of crisis windows used
+general knowledge of the period. The data are widely studied, which is prior
+exposure for every researcher.
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Study H at $n=252$, U. H40: EWC $q=4$, Holm over the three tests.
+$\Delta=\log$ variance of LW minus that of S; $\ell$: log realised over
+predicted second moment ($>0$: risk under-predicted). Companions: signs of
+$\Delta_{\mathrm{abs}}$ (H-a only) and of the crisis-and-echo-excluded
+estimate. Eq.\ bound: larger absolute limit of the 90\% interval. B1: the
+same statistic in B1. H42 and H32: point estimates, no test (intervals in the
+text). n.e.: not established; $^a$uninformative (the interval contains the
+reference range \HRefFar{} to \HRefNear).}\label{tab:h}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\linewidth}{!}{\input{generated/tab_h_main}}
+\end{table}
+
+\subsection{Results}
+
+% BEGIN-RESULTS
+The under-prediction of the selected portfolio's risk replicates on the
+earlier data (Table~\ref{tab:h}): $\ell_{\mathrm{SC}}=\HFortyEllSc$ and
+$\ell_{\mathrm{LW}}=\HFortyEllLw$, both significant and robust, with similar
+values in H42 ([\HFortyTwoEllLwLo, \HFortyTwoEllLwHi] and
+[\HFortyTwoEllScLo, \HFortyTwoEllScHi]) and H32 ([\HThirtyTwoEllLwLo,
+\HThirtyTwoEllLwHi] and [\HThirtyTwoEllScLo, \HThirtyTwoEllScHi]). As in B1
+($\ell_{\mathrm{SC}}=\BOneEllSc$), the bias goes beyond what iid
+Gaussian theory predicts; H does not separate heavy tails from regime change
+(Hill indices of the GMV returns \HFortyHillMin--\HFortyHillMax). The robust
+tier requires only the sign of the crisis-excluded estimates: without the
+crisis windows they stay positive but their intervals include zero
+($\ell_{\mathrm{LW}}$ \HFortyEllLwExcl{} [\HFortyEllLwExclLo,
+\HFortyEllLwExclHi], $\ell_{\mathrm{SC}}$ \HFortyEllScExcl{}
+[\HFortyEllScExclLo, \HFortyEllScExclHi], descriptive; crisis shares
+\HFortyEllLwCrisisShare{} and \HFortyEllScCrisisShare). The same matrices
+forecast the risk of the fixed equal-weight portfolio almost without bias
+($\ell$ between \HFortyEwEllMin{} and \HFortyEwEllMax, descriptive), so the
+bias again belongs to the optimised portfolio. Under C1 the LW and S
+portfolios are equivalent within \HTostMargin{} in log variance
+($\Delta={}$\HFortyTostDelta, TOST $p=\HFortyTostP$); B1's long-only result
+covered every contrast, H tests this one.
+
+The unconstrained gain of LW over S is not established, and the test is
+uninformative: $\Delta={}$\HFortyLwS{} with a standard error \HSeRatio{}
+times B1's (\HSeRatioExcl{} times without the crisis windows), so the
+interval contains the whole reference range; its equivalence bound,
+\HFortyLwSEqBound, is as wide as the B1 effect. Without the crisis windows
+the estimate is \HFortyLwSExcl{} [\HFortyLwSExclLo, \HFortyLwSExclHi]
+(descriptive). On H42's holding dates H40 gives LW$-$S${}={}$\HFortyOnFortyTwoLwS,
+so H42's opposite sign (\HFortyTwoLwS{} [\HFortyTwoLwSLo, \HFortyTwoLwSHi])
+is not due to its later start; with intervals this wide it carries no
+information. The prespecified target-mismatch reading is triggered, because
+LWZ$-$S is negative ($\Delta={}$\HFortyLwzS{} [\HFortyLwzSLo, \HFortyLwzSHi],
+unadjusted) while H-a is not established, so H-a is not read as ``no
+shrinkage gain''. Its supporting checks do not back the mechanism, however:
+LWZ and LW do not differ detectably (\HFortyLwzLw{} [\HFortyLwzLwLo,
+\HFortyLwzLwHi]), and in H32, without the thin industries, LWZ$-$S stays
+negative (\HThirtyTwoLwzS{} [\HThirtyTwoLwzSLo, \HThirtyTwoLwzSHi]), so the
+thin-industry route is not supported and target mismatch is not established
+as the explanation. Unlike B1, spectral clipping has lower unconstrained
+variance than LW in H (\HFortySpecLw, descriptive;
+Table~\ref{tab:app-h-sec}). At $n=63$ LW has much lower volatility than S
+(\HFortyVolSixtyThreeLwU\% against \HFortyVolSixtyThreeSU\% annualised,
+descriptive; Table~\ref{tab:app-h-windows}).
+% END-RESULTS
+
+Study H therefore replicates the calibration result of B1 on data not
+previously used in this project, finds long-only LW and S equivalent, and is
+too imprecise to test the unconstrained shrinkage gain.

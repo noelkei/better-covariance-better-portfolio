@@ -1,0 +1,324 @@
+{
+ "manifest": {
+  "purpose": "empirical size of the Study B variance test and R5 ell test under GARCH null data",
+  "spec": "docs/experimental_protocol.md, Study B1 inference",
+  "garch": {
+   "alpha": 0.08,
+   "beta": 0.9,
+   "unconditional_variance": 0.0001,
+   "innovation_correlation": 0.8,
+   "burn_in": 1000,
+   "innovations": "Gaussian",
+   "omega": 2.000000000000002e-06
+  },
+  "lengths": [
+   8817,
+   2100
+  ],
+  "block_sizes": [
+   1,
+   4,
+   10
+  ],
+  "n_sims": 2000,
+  "n_boot": 999,
+  "test_level": 0.05,
+  "rejection_rule": "p <= 0.05",
+  "scenarios": {
+   "separate": "primary: two GARCH(1,1) recursions, identical parameters, corr(z1,z2)=rho; Delta=0. Variance and ell tests.",
+   "common": "secondary: r_i = sqrt(h1) z_i (shared conditional variance), corr(z1,z2)=rho; Delta=0. Variance test only."
+  },
+  "ell_null": "series 1 with v_hat = h (true conditional variance); ell=0",
+  "data_seeds_shared_across_scenarios": "yes (common uses the same innovations as separate)",
+  "base_seed": 20261114,
+  "seed_rule": "per scenario, SeedSequence([base_seed, T, sim]).generate_state(7): [data, var boot b=1,4,10, ell boot b=1,4,10]",
+  "mcse": "sqrt(p(1-p)/n_sims) per rate",
+  "hac": "prewhitened VAR(1) (singular values capped 0.97), Parzen, Andrews AR(1) plug-in; factor T/(T-4) variance test, T/(T-2) ell test; HAC rejection is independent of block size",
+  "started_utc": "2026-11-14T00:18:59.574737+00:00",
+  "seconds": 1489.4,
+  "seconds_by_length": {
+   "separate_T8817": 918.9,
+   "separate_T2100": 118.9,
+   "common_T8817": 358.9,
+   "common_T2100": 84.7
+  },
+  "workers": 8,
+  "git_head": "a8783f2db277852d30846fab57f7adc61717e341",
+  "git_dirty": true,
+  "code_sha256": {
+   "scripts/size_study_b.py": "87d9dff32b759d151bf1fe48b07492ab1c205022b8a87d7c46c1fa9ac78a92f4",
+   "src/robust_portfolio/inference/__init__.py": "2a0380d2825e45eb5e8f2c85ecd7c20c3f0a9f80c38931e8c3aa8dc7d713d93b",
+   "src/robust_portfolio/inference/block_calibration.py": "33d5dbd8c4c9989d4b6b3878b552b6223f69ce3c04aad7b3124935727178e569",
+   "src/robust_portfolio/inference/bootstrap.py": "c5c9393cbda72d527cb5c74546178ce1a8946c3cd99e75905343993c260e3776",
+   "src/robust_portfolio/inference/calibration_test.py": "ffcfad370dae9152d251f419a7c3a8dd796b3b7089de688c2a9c7fd0646453c5",
+   "src/robust_portfolio/inference/hac.py": "27601b6a2c01faa80cedae1e838f3c0a21df1f5149beff0686155527e7e60f65",
+   "src/robust_portfolio/inference/multiplicity.py": "6820bf321e14be1eeee3fae5bfff16abe69656e4c35239fc2ac5555eb3137773",
+   "src/robust_portfolio/inference/variance_test.py": "8f06fa4ea164386f3a46ab6c65b6dfa44d0f0668db6cce63d4a4d0f9c5e1fd21"
+  },
+  "python": "3.12.3",
+  "numpy": "2.5.3",
+  "machine": "arm64"
+ },
+ "results": {
+  "separate_T8817": {
+   "var": {
+    "hac_reject": {
+     "rate": 0.6195,
+     "mcse": 0.010856328799368596
+    },
+    "estimate_mean": -0.0012417207022063091,
+    "estimate_sd": 0.08183313066761334,
+    "se_hac_mean": 0.020917490938116425,
+    "bandwidth_mean": 2.072512376423022,
+    "bootstrap": {
+     "1": {
+      "reject": {
+       "rate": 0.6195,
+       "mcse": 0.010856328799368596
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.3805,
+       "mcse": 0.010856328799368596
+      }
+     },
+     "4": {
+      "reject": {
+       "rate": 0.618,
+       "mcse": 0.01086452944218018
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.382,
+       "mcse": 0.01086452944218018
+      }
+     },
+     "10": {
+      "reject": {
+       "rate": 0.6175,
+       "mcse": 0.010867238609692896
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.3825,
+       "mcse": 0.010867238609692896
+      }
+     }
+    }
+   },
+   "ell": {
+    "hac_reject": {
+     "rate": 0.0695,
+     "mcse": 0.005686376262612245
+    },
+    "estimate_mean": -0.0015196379896620965,
+    "estimate_sd": 0.017250710482128888,
+    "se_hac_mean": 0.016215219756684697,
+    "bandwidth_mean": 364.5637464875106,
+    "bootstrap": {
+     "1": {
+      "reject": {
+       "rate": 0.07,
+       "mcse": 0.005705260730238366
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.93,
+       "mcse": 0.005705260730238364
+      }
+     },
+     "4": {
+      "reject": {
+       "rate": 0.0725,
+       "mcse": 0.005798437289477226
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.9275,
+       "mcse": 0.005798437289477226
+      }
+     },
+     "10": {
+      "reject": {
+       "rate": 0.0665,
+       "mcse": 0.005571254347092763
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.9335,
+       "mcse": 0.005571254347092763
+      }
+     }
+    }
+   }
+  },
+  "separate_T2100": {
+   "var": {
+    "hac_reject": {
+     "rate": 0.594,
+     "mcse": 0.010980983562504773
+    },
+    "estimate_mean": -0.007373575426606728,
+    "estimate_sd": 0.15697325219784553,
+    "se_hac_mean": 0.03974648777679098,
+    "bandwidth_mean": 2.6069196019725456,
+    "bootstrap": {
+     "1": {
+      "reject": {
+       "rate": 0.5875,
+       "mcse": 0.01100780972764337
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.4125,
+       "mcse": 0.01100780972764337
+      }
+     },
+     "4": {
+      "reject": {
+       "rate": 0.5875,
+       "mcse": 0.01100780972764337
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.4125,
+       "mcse": 0.01100780972764337
+      }
+     },
+     "10": {
+      "reject": {
+       "rate": 0.5785,
+       "mcse": 0.01104168805029376
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.4215,
+       "mcse": 0.01104168805029376
+      }
+     }
+    }
+   },
+   "ell": {
+    "hac_reject": {
+     "rate": 0.095,
+     "mcse": 0.006556485338960197
+    },
+    "estimate_mean": -0.0059010296160288455,
+    "estimate_sd": 0.03304976402059679,
+    "se_hac_mean": 0.02995794893052117,
+    "bandwidth_mean": 244.09400903404534,
+    "bootstrap": {
+     "1": {
+      "reject": {
+       "rate": 0.0975,
+       "mcse": 0.006633014020790247
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.9025,
+       "mcse": 0.006633014020790248
+      }
+     },
+     "4": {
+      "reject": {
+       "rate": 0.093,
+       "mcse": 0.0064942667022536114
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.907,
+       "mcse": 0.006494266702253611
+      }
+     },
+     "10": {
+      "reject": {
+       "rate": 0.09,
+       "mcse": 0.006399218702310462
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.91,
+       "mcse": 0.0063992187023104614
+      }
+     }
+    }
+   }
+  },
+  "common_T8817": {
+   "var": {
+    "hac_reject": {
+     "rate": 0.059,
+     "mcse": 0.0052687284993630104
+    },
+    "estimate_mean": -0.0007110672094018779,
+    "estimate_sd": 0.015470787645912674,
+    "se_hac_mean": 0.015197912610791117,
+    "bandwidth_mean": 2.2328922362209567,
+    "bootstrap": {
+     "1": {
+      "reject": {
+       "rate": 0.056,
+       "mcse": 0.005141206084179081
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.944,
+       "mcse": 0.005141206084179083
+      }
+     },
+     "4": {
+      "reject": {
+       "rate": 0.056,
+       "mcse": 0.005141206084179081
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.944,
+       "mcse": 0.005141206084179083
+      }
+     },
+     "10": {
+      "reject": {
+       "rate": 0.0565,
+       "mcse": 0.005162739098579358
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.9435,
+       "mcse": 0.005162739098579358
+      }
+     }
+    }
+   }
+  },
+  "common_T2100": {
+   "var": {
+    "hac_reject": {
+     "rate": 0.048,
+     "mcse": 0.0047799581588126895
+    },
+    "estimate_mean": -0.0026107696856386368,
+    "estimate_sd": 0.029711920217509687,
+    "se_hac_mean": 0.030348418926133377,
+    "bandwidth_mean": 2.7019035521890093,
+    "bootstrap": {
+     "1": {
+      "reject": {
+       "rate": 0.046,
+       "mcse": 0.00468422885862764
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.954,
+       "mcse": 0.0046842288586276416
+      }
+     },
+     "4": {
+      "reject": {
+       "rate": 0.044,
+       "mcse": 0.0045860658521220555
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.956,
+       "mcse": 0.004586065852122058
+      }
+     },
+     "10": {
+      "reject": {
+       "rate": 0.0435,
+       "mcse": 0.004561126505590478
+      },
+      "ci_coverage_of_0": {
+       "rate": 0.9565,
+       "mcse": 0.004561126505590477
+      }
+     }
+    }
+   }
+  }
+ }
+}

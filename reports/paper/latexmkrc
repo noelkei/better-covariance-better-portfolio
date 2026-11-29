@@ -1,0 +1,5 @@
+# latexmk configuration for the report (run `latexmk` inside reports/paper).
+$pdf_mode = 1;
+$pdflatex = 'pdflatex -interaction=nonstopmode -halt-on-error -file-line-error %O %S';
+@default_files = ('main.tex');
+$clean_ext = 'bbl run.xml';

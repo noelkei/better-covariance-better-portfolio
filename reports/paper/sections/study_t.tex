@@ -1,0 +1,73 @@
+\section{Study T: an exact theory anchor}\label{sec:studyt}
+
+\subsection{Statements}
+
+Study T asks whether the simulator reproduces known finite-sample results
+for the sample GMV portfolio before it is used to compare estimators (R1).
+Assume iid $N_p(\mu,\Sigma)$ rows with unknown $\mu$ and $n\ge p+2$, and let
+$\hat w=w_{\mathrm U}(S_{n-1})$ with $S_{n-1}=X_c'X_c/(n-1)$; the weights do not
+depend on the divisor. Then:
+\begin{description}\setlength\itemsep{0.15em}
+\item[T1] $\E[\hat w'\Sigma\hat w]/\sigma^2=(n-2)/(n-p-1)$, i.e.\ one plus the
+estimation-risk term $(p-1)/(n-p-1)$ \citep[eq.~4]{frahmmemmel2010}, who
+attribute the term to \citet{kempfmemmel2006}.
+\item[T2] $\E[\hat w'S_{n-1}\hat w]/\sigma^2=(n-p)/(n-1)$, from the
+$\chi^2_{n-p}$ law of the in-sample variance
+\citep[Lemma~1]{frahmmemmel2010}; see also \citet[Theorem~3.1]{elkaroui2010}.
+\item[T3] $\mathrm{Cov}(\hat w)=\sigma^2 Q/(n-p-1)$ with
+$Q=\Sigma^{-1}-\sigma^2\Sigma^{-1}\one\one'\Sigma^{-1}$
+\citep[Proposition~1]{okhrinschmid2006}.
+\item[T4] For multivariate $t_5$ rows with the same covariance, El Karoui's
+elliptical results (\citetalias[Theorem~3.1]{elkaroui_realized}) give the
+high-dimensional limits of T1 and T2 with $\rho=p/n$; for Gaussian data
+they reduce to $1/(1-\rho)$ and $1-\rho$. These are asymptotic statements,
+so we report the gap and do not require agreement.
+\item[T5] Under C1, with the objective $\tfrac12 w'Hw$, the KKT conditions give
+$Hw-\gamma\one-\lambda=0$ with multipliers $\lambda\ge 0$, $\lambda'w=0$.
+Hence $\tilde H=H-(\lambda\one'+\one\lambda')$ satisfies $\tilde Hw=\gamma\one$, and
+the long-only solution is the budget-only GMV of $\tilde H$
+\citep{jagannathanma2003}. We check it with the solver's own dual
+variables, so it confirms the identity at the solver's KKT point; the C1
+optimum itself is checked against a second solver in the test suite.
+\end{description}
+
+\subsection{Design}
+
+$p=\PDim$; $n\in\{55,63,126,252,504\}$; populations A1 (identity) and A3
+(three-factor, defined in Section~\ref{sec:studya}) for T1--T3, A3 with
+$t_5$ rows (A4) for T4 and A3 for T5; \TReps{} replications per cell for
+T1--T4 and \TFiveDraws{} draws per cell for T5, from a dedicated random
+stream. Acceptance, fixed in advance: T1 and T2 within 3 MCSE of theory in
+every cell; for T3, the relative Frobenius error of the Monte Carlo weight
+covariance must not exceed the mean plus three standard deviations of its
+bootstrap noise level; T5 within $10^{-6}$. A failure would have been
+treated as a simulator defect, never as a reason to change the theory.
+
+\subsection{Results}
+
+All \TNChecksTOneThree{} theory checks (T1--T3) pass. Table~\ref{tab:t13} in the appendix shows that the largest
+standardised deviation in T1 and T2 is $|z|=\TMaxAbsZ$. The relative
+Frobenius error of the Monte Carlo weight covariance lies between
+\TThreeMinErr{} and \TThreeMaxErr, at most \TThreeMaxSd{} bootstrap standard
+deviations above the noise level expected from \TReps{} replications. The
+T5 (Jagannathan--Ma) identity holds at the solver's KKT point to
+$\TFiveMaxDiff$ in the weights; for the sample long-only portfolio in A3, on
+average \TFiveActiveSixtyThree{} of the 49 nonnegativity bounds are active
+at $n=63$ and \TFiveActiveTwoFiftyTwo{} at $n=252$.
+
+Heavy tails change the picture (Figure~\ref{fig:studyt} and
+Table~\ref{tab:t4} in the appendix).
+With $t_5$ rows of the same covariance, the realised variance of the sample
+GMV portfolio exceeds the exact Gaussian value by
+\TFourExcessMin--\TFourExcessMax\% across the five sample sizes, and its
+in-sample variance falls further below the truth (at $n=126$,
+\TFourInMCOneTwentySix{} against the Gaussian \TFourInGaussOneTwentySix).
+El Karoui's elliptical limit tracks the Monte Carlo realised variance to
+within \TFourGapLargeMax\% for $n\ge126$ and the in-sample variance to
+within \TFourGapInLargeMax\%. At the two smallest sample sizes the limit
+falls short of the finite-sample value by \TFourGapSixtyThree\% ($n=63$) and
+\TFourGapFiftyFive\% ($n=55$, $p/n=0.89$). This is a gap between an asymptotic
+approximation and a finite sample, not a test failure. It matters for R5:
+the exact correction SC is derived under Gaussianity, and T4 already
+indicates how far it should miss under $t_5$ (Section~\ref{sec:r5}).
+

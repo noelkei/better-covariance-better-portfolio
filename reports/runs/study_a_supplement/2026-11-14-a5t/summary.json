@@ -1,0 +1,113 @@
+{
+ "manifest": {
+  "label": "supplementary, after SF; descriptive (A6 item 6)",
+  "stream": 36,
+  "n": 252,
+  "nu": 5,
+  "reps": 2000,
+  "constraint": "U",
+  "pairing": "A5-gauss and A5t share the Gaussian draw; A5t multiplies each row by sqrt((nu-2)/chi2_nu)",
+  "implied_ell": "-log(sum predicted / sum true variance), the Study A analogue of the Study B ell",
+  "french_sha256": "18c29af8ef5b7eb41a8d8e6c7653ac9319c9d3e7c27d88c252432fd1e08e2342",
+  "git_head": "8d21e9ddce841736c853361ffb31dc0749305bcb",
+  "git_dirty": true,
+  "code_sha256": {
+   "scripts/run_study_a5t.py": "239a7c6130915bc67c9ded0441e7fc2b6c2256ecdbd9b6988ebf56fb03a9b934",
+   "src/robust_portfolio/simulation/study_a_supplement.py": "3b4b23c779b47023af27ad640aa9c79f6dcbc677fc49d5ecf1c0429baa445019",
+   "src/robust_portfolio/simulation/study_a.py": "3b1c45fa226d0aee4f2f70a8b74e1bd176faa611fb6d32762b85c103567c02f0",
+   "src/robust_portfolio/simulation/population.py": "002535ba5192ab51290a5dec4b358aaa05f7ded2e0eb02aadd47a77cb9dec552"
+  },
+  "seconds": 137.5,
+  "started_utc": "2026-11-14T03:22:19.434877+00:00",
+  "python": "3.12.3",
+  "numpy": "2.5.3"
+ },
+ "cells": {
+  "A5-gauss": {
+   "S": {
+    "pred_over_true": 0.6505328707108651,
+    "boot_se": 0.0015198646653322827,
+    "implied_ell": 0.42996345085218945,
+    "reps": 2000,
+    "dl_mean": 0.2389151502887867
+   },
+   "LW": {
+    "pred_over_true": 0.7233291895694104,
+    "boot_se": 0.0015818379784615008,
+    "implied_ell": 0.32389084983803484,
+    "reps": 2000,
+    "dl_mean": 0.20185056809633492
+   },
+   "SPEC": {
+    "pred_over_true": 0.5551535301566566,
+    "boot_se": 0.0009320050388648539,
+    "implied_ell": 0.5885105725780839,
+    "reps": 2000,
+    "dl_mean": 0.3216737056355531
+   },
+   "QIS": {
+    "pred_over_true": 0.8008515303667824,
+    "boot_se": 0.0016533948420259655,
+    "implied_ell": 0.22207970444154113,
+    "reps": 2000,
+    "dl_mean": 0.18530880931914367
+   },
+   "ORC": {
+    "pred_over_true": 0.8108230892571091,
+    "boot_se": 0.0014330518569050956,
+    "implied_ell": 0.2097053876796282,
+    "reps": 2000,
+    "dl_mean": 0.1772135124930981
+   },
+   "SC": {
+    "pred_over_true": 0.9994530277223943,
+    "boot_se": 0.002370556364206526,
+    "implied_ell": 0.0005471219215117965,
+    "reps": 2000
+   }
+  },
+  "A5t": {
+   "S": {
+    "pred_over_true": 0.5088474761519991,
+    "boot_se": 0.001538436458664924,
+    "implied_ell": 0.6756069612621682,
+    "reps": 2000,
+    "dl_mean": 0.352499779451695
+   },
+   "LW": {
+    "pred_over_true": 0.6539562319102171,
+    "boot_se": 0.002185845751492435,
+    "implied_ell": 0.42471485344911136,
+    "reps": 2000,
+    "dl_mean": 0.27236926517297627
+   },
+   "SPEC": {
+    "pred_over_true": 0.5224456915834144,
+    "boot_se": 0.001479920204447716,
+    "implied_ell": 0.6492342400985346,
+    "reps": 2000,
+    "dl_mean": 0.33591550313798063
+   },
+   "QIS": {
+    "pred_over_true": 0.6577775307067966,
+    "boot_se": 0.0017159626213555789,
+    "implied_ell": 0.418888504055043,
+    "reps": 2000,
+    "dl_mean": 0.2611460259309373
+   },
+   "ORC": {
+    "pred_over_true": 0.7286887025839165,
+    "boot_se": 0.0015787841196103364,
+    "implied_ell": 0.31650865794753535,
+    "reps": 2000,
+    "dl_mean": 0.24641835301924953
+   },
+   "SC": {
+    "pred_over_true": 0.7817731794755876,
+    "boot_se": 0.002339186335418608,
+    "implied_ell": 0.24619063233149063,
+    "reps": 2000
+   }
+  }
+ }
+}

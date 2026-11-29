@@ -1,0 +1,2327 @@
+{
+ "manifest": {
+  "run_id": "2026-11-14-h32",
+  "panel": "H32",
+  "study": "H",
+  "period": "holdout",
+  "windows": [
+   63,
+   126,
+   252,
+   504
+  ],
+  "constraints": [
+   "U",
+   "C1"
+  ],
+  "p": 32,
+  "assets": [
+   "Food",
+   "Beer",
+   "Smoke",
+   "Fun",
+   "Hshld",
+   "Clths",
+   "Drugs",
+   "Chems",
+   "Txtls",
+   "BldMt",
+   "Steel",
+   "Mach",
+   "ElcEq",
+   "Autos",
+   "Aero",
+   "Ships",
+   "Mines",
+   "Coal",
+   "Oil",
+   "Util",
+   "Telcm",
+   "BusSv",
+   "Hardw",
+   "Chips",
+   "Boxes",
+   "Trans",
+   "Whlsl",
+   "Rtail",
+   "Meals",
+   "Banks",
+   "Fin",
+   "Other"
+  ],
+  "decisions": 516,
+  "first_decision": "1928-03-31",
+  "last_decision": "1971-02-26",
+  "holding_days": 11806,
+  "first_holding_day": "1928-04-02",
+  "last_holding_day": "1971-03-11",
+  "data_sha256": "18c29af8ef5b7eb41a8d8e6c7653ac9319c9d3e7c27d88c252432fd1e08e2342",
+  "metadata_sha256": "9f0e7bff2cb909741a7b0ef97d6f04ccd6b268df95b5a93b1d0ffb4267dda6b3",
+  "git_head_at_start": "c6035e91bb990e475823ecc3e0914456718c8abc",
+  "git_tags_at_start": [
+   "hf-2026-11-14"
+  ],
+  "dirty_files_at_start": [
+   "?? reports/runs/study_h/"
+  ],
+  "code_sha256": {
+   "scripts/run_study_b.py": "220290e6057816604f8f04def2f8375529dd78d81dd955161b3711e0bc2282a0",
+   "scripts/run_study_h.py": "9d0213317b8d8060933514f2eeb058bb1f0194f0d9e3bfe010f53bea17ff0ee6",
+   "src/robust_portfolio/__init__.py": "50bd47398ad9b3e2673a5c053fb77025037c92ee9dbd7a147ee15f37bce9e02b",
+   "src/robust_portfolio/backtest/__init__.py": "3cc56939dd752418fbfc3c02c968225a9def4b3807b862987c562c86cba04e51",
+   "src/robust_portfolio/backtest/engine.py": "211270cc9f5abaf2184675b0e036254db19654e2bed628924673e95f7cbdbc62",
+   "src/robust_portfolio/backtest/outcomes.py": "7418313b7ec89ddd74089489e94e8b373d0c49e136ddd35c498ecb8d2c09e1cb",
+   "src/robust_portfolio/covariance/__init__.py": "06d0d18f58d3d228d04bc1548f0438d32ed88ff16b5a3c23f3d193fc68a28297",
+   "src/robust_portfolio/covariance/estimate.py": "c716836ab9043ed3ac6670f42cb919156142e04d8c85f3e10377928b718cd8a9",
+   "src/robust_portfolio/covariance/ledoit_wolf.py": "fc4a6608896843a0bc9a64ddbc01affd630e6799211e39f13e9b1a7074dedd77",
+   "src/robust_portfolio/covariance/oracle.py": "f4daf10e9b7f95a9ea8ebae261792e8a035ad6fa52558cb8e7493ab50f9ccd4a",
+   "src/robust_portfolio/covariance/qis.py": "650f67d05ba53202f3b22856ca9592588ae899c85840aad5ddf8534966f50043",
+   "src/robust_portfolio/covariance/sample.py": "d9396fc6c3453581ac689091e6b394dd178e664e74eb07c3a89cc38b48822196",
+   "src/robust_portfolio/covariance/spectral.py": "2ba8db50c582cd0c8fc82530dc4aafabcef97490c37ca4b6255ae2ab48491f31",
+   "src/robust_portfolio/data/__init__.py": "7fa3695c52c6f511eca38b32da3858da16b3495ed926ac2398a2b94148503c42",
+   "src/robust_portfolio/data/b2_actions.py": "ba18e2c2514569c44d1f3228ea4fb5a30f4a31cf1459caea1f9fa97460238579",
+   "src/robust_portfolio/data/b2_closes.py": "1cfdc9def3ead7d92b93e5a40347ce2cf6201a46ea78fc9aca6ded439bbbc995",
+   "src/robust_portfolio/data/b2_panel.py": "b705e0572aca440803b35c6aee8154c284ed0e39416c4d7d16004b1571ff6914",
+   "src/robust_portfolio/data/b2_returns.py": "c9f5c6cce0f3618029b2c12fbd15d3882545787c1ebec214d26c06f3491f9c5c",
+   "src/robust_portfolio/data/calendar.py": "d1da31172e7fca6ab562f10bb195105fc7fd2453447dfc046b24261399d8572e",
+   "src/robust_portfolio/data/catalogue.py": "401b4cff951d6a973ccbf6c317291447c8c496f1a921cfcb7fab0801813308b5",
+   "src/robust_portfolio/data/crypto.py": "7a88195eadcc4cfd3bb672deed52037012cc2548f6970c65329d6eaa4a3a982f",
+   "src/robust_portfolio/data/french.py": "d09f815201cfe363749ab6fcf2b13f2baeb9b849d788ba644ae129c9937a0eab",
+   "src/robust_portfolio/data/universe.py": "6934bdc2ff82806284b1c357b4eb493a842294a0c158375286d4b9f337bdd702",
+   "src/robust_portfolio/eda.py": "8c1035bd2d7d09e315301f295cefd2eb3bbc67fe62169507cc33d5c5f4c0f04b",
+   "src/robust_portfolio/inference/__init__.py": "7f4edd331845bfd3d080ce62e78e3f8888e6fcaf8b31353f64574d88db519407",
+   "src/robust_portfolio/inference/block_calibration.py": "2ade42c2b56799f4eae40fac320d78c0b49e62115352581cf740314a652106ef",
+   "src/robust_portfolio/inference/bootstrap.py": "5379b6ee163e072b4f91822a60ab187c7e8b03361944783b213b2d431eeb7281",
+   "src/robust_portfolio/inference/calibration_test.py": "1dc12cd67b4284f66187ff2a2253f37d5651b6749f32d325ad8c606dae15357e",
+   "src/robust_portfolio/inference/ewc.py": "6c263411dd5a3394e7e18916d4e9e650d71c7ae69290aeda7480ba507261ca58",
+   "src/robust_portfolio/inference/garch.py": "02c5632764616838c7814d17ad1d27f229112611f55d89c986a52acfb0033ee7",
+   "src/robust_portfolio/inference/hac.py": "2ef4a188937f1957e405c3189366fd75a3323c48e7a565285277989c423b0038",
+   "src/robust_portfolio/inference/multiplicity.py": "6820bf321e14be1eeee3fae5bfff16abe69656e4c35239fc2ac5555eb3137773",
+   "src/robust_portfolio/inference/tiers.py": "f37c908d61c36ced1d8e630a586b1d71bd8a84c69f07fd5ffd51549ed1115614",
+   "src/robust_portfolio/inference/variance_test.py": "aa83c746a02ab173a62095acfbde999e0579950670075480b29544ec38238b68",
+   "src/robust_portfolio/metrics.py": "3f083e17c8488174d3da41a0fc8047d568f71d09dc31cf4caba8333966371dbe",
+   "src/robust_portfolio/optimization/__init__.py": "872bc37511cda72343426a47517d247911882c8e83908765f70e79905ac6c8c5",
+   "src/robust_portfolio/optimization/allocation.py": "cfd12f7dff0a45db950c3794bb2255cca48310e85579b6eb6471b02a9a954836",
+   "src/robust_portfolio/optimization/budget.py": "30ed63cee7cd5b5e9cf000dc25adfcf2c5e871e85370be5e4c565f4d637076d3",
+   "src/robust_portfolio/optimization/two_asset.py": "b7fe15591d7e17f90a0f906b37965d97ddfd6e3a88d0faf463fab1786c95fab9",
+   "src/robust_portfolio/simulation/__init__.py": "24b236cfda907997883d2bced1847fc1e609f209e7fc701e2469a7012dd79f4a",
+   "src/robust_portfolio/simulation/population.py": "002535ba5192ab51290a5dec4b358aaa05f7ded2e0eb02aadd47a77cb9dec552",
+   "src/robust_portfolio/simulation/scale_cell.py": "5227c8cd9f3a391eafa063339da0ca357d0bda1f4d7740e674dff9e320a51acc",
+   "src/robust_portfolio/simulation/study_a.py": "3b1c45fa226d0aee4f2f70a8b74e1bd176faa611fb6d32762b85c103567c02f0",
+   "src/robust_portfolio/simulation/study_a_summary.py": "d582ef57713c9bb39c455c157707f599bccd440d4297f52e28410a8c9bb78016",
+   "src/robust_portfolio/simulation/study_a_supplement.py": "3b4b23c779b47023af27ad640aa9c79f6dcbc677fc49d5ecf1c0429baa445019",
+   "src/robust_portfolio/simulation/study_t.py": "7c74c813f9a48daf5c61a482390187f2b1b8c70d36cca79cb8db72e56fefef6f"
+  },
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "protocol_sha256": "42eae0953151834221a7a6342de8cd31d8d7b6e66da8fce9a216ccf4df5f57ad",
+  "started_utc": "2026-11-14T19:36:55.192762+00:00",
+  "seconds": 31.3,
+  "python": "3.12.3",
+  "paths_npz_sha256": "f6dc8a2e7046775ea396adcf9e27c91c39e7f00c017bc47efa7df4c4706edb83",
+  "paths_npz": "data/runs/study_h/2026-11-14-h32"
+ },
+ "outcomes": {
+  "63": {
+   "S-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.11765975853076226,
+    "missing_forecasts": 0,
+    "calibration_ratio": 7.698884959777074,
+    "ell": 2.0423400135919945,
+    "qlike": -3.7070389201392135,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 1.415461779283429,
+    "enh": 1.3399152491945188,
+    "max_weight": 0.5945849228146507,
+    "short_share": -1.1923401143729075,
+    "net_wealth_5bp": 8.699584525336586,
+    "max_drawdown_5bp": 0.6975178333917442,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.15681622869531373,
+      "calibration_ratio": 9.499493785400219
+     },
+     "1930s": {
+      "ann_vol": 0.1831717984720876,
+      "calibration_ratio": 8.660365455258807
+     },
+     "1940s": {
+      "ann_vol": 0.08550894620486334,
+      "calibration_ratio": 5.795222962053565
+     },
+     "1950s": {
+      "ann_vol": 0.05715033217147132,
+      "calibration_ratio": 5.861828821576317
+     },
+     "1960s": {
+      "ann_vol": 0.08118409314744328,
+      "calibration_ratio": 6.3569362518312555
+     },
+     "1970s": {
+      "ann_vol": 0.11983284164173665,
+      "calibration_ratio": 6.990487339309438
+     }
+    }
+   },
+   "S-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.13626416474510408,
+    "missing_forecasts": 0,
+    "calibration_ratio": 2.3409071670319954,
+    "ell": 0.8515614323489329,
+    "qlike": -8.47744964893451,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.2775919552965136,
+    "enh": 2.8654850618493803,
+    "max_weight": 0.5739035106094409,
+    "short_share": -1.0563631396512933e-21,
+    "net_wealth_5bp": 16.549932976815263,
+    "max_drawdown_5bp": 0.7990647623630956,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.17670816213903032,
+      "calibration_ratio": 2.618618808062575
+     },
+     "1930s": {
+      "ann_vol": 0.23016565253460788,
+      "calibration_ratio": 2.67591622297745
+     },
+     "1940s": {
+      "ann_vol": 0.08122567595291819,
+      "calibration_ratio": 1.4822552197588958
+     },
+     "1950s": {
+      "ann_vol": 0.055681081420331284,
+      "calibration_ratio": 1.5458665243612861
+     },
+     "1960s": {
+      "ann_vol": 0.07422208716593906,
+      "calibration_ratio": 1.778066671606771
+     },
+     "1970s": {
+      "ann_vol": 0.11506085654604704,
+      "calibration_ratio": 1.6082800489116258
+     }
+    }
+   },
+   "LW-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.10148351104038801,
+    "missing_forecasts": 0,
+    "calibration_ratio": 2.246518640379742,
+    "ell": 0.8114269271888909,
+    "qlike": -8.595046882518547,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.6205802863964529,
+    "enh": 4.040410499880794,
+    "max_weight": 0.28047267257008124,
+    "short_share": -0.6147172335868762,
+    "net_wealth_5bp": 18.618551759695787,
+    "max_drawdown_5bp": 0.7065590845670213,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.15344305012434695,
+      "calibration_ratio": 3.2649047482261584
+     },
+     "1930s": {
+      "ann_vol": 0.15536857576580462,
+      "calibration_ratio": 2.2199177813596895
+     },
+     "1940s": {
+      "ann_vol": 0.07353888611972076,
+      "calibration_ratio": 1.9446920654750963
+     },
+     "1950s": {
+      "ann_vol": 0.05108893345734068,
+      "calibration_ratio": 1.9322728648591947
+     },
+     "1960s": {
+      "ann_vol": 0.06952013341659706,
+      "calibration_ratio": 2.3858347226322874
+     },
+     "1970s": {
+      "ann_vol": 0.09683502744117192,
+      "calibration_ratio": 2.2112601639625855
+     }
+    }
+   },
+   "LW-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.12537822711955804,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.740726684000178,
+    "ell": 0.5557219729205202,
+    "qlike": -8.780298003654257,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.25582184117208007,
+    "enh": 5.388871345691244,
+    "max_weight": 0.3544768325322004,
+    "short_share": -6.092168901500655e-22,
+    "net_wealth_5bp": 22.639460836512512,
+    "max_drawdown_5bp": 0.8035391238908295,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.18139493381775232,
+      "calibration_ratio": 2.376845265087906
+     },
+     "1930s": {
+      "ann_vol": 0.20275469091629691,
+      "calibration_ratio": 1.8306044021148713
+     },
+     "1940s": {
+      "ann_vol": 0.08234483672940839,
+      "calibration_ratio": 1.3262367512932238
+     },
+     "1950s": {
+      "ann_vol": 0.056443542178622165,
+      "calibration_ratio": 1.3629181092043459
+     },
+     "1960s": {
+      "ann_vol": 0.07508351609442539,
+      "calibration_ratio": 1.6186383199751309
+     },
+     "1970s": {
+      "ann_vol": 0.11323164152379775,
+      "calibration_ratio": 1.3933872628579658
+     }
+    }
+   },
+   "LWZ-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.104601386749849,
+    "missing_forecasts": 0,
+    "calibration_ratio": 3.517679536476577,
+    "ell": 1.2593428443755457,
+    "qlike": -7.56395892025833,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.7181122156482492,
+    "enh": 2.2688381350439215,
+    "max_weight": 0.4971583664282785,
+    "short_share": -0.666064792909743,
+    "net_wealth_5bp": 12.350934981431443,
+    "max_drawdown_5bp": 0.6952407063375068,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.1431024382132908,
+      "calibration_ratio": 4.415712585452905
+     },
+     "1930s": {
+      "ann_vol": 0.16570316058339965,
+      "calibration_ratio": 3.932185363612637
+     },
+     "1940s": {
+      "ann_vol": 0.07286774866836929,
+      "calibration_ratio": 2.5019278858282563
+     },
+     "1950s": {
+      "ann_vol": 0.048625244460946626,
+      "calibration_ratio": 2.6002638136629828
+     },
+     "1960s": {
+      "ann_vol": 0.06940565155519339,
+      "calibration_ratio": 3.0322156668383546
+     },
+     "1970s": {
+      "ann_vol": 0.09994451422678059,
+      "calibration_ratio": 3.08443227985831
+     }
+    }
+   },
+   "LWZ-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.1326647813262053,
+    "missing_forecasts": 0,
+    "calibration_ratio": 2.329837610031162,
+    "ell": 0.8469055469839699,
+    "qlike": -8.461774357112022,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.267062142125553,
+    "enh": 3.199679299003679,
+    "max_weight": 0.5344672535568301,
+    "short_share": -8.287488581592277e-22,
+    "net_wealth_5bp": 17.55810879444012,
+    "max_drawdown_5bp": 0.7954303267922322,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.17565788720128486,
+      "calibration_ratio": 2.7489391738795996
+     },
+     "1930s": {
+      "ann_vol": 0.22225024401384322,
+      "calibration_ratio": 2.613652212357594
+     },
+     "1940s": {
+      "ann_vol": 0.08088576573550232,
+      "calibration_ratio": 1.5490032809940337
+     },
+     "1950s": {
+      "ann_vol": 0.055289809907225776,
+      "calibration_ratio": 1.6325751625187988
+     },
+     "1960s": {
+      "ann_vol": 0.07371410887774522,
+      "calibration_ratio": 1.835962749816344
+     },
+     "1970s": {
+      "ann_vol": 0.11382700083209589,
+      "calibration_ratio": 1.6151185378043473
+     }
+    }
+   },
+   "SPEC-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.09905193302172788,
+    "missing_forecasts": 0,
+    "calibration_ratio": 2.7454483500617193,
+    "ell": 1.0113934073617115,
+    "qlike": -8.476752260147528,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.391489077376489,
+    "enh": 2.484909450887136,
+    "max_weight": 0.49531060102726765,
+    "short_share": -0.5177153873204691,
+    "net_wealth_5bp": 11.654250721138418,
+    "max_drawdown_5bp": 0.6771830720966753,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.13459915761341223,
+      "calibration_ratio": 3.623912053921063
+     },
+     "1930s": {
+      "ann_vol": 0.15589940631058,
+      "calibration_ratio": 2.8204470690228374
+     },
+     "1940s": {
+      "ann_vol": 0.07077008137504932,
+      "calibration_ratio": 2.3703083094209036
+     },
+     "1950s": {
+      "ann_vol": 0.04585988040128348,
+      "calibration_ratio": 2.1364114677597366
+     },
+     "1960s": {
+      "ann_vol": 0.06757609273102112,
+      "calibration_ratio": 2.6938380704203886
+     },
+     "1970s": {
+      "ann_vol": 0.09065722137833136,
+      "calibration_ratio": 2.626563785315304
+     }
+    }
+   },
+   "SPEC-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.1360365692777299,
+    "missing_forecasts": 0,
+    "calibration_ratio": 2.151438705011178,
+    "ell": 0.7670691704926584,
+    "qlike": -8.653140601818807,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.2520471820911535,
+    "enh": 2.7075296577010755,
+    "max_weight": 0.598060240429804,
+    "short_share": -1.0026669689530072e-21,
+    "net_wealth_5bp": 14.526587247813728,
+    "max_drawdown_5bp": 0.7957002604861829,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.16991312177246332,
+      "calibration_ratio": 2.327154784280374
+     },
+     "1930s": {
+      "ann_vol": 0.23118231956111931,
+      "calibration_ratio": 2.4437643758123038
+     },
+     "1940s": {
+      "ann_vol": 0.08073812975977367,
+      "calibration_ratio": 1.3780359991218045
+     },
+     "1950s": {
+      "ann_vol": 0.055102665980393685,
+      "calibration_ratio": 1.4623308262819747
+     },
+     "1960s": {
+      "ann_vol": 0.07381063958283923,
+      "calibration_ratio": 1.6677836712732983
+     },
+     "1970s": {
+      "ann_vol": 0.10930596868526507,
+      "calibration_ratio": 1.422893212423614
+     }
+    }
+   },
+   "QIS-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.09906960192348467,
+    "missing_forecasts": 0,
+    "calibration_ratio": 2.519295015537567,
+    "ell": 0.9260563483312764,
+    "qlike": -8.765510434129226,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.687703069541727,
+    "enh": 3.565432261461287,
+    "max_weight": 0.32619493812504563,
+    "short_share": -0.622500051960057,
+    "net_wealth_5bp": 17.17420432206136,
+    "max_drawdown_5bp": 0.6684940756456516,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.15271666488076843,
+      "calibration_ratio": 4.240978233045622
+     },
+     "1930s": {
+      "ann_vol": 0.1498889562661039,
+      "calibration_ratio": 2.6017571924524905
+     },
+     "1940s": {
+      "ann_vol": 0.07313567695325376,
+      "calibration_ratio": 2.0615109285109523
+     },
+     "1950s": {
+      "ann_vol": 0.05082415850238207,
+      "calibration_ratio": 1.9459781016229194
+     },
+     "1960s": {
+      "ann_vol": 0.06862601403930509,
+      "calibration_ratio": 2.2781014739088294
+     },
+     "1970s": {
+      "ann_vol": 0.09561297882849053,
+      "calibration_ratio": 2.2684839867257662
+     }
+    }
+   },
+   "QIS-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.1223764184205222,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.6622788696917588,
+    "ell": 0.509634666596105,
+    "qlike": -8.880651689866468,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.25863537974810474,
+    "enh": 4.855943054300012,
+    "max_weight": 0.38286644167482387,
+    "short_share": -6.929084981401542e-22,
+    "net_wealth_5bp": 21.731537859817564,
+    "max_drawdown_5bp": 0.7914624112357767,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.17925749057541698,
+      "calibration_ratio": 2.398263859727736
+     },
+     "1930s": {
+      "ann_vol": 0.19600395537537596,
+      "calibration_ratio": 1.7288940850907106
+     },
+     "1940s": {
+      "ann_vol": 0.08177899566301124,
+      "calibration_ratio": 1.2891995259634657
+     },
+     "1950s": {
+      "ann_vol": 0.05654821186282192,
+      "calibration_ratio": 1.3071404403295546
+     },
+     "1960s": {
+      "ann_vol": 0.074648783400275,
+      "calibration_ratio": 1.5641912567617273
+     },
+     "1970s": {
+      "ann_vol": 0.11404601790046436,
+      "calibration_ratio": 1.4224945436852592
+     }
+    }
+   },
+   "EW": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.17589990363904925,
+    "missing_forecasts": 11806,
+    "turnover_one_way_monthly": 0.014637291554351006,
+    "enh": 32.0,
+    "max_weight": 0.03125,
+    "short_share": 0.0,
+    "net_wealth_5bp": 55.646856171137884,
+    "max_drawdown_5bp": 0.849607617600799,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.2659629130875109
+     },
+     "1930s": {
+      "ann_vol": 0.2757164424136757
+     },
+     "1940s": {
+      "ann_vol": 0.12790694991290733
+     },
+     "1950s": {
+      "ann_vol": 0.09045261117305772
+     },
+     "1960s": {
+      "ann_vol": 0.10064131043161323
+     },
+     "1970s": {
+      "ann_vol": 0.16159056118707535
+     }
+    }
+   },
+   "EWforecast-S": {
+    "qlike": -8.335523841035657,
+    "ell": 0.019186841942626764,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-LW": {
+    "qlike": -8.246936462036743,
+    "ell": 0.14432319925869025,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-LWZ": {
+    "qlike": -8.262167161798907,
+    "ell": 0.12352619774686996,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-SPEC": {
+    "qlike": -8.327354245548042,
+    "ell": 0.02612580321964786,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-QIS": {
+    "qlike": -8.283934694736267,
+    "ell": 0.05203308525463174,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "SC-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.11765975853076226,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.8631181401490189,
+    "ell": 0.623516009174452,
+    "qlike": -8.879725931243815,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 1.415461779283429,
+    "enh": 1.3399152491945188,
+    "max_weight": 0.5945849228146507,
+    "short_share": -1.1923401143729075,
+    "net_wealth_5bp": 8.699584525336586,
+    "max_drawdown_5bp": 0.6975178333917442,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.15681622869531373,
+      "calibration_ratio": 2.2988626646948225
+     },
+     "1930s": {
+      "ann_vol": 0.1831717984720876,
+      "calibration_ratio": 2.09579491891509
+     },
+     "1940s": {
+      "ann_vol": 0.08550894620486334,
+      "calibration_ratio": 1.402434908849809
+     },
+     "1950s": {
+      "ann_vol": 0.05715033217147132,
+      "calibration_ratio": 1.4185534228639018
+     },
+     "1960s": {
+      "ann_vol": 0.08118409314744328,
+      "calibration_ratio": 1.5383686479841445
+     },
+     "1970s": {
+      "ann_vol": 0.11983284164173665,
+      "calibration_ratio": 1.6916870220030649
+     }
+    }
+   }
+  },
+  "126": {
+   "S-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.09343354460934591,
+    "missing_forecasts": 0,
+    "calibration_ratio": 2.8353548228499954,
+    "ell": 1.0439777358105735,
+    "qlike": -8.722904872264314,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.6135115778307353,
+    "enh": 1.739746040556696,
+    "max_weight": 0.5519616276168272,
+    "short_share": -0.8656669723808811,
+    "net_wealth_5bp": 12.25245946490394,
+    "max_drawdown_5bp": 0.5311357436352293,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.146333427071056,
+      "calibration_ratio": 5.201774563465854
+     },
+     "1930s": {
+      "ann_vol": 0.13559618358491027,
+      "calibration_ratio": 2.7786847200725915
+     },
+     "1940s": {
+      "ann_vol": 0.07495625196942989,
+      "calibration_ratio": 2.5184885738042
+     },
+     "1950s": {
+      "ann_vol": 0.047744008166265735,
+      "calibration_ratio": 2.4275289165318794
+     },
+     "1960s": {
+      "ann_vol": 0.07058455968055045,
+      "calibration_ratio": 2.8128063174352014
+     },
+     "1970s": {
+      "ann_vol": 0.0906577480399107,
+      "calibration_ratio": 2.2223065996749867
+     }
+    }
+   },
+   "S-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.10914508615805388,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.341197257076333,
+    "ell": 0.29506818110529365,
+    "qlike": -9.192660266234777,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.14958654923004205,
+    "enh": 2.796318818247465,
+    "max_weight": 0.5776379941468756,
+    "short_share": -1.076410708266262e-21,
+    "net_wealth_5bp": 17.845670875771305,
+    "max_drawdown_5bp": 0.7494825900934914,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.16918369588881904,
+      "calibration_ratio": 2.8299805768468844
+     },
+     "1930s": {
+      "ann_vol": 0.16823036280462483,
+      "calibration_ratio": 1.2483308415465817
+     },
+     "1940s": {
+      "ann_vol": 0.07864724393117453,
+      "calibration_ratio": 1.2247029873330306
+     },
+     "1950s": {
+      "ann_vol": 0.05443577868419709,
+      "calibration_ratio": 1.340901902942488
+     },
+     "1960s": {
+      "ann_vol": 0.06988264463454075,
+      "calibration_ratio": 1.4120417676981298
+     },
+     "1970s": {
+      "ann_vol": 0.10880791151676619,
+      "calibration_ratio": 1.248208919868287
+     }
+    }
+   },
+   "LW-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.09095863454891366,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.682433051060763,
+    "ell": 0.5229374119641093,
+    "qlike": -9.380410633736531,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.3912129242032121,
+    "enh": 3.235047409539775,
+    "max_weight": 0.34523822671344745,
+    "short_share": -0.636766571455724,
+    "net_wealth_5bp": 23.9031812301526,
+    "max_drawdown_5bp": 0.6092342087181721,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.14543165168362138,
+      "calibration_ratio": 3.3542615438288808
+     },
+     "1930s": {
+      "ann_vol": 0.13238834924713172,
+      "calibration_ratio": 1.5254311832962006
+     },
+     "1940s": {
+      "ann_vol": 0.0717894680177951,
+      "calibration_ratio": 1.6048845650706862
+     },
+     "1950s": {
+      "ann_vol": 0.04649175507467069,
+      "calibration_ratio": 1.494200169548841
+     },
+     "1960s": {
+      "ann_vol": 0.06782693408015429,
+      "calibration_ratio": 1.9521030943790252
+     },
+     "1970s": {
+      "ann_vol": 0.08956567230018837,
+      "calibration_ratio": 1.6054134623822254
+     }
+    }
+   },
+   "LW-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.10996553423795039,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.2545974446729962,
+    "ell": 0.22850716413570715,
+    "qlike": -9.231166301471003,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.1392355243743428,
+    "enh": 4.234189914355487,
+    "max_weight": 0.41990230412054524,
+    "short_share": -7.365517731372951e-22,
+    "net_wealth_5bp": 22.056261945916464,
+    "max_drawdown_5bp": 0.7708190193898957,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.1720591357831776,
+      "calibration_ratio": 2.704226676907154
+     },
+     "1930s": {
+      "ann_vol": 0.1689520907234071,
+      "calibration_ratio": 1.1655627696899562
+     },
+     "1940s": {
+      "ann_vol": 0.07982406477483855,
+      "calibration_ratio": 1.1436604216160209
+     },
+     "1950s": {
+      "ann_vol": 0.05429475279851775,
+      "calibration_ratio": 1.2072667358141802
+     },
+     "1960s": {
+      "ann_vol": 0.07094738938344315,
+      "calibration_ratio": 1.3351749864195037
+     },
+     "1970s": {
+      "ann_vol": 0.1090033604749521,
+      "calibration_ratio": 1.1817377071430073
+     }
+    }
+   },
+   "LWZ-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08919790302415581,
+    "missing_forecasts": 0,
+    "calibration_ratio": 2.079746405721423,
+    "ell": 0.7344572364247248,
+    "qlike": -9.137650262963144,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.4393334593135662,
+    "enh": 2.1548796785878954,
+    "max_weight": 0.5066966362761756,
+    "short_share": -0.6714161378795369,
+    "net_wealth_5bp": 15.916170750196327,
+    "max_drawdown_5bp": 0.5729659480895392,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.14115697541114075,
+      "calibration_ratio": 4.030803081267505
+     },
+     "1930s": {
+      "ann_vol": 0.12977374216189894,
+      "calibration_ratio": 1.968432488250654
+     },
+     "1940s": {
+      "ann_vol": 0.07059034183045322,
+      "calibration_ratio": 1.8522162807130542
+     },
+     "1950s": {
+      "ann_vol": 0.04552421971071529,
+      "calibration_ratio": 1.860122954549488
+     },
+     "1960s": {
+      "ann_vol": 0.067078535975416,
+      "calibration_ratio": 2.2250150014942847
+     },
+     "1970s": {
+      "ann_vol": 0.0876505517075934,
+      "calibration_ratio": 1.78958020337734
+     }
+    }
+   },
+   "LWZ-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.10887682441230112,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.378926093739937,
+    "ell": 0.32285036000798895,
+    "qlike": -9.169142130072384,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.14537222894205085,
+    "enh": 2.991141476145948,
+    "max_weight": 0.5511559735672095,
+    "short_share": -8.799718585613984e-22,
+    "net_wealth_5bp": 18.496300689944356,
+    "max_drawdown_5bp": 0.7531611851448092,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.169540692604125,
+      "calibration_ratio": 2.984026003605481
+     },
+     "1930s": {
+      "ann_vol": 0.16761768040537078,
+      "calibration_ratio": 1.2774407638270542
+     },
+     "1940s": {
+      "ann_vol": 0.07846652795010192,
+      "calibration_ratio": 1.265949872508859
+     },
+     "1950s": {
+      "ann_vol": 0.054287302745766854,
+      "calibration_ratio": 1.398008680167447
+     },
+     "1960s": {
+      "ann_vol": 0.0698876130178568,
+      "calibration_ratio": 1.4522393390237072
+     },
+     "1970s": {
+      "ann_vol": 0.1085555314168375,
+      "calibration_ratio": 1.265201426491474
+     }
+    }
+   },
+   "SPEC-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08642005054973691,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.7865351823700204,
+    "ell": 0.5824539308565402,
+    "qlike": -9.360680666438082,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.22422245263028237,
+    "enh": 2.3447159723459117,
+    "max_weight": 0.49612467469314575,
+    "short_share": -0.5594394580813573,
+    "net_wealth_5bp": 15.902029597385837,
+    "max_drawdown_5bp": 0.5944607202852696,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.13305240777459776,
+      "calibration_ratio": 3.447983543606586
+     },
+     "1930s": {
+      "ann_vol": 0.12504814834745315,
+      "calibration_ratio": 1.535400817812921
+     },
+     "1940s": {
+      "ann_vol": 0.06948343969850371,
+      "calibration_ratio": 1.9285148003978987
+     },
+     "1950s": {
+      "ann_vol": 0.044751009282692905,
+      "calibration_ratio": 1.7863236893311314
+     },
+     "1960s": {
+      "ann_vol": 0.06568399971962258,
+      "calibration_ratio": 2.167147580374145
+     },
+     "1970s": {
+      "ann_vol": 0.08865584538480292,
+      "calibration_ratio": 2.1071303728819917
+     }
+    }
+   },
+   "SPEC-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.10933784126256216,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.2432034631964912,
+    "ell": 0.21912010094301204,
+    "qlike": -9.240651517379069,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.13715590658693894,
+    "enh": 2.6334097154576535,
+    "max_weight": 0.5980626148049032,
+    "short_share": -1.0198912787805326e-21,
+    "net_wealth_5bp": 16.67016647038834,
+    "max_drawdown_5bp": 0.735479725305177,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.16596526013591678,
+      "calibration_ratio": 2.5897026766098916
+     },
+     "1930s": {
+      "ann_vol": 0.16924393695995874,
+      "calibration_ratio": 1.1428006125935308
+     },
+     "1940s": {
+      "ann_vol": 0.07893144114573114,
+      "calibration_ratio": 1.1795644519409927
+     },
+     "1950s": {
+      "ann_vol": 0.05414686304809027,
+      "calibration_ratio": 1.296763675336997
+     },
+     "1960s": {
+      "ann_vol": 0.07009707874589285,
+      "calibration_ratio": 1.3540168334244056
+     },
+     "1970s": {
+      "ann_vol": 0.10723403293514398,
+      "calibration_ratio": 1.2049757756980701
+     }
+    }
+   },
+   "QIS-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.09021140038614402,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.908066085260633,
+    "ell": 0.6484864922370087,
+    "qlike": -9.366087017970177,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.43572351396758974,
+    "enh": 2.7903189500087486,
+    "max_weight": 0.41032773149586754,
+    "short_share": -0.6482379499628746,
+    "net_wealth_5bp": 18.694476120735796,
+    "max_drawdown_5bp": 0.5739113952155696,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.14695083657298105,
+      "calibration_ratio": 3.8786900730722236
+     },
+     "1930s": {
+      "ann_vol": 0.13032838601221086,
+      "calibration_ratio": 1.803256503092831
+     },
+     "1940s": {
+      "ann_vol": 0.07165873443687154,
+      "calibration_ratio": 1.7357623138936578
+     },
+     "1950s": {
+      "ann_vol": 0.046767542546924806,
+      "calibration_ratio": 1.5833394676608858
+     },
+     "1960s": {
+      "ann_vol": 0.06697672352933823,
+      "calibration_ratio": 1.9572526655616123
+     },
+     "1970s": {
+      "ann_vol": 0.09060269142058018,
+      "calibration_ratio": 1.7240485675376196
+     }
+    }
+   },
+   "QIS-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.10916611051169081,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.250884128155578,
+    "ell": 0.22557043570503343,
+    "qlike": -9.254614926992497,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.14482468930402928,
+    "enh": 3.7103974817304644,
+    "max_weight": 0.4671311252489538,
+    "short_share": -7.889944169725915e-22,
+    "net_wealth_5bp": 22.112289614089605,
+    "max_drawdown_5bp": 0.7599404201820954,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.17115425372101692,
+      "calibration_ratio": 2.700889814983454
+     },
+     "1930s": {
+      "ann_vol": 0.1675249650480611,
+      "calibration_ratio": 1.1666640112227329
+     },
+     "1940s": {
+      "ann_vol": 0.07906094610654042,
+      "calibration_ratio": 1.1268035938351526
+     },
+     "1950s": {
+      "ann_vol": 0.054359315001481306,
+      "calibration_ratio": 1.1815337315925325
+     },
+     "1960s": {
+      "ann_vol": 0.07038444425580774,
+      "calibration_ratio": 1.3237026913529337
+     },
+     "1970s": {
+      "ann_vol": 0.10990971365568519,
+      "calibration_ratio": 1.193346835312542
+     }
+    }
+   },
+   "EW": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.17589990363904925,
+    "missing_forecasts": 11806,
+    "turnover_one_way_monthly": 0.014637291554351006,
+    "enh": 32.0,
+    "max_weight": 0.03125,
+    "short_share": 0.0,
+    "net_wealth_5bp": 55.646856171137884,
+    "max_drawdown_5bp": 0.849607617600799,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.2659629130875109
+     },
+     "1930s": {
+      "ann_vol": 0.2757164424136757
+     },
+     "1940s": {
+      "ann_vol": 0.12790694991290733
+     },
+     "1950s": {
+      "ann_vol": 0.09045261117305772
+     },
+     "1960s": {
+      "ann_vol": 0.10064131043161323
+     },
+     "1970s": {
+      "ann_vol": 0.16159056118707535
+     }
+    }
+   },
+   "EWforecast-S": {
+    "qlike": -8.368489513403409,
+    "ell": 0.008348810750506142,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-LW": {
+    "qlike": -8.32726227358786,
+    "ell": 0.08835694081200496,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-LWZ": {
+    "qlike": -8.34364759371217,
+    "ell": 0.07448180294843493,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-SPEC": {
+    "qlike": -8.365033506916685,
+    "ell": 0.012970487922810081,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-QIS": {
+    "qlike": -8.352857160553722,
+    "ell": 0.023775463050379753,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "SC-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.09343354460934591,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.586448531832736,
+    "ell": 0.4633085386773186,
+    "qlike": -9.498315051959707,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.6135115778307353,
+    "enh": 1.739746040556696,
+    "max_weight": 0.5519616276168272,
+    "short_share": -0.8656669723808811,
+    "net_wealth_5bp": 12.25245946490394,
+    "max_drawdown_5bp": 0.5311357436352293,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.146333427071056,
+      "calibration_ratio": 2.910516720034466
+     },
+     "1930s": {
+      "ann_vol": 0.13559618358491027,
+      "calibration_ratio": 1.5547402600406168
+     },
+     "1940s": {
+      "ann_vol": 0.07495625196942989,
+      "calibration_ratio": 1.409154321057112
+     },
+     "1950s": {
+      "ann_vol": 0.047744008166265735,
+      "calibration_ratio": 1.358260227107123
+     },
+     "1960s": {
+      "ann_vol": 0.07058455968055045,
+      "calibration_ratio": 1.5738321061839815
+     },
+     "1970s": {
+      "ann_vol": 0.0906577480399107,
+      "calibration_ratio": 1.243433454580052
+     }
+    }
+   }
+  },
+  "252": {
+   "S-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08671933113254354,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.8507284863886784,
+    "ell": 0.6174836205362011,
+    "qlike": -9.463440841029374,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.3085036775724567,
+    "enh": 1.9017987337971347,
+    "max_weight": 0.5298254419813633,
+    "short_share": -0.7480862240209979,
+    "net_wealth_5bp": 12.7070243558249,
+    "max_drawdown_5bp": 0.5036973753944813,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.13106447807805166,
+      "calibration_ratio": 3.633812845139795
+     },
+     "1930s": {
+      "ann_vol": 0.12423591087881121,
+      "calibration_ratio": 1.730391055340673
+     },
+     "1940s": {
+      "ann_vol": 0.07121957824479357,
+      "calibration_ratio": 1.7126530879243065
+     },
+     "1950s": {
+      "ann_vol": 0.04451865362608136,
+      "calibration_ratio": 1.6862665661293184
+     },
+     "1960s": {
+      "ann_vol": 0.06845487313520225,
+      "calibration_ratio": 1.971142043402947
+     },
+     "1970s": {
+      "ann_vol": 0.08691998389045885,
+      "calibration_ratio": 1.7658517466995214
+     }
+    }
+   },
+   "S-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.10850229281446064,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.2400063304269067,
+    "ell": 0.21667646749834213,
+    "qlike": -9.351585912994729,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.08236352728964307,
+    "enh": 2.76360046150431,
+    "max_weight": 0.5757665562190355,
+    "short_share": -1.0032680324921166e-21,
+    "net_wealth_5bp": 19.209085742885566,
+    "max_drawdown_5bp": 0.7163677564626147,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.1607529309385162,
+      "calibration_ratio": 3.009889410058465
+     },
+     "1930s": {
+      "ann_vol": 0.16833169823296223,
+      "calibration_ratio": 1.1469819351744268
+     },
+     "1940s": {
+      "ann_vol": 0.07800616783185621,
+      "calibration_ratio": 1.1198226489897947
+     },
+     "1950s": {
+      "ann_vol": 0.05346613045191706,
+      "calibration_ratio": 1.227727417861411
+     },
+     "1960s": {
+      "ann_vol": 0.07131495925032921,
+      "calibration_ratio": 1.3744227424276931
+     },
+     "1970s": {
+      "ann_vol": 0.10454465668889973,
+      "calibration_ratio": 1.1924752607953326
+     }
+    }
+   },
+   "LW-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08623723812907723,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.42818235926608,
+    "ell": 0.3587925963310312,
+    "qlike": -9.641895276664476,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.23736718183636155,
+    "enh": 2.7757423406218638,
+    "max_weight": 0.3965747062429516,
+    "short_share": -0.6368305821997086,
+    "net_wealth_5bp": 18.092432278653728,
+    "max_drawdown_5bp": 0.5653025142561352,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.13332145046527197,
+      "calibration_ratio": 3.090365464650425
+     },
+     "1930s": {
+      "ann_vol": 0.1242944842100805,
+      "calibration_ratio": 1.2803069321642848
+     },
+     "1940s": {
+      "ann_vol": 0.06930709833443083,
+      "calibration_ratio": 1.354146237815815
+     },
+     "1950s": {
+      "ann_vol": 0.04415014629235624,
+      "calibration_ratio": 1.3078653749111453
+     },
+     "1960s": {
+      "ann_vol": 0.06721951748639506,
+      "calibration_ratio": 1.664923104813928
+     },
+     "1970s": {
+      "ann_vol": 0.08611930448746333,
+      "calibration_ratio": 1.4890578813335955
+     }
+    }
+   },
+   "LW-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.1086463221100328,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.1811758178649552,
+    "ell": 0.1682111305670474,
+    "qlike": -9.371264361229642,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.07905982162672683,
+    "enh": 3.550556862104057,
+    "max_weight": 0.4731473615871746,
+    "short_share": -8.3390545858140245e-22,
+    "net_wealth_5bp": 22.156091116179297,
+    "max_drawdown_5bp": 0.7296714496940486,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.16404135058885205,
+      "calibration_ratio": 3.0090423506737562
+     },
+     "1930s": {
+      "ann_vol": 0.16814491099178172,
+      "calibration_ratio": 1.0915196851093936
+     },
+     "1940s": {
+      "ann_vol": 0.07820691461366006,
+      "calibration_ratio": 1.0531298706793273
+     },
+     "1950s": {
+      "ann_vol": 0.052953518180536154,
+      "calibration_ratio": 1.125842897298607
+     },
+     "1960s": {
+      "ann_vol": 0.07142112336375063,
+      "calibration_ratio": 1.3034948155315076
+     },
+     "1970s": {
+      "ann_vol": 0.10495028539755127,
+      "calibration_ratio": 1.1633697419359874
+     }
+    }
+   },
+   "LWZ-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08532989148759494,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.6356128416984546,
+    "ell": 0.49408839877915445,
+    "qlike": -9.56023219555265,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.2576180844578547,
+    "enh": 2.1300442857338298,
+    "max_weight": 0.504249691053745,
+    "short_share": -0.6555776099853975,
+    "net_wealth_5bp": 14.071702238569664,
+    "max_drawdown_5bp": 0.5395403261131908,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.1296390505981973,
+      "calibration_ratio": 3.3459851897779966
+     },
+     "1930s": {
+      "ann_vol": 0.1226700361937505,
+      "calibration_ratio": 1.5037033046737573
+     },
+     "1940s": {
+      "ann_vol": 0.06904452736063184,
+      "calibration_ratio": 1.4997371839230038
+     },
+     "1950s": {
+      "ann_vol": 0.04392151909665031,
+      "calibration_ratio": 1.5311219881458564
+     },
+     "1960s": {
+      "ann_vol": 0.06730797248768318,
+      "calibration_ratio": 1.8278412742351717
+     },
+     "1970s": {
+      "ann_vol": 0.08572905192676858,
+      "calibration_ratio": 1.6197633273971654
+     }
+    }
+   },
+   "LWZ-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.10835324530808972,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.2623872596602839,
+    "ell": 0.23459087960687508,
+    "qlike": -9.346204826538063,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.0807583267008938,
+    "enh": 2.8797499518398957,
+    "max_weight": 0.559465867663983,
+    "short_share": -8.690208638774996e-22,
+    "net_wealth_5bp": 19.6589945585375,
+    "max_drawdown_5bp": 0.7177805818913385,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.16131122980530435,
+      "calibration_ratio": 3.1279277429686956
+     },
+     "1930s": {
+      "ann_vol": 0.1680697589911078,
+      "calibration_ratio": 1.165410619818768
+     },
+     "1940s": {
+      "ann_vol": 0.07777044094455829,
+      "calibration_ratio": 1.1411613417225188
+     },
+     "1950s": {
+      "ann_vol": 0.053118105487885287,
+      "calibration_ratio": 1.2455332012322238
+     },
+     "1960s": {
+      "ann_vol": 0.07129195280902563,
+      "calibration_ratio": 1.399733237332814
+     },
+     "1970s": {
+      "ann_vol": 0.10456079710792243,
+      "calibration_ratio": 1.2074519061161013
+     }
+    }
+   },
+   "SPEC-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08600889260128144,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.593669765290806,
+    "ell": 0.468065109354187,
+    "qlike": -9.523755628781577,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.13844539315457458,
+    "enh": 2.265593921666099,
+    "max_weight": 0.4916917772760878,
+    "short_share": -0.5926593128705774,
+    "net_wealth_5bp": 14.80443649081459,
+    "max_drawdown_5bp": 0.5859816879753359,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.12663397352440217,
+      "calibration_ratio": 3.263103794636544
+     },
+     "1930s": {
+      "ann_vol": 0.124471286205824,
+      "calibration_ratio": 1.3513735523960304
+     },
+     "1940s": {
+      "ann_vol": 0.06884249904219295,
+      "calibration_ratio": 1.7064017131670328
+     },
+     "1950s": {
+      "ann_vol": 0.04472914937508642,
+      "calibration_ratio": 1.6443504670823357
+     },
+     "1960s": {
+      "ann_vol": 0.0677704017965602,
+      "calibration_ratio": 2.0339000613442675
+     },
+     "1970s": {
+      "ann_vol": 0.08844656077452613,
+      "calibration_ratio": 2.058465756262268
+     }
+    }
+   },
+   "SPEC-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.10823470246685503,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.1354155079805484,
+    "ell": 0.12855280136298952,
+    "qlike": -9.361438024608498,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.07893363834867426,
+    "enh": 2.621742940409616,
+    "max_weight": 0.591097089293028,
+    "short_share": -9.430773030113052e-22,
+    "net_wealth_5bp": 19.005414322476895,
+    "max_drawdown_5bp": 0.6995565531784966,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.15999694904770853,
+      "calibration_ratio": 2.832019029574209
+     },
+     "1930s": {
+      "ann_vol": 0.16746523686182388,
+      "calibration_ratio": 1.020943926814267
+     },
+     "1940s": {
+      "ann_vol": 0.07844877392938693,
+      "calibration_ratio": 1.092262980015987
+     },
+     "1950s": {
+      "ann_vol": 0.05357641098303075,
+      "calibration_ratio": 1.2066803142778828
+     },
+     "1960s": {
+      "ann_vol": 0.07192713079434311,
+      "calibration_ratio": 1.3224853403771673
+     },
+     "1970s": {
+      "ann_vol": 0.10213443318010927,
+      "calibration_ratio": 1.1438233536223932
+     }
+    }
+   },
+   "QIS-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08594148848946102,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.5744835785445968,
+    "ell": 0.4562371814531192,
+    "qlike": -9.627053914234962,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.26134851044675933,
+    "enh": 2.427666975450537,
+    "max_weight": 0.4531595849708439,
+    "short_share": -0.6520457297579701,
+    "net_wealth_5bp": 16.79939223075843,
+    "max_drawdown_5bp": 0.5330381638674027,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.1334735672127377,
+      "calibration_ratio": 3.2983075516254865
+     },
+     "1930s": {
+      "ann_vol": 0.12332102135246321,
+      "calibration_ratio": 1.453740261693325
+     },
+     "1940s": {
+      "ann_vol": 0.06971505295420678,
+      "calibration_ratio": 1.4595678859819543
+     },
+     "1950s": {
+      "ann_vol": 0.044197438333707983,
+      "calibration_ratio": 1.3810660947859004
+     },
+     "1960s": {
+      "ann_vol": 0.06684280030445588,
+      "calibration_ratio": 1.7037873743774519
+     },
+     "1970s": {
+      "ann_vol": 0.08688477483200287,
+      "calibration_ratio": 1.5773642543858115
+     }
+    }
+   },
+   "QIS-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.10849925717140849,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.1925567379027449,
+    "ell": 0.17781179815397385,
+    "qlike": -9.377024883225646,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.08126303052234858,
+    "enh": 3.202186081033798,
+    "max_weight": 0.5135065605331341,
+    "short_share": -9.227039403436705e-22,
+    "net_wealth_5bp": 22.28992005755664,
+    "max_drawdown_5bp": 0.7209839171216241,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.16250819849244202,
+      "calibration_ratio": 2.933113731554362
+     },
+     "1930s": {
+      "ann_vol": 0.16814480434331788,
+      "calibration_ratio": 1.1094205529394292
+     },
+     "1940s": {
+      "ann_vol": 0.07784319225205083,
+      "calibration_ratio": 1.0526675946728326
+     },
+     "1950s": {
+      "ann_vol": 0.05327156171098366,
+      "calibration_ratio": 1.1344287742190209
+     },
+     "1960s": {
+      "ann_vol": 0.071203093671297,
+      "calibration_ratio": 1.3123026556018578
+     },
+     "1970s": {
+      "ann_vol": 0.10547064222733693,
+      "calibration_ratio": 1.1661300736483544
+     }
+    }
+   },
+   "EW": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.17589990363904925,
+    "missing_forecasts": 11806,
+    "turnover_one_way_monthly": 0.014637291554351006,
+    "enh": 32.0,
+    "max_weight": 0.03125,
+    "short_share": 0.0,
+    "net_wealth_5bp": 55.646856171137884,
+    "max_drawdown_5bp": 0.849607617600799,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.2659629130875109
+     },
+     "1930s": {
+      "ann_vol": 0.2757164424136757
+     },
+     "1940s": {
+      "ann_vol": 0.12790694991290733
+     },
+     "1950s": {
+      "ann_vol": 0.09045261117305772
+     },
+     "1960s": {
+      "ann_vol": 0.10064131043161323
+     },
+     "1970s": {
+      "ann_vol": 0.16159056118707535
+     }
+    }
+   },
+   "EWforecast-S": {
+    "qlike": -8.403591996845805,
+    "ell": 0.005276966402395888,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-LW": {
+    "qlike": -8.393095586955074,
+    "ell": 0.05397792618282876,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-LWZ": {
+    "qlike": -8.395074038269959,
+    "ell": 0.04537204009199136,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-SPEC": {
+    "qlike": -8.402936254664542,
+    "ell": 0.007583724457178587,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-QIS": {
+    "qlike": -8.39942315686967,
+    "ell": 0.011412868786107033,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "SC-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08671933113254354,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.4153666424477225,
+    "ell": 0.34929289133139396,
+    "qlike": -9.674144289373833,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.3085036775724567,
+    "enh": 1.9017987337971347,
+    "max_weight": 0.5298254419813633,
+    "short_share": -0.7480862240209979,
+    "net_wealth_5bp": 12.7070243558249,
+    "max_drawdown_5bp": 0.5036973753944813,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.13106447807805166,
+      "calibration_ratio": 2.779001632997387
+     },
+     "1930s": {
+      "ann_vol": 0.12423591087881121,
+      "calibration_ratio": 1.3233371594652956
+     },
+     "1940s": {
+      "ann_vol": 0.07121957824479357,
+      "calibration_ratio": 1.3097718377173504
+     },
+     "1950s": {
+      "ann_vol": 0.04451865362608136,
+      "calibration_ratio": 1.2895924310493738
+     },
+     "1960s": {
+      "ann_vol": 0.06845487313520225,
+      "calibration_ratio": 1.5074543436691115
+     },
+     "1970s": {
+      "ann_vol": 0.08691998389045885,
+      "calibration_ratio": 1.3504561453330626
+     }
+    }
+   }
+  },
+  "504": {
+   "S-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08744660728779106,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.5742267023419627,
+    "ell": 0.45591253262539166,
+    "qlike": -9.562196768580575,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.16869488232801663,
+    "enh": 2.037632192014818,
+    "max_weight": 0.5127480421843175,
+    "short_share": -0.6806101774571742,
+    "net_wealth_5bp": 16.583972730443833,
+    "max_drawdown_5bp": 0.5640917246881598,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.12806870773199025,
+      "calibration_ratio": 3.6455459894075912
+     },
+     "1930s": {
+      "ann_vol": 0.1278489778129306,
+      "calibration_ratio": 1.5055170401191642
+     },
+     "1940s": {
+      "ann_vol": 0.07007886958261518,
+      "calibration_ratio": 1.322869822668213
+     },
+     "1950s": {
+      "ann_vol": 0.043258856249768135,
+      "calibration_ratio": 1.4062191799762727
+     },
+     "1960s": {
+      "ann_vol": 0.0687849486686789,
+      "calibration_ratio": 1.6517176068724961
+     },
+     "1970s": {
+      "ann_vol": 0.0825395581793954,
+      "calibration_ratio": 1.730650163916774
+     }
+    }
+   },
+   "S-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.1129870309646747,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.2594534933743573,
+    "ell": 0.23233906052849562,
+    "qlike": -9.267030888509517,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.04776356850330892,
+    "enh": 2.9465204683857387,
+    "max_weight": 0.5555271874708015,
+    "short_share": -1.0833446836831548e-21,
+    "net_wealth_5bp": 24.260103807044917,
+    "max_drawdown_5bp": 0.7089571501891581,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.16440014889180538,
+      "calibration_ratio": 3.865535202133063
+     },
+     "1930s": {
+      "ann_vol": 0.17805553137670554,
+      "calibration_ratio": 1.1872847161643116
+     },
+     "1940s": {
+      "ann_vol": 0.07941133163200768,
+      "calibration_ratio": 1.0242566596674776
+     },
+     "1950s": {
+      "ann_vol": 0.05279125112599004,
+      "calibration_ratio": 1.1460214587231545
+     },
+     "1960s": {
+      "ann_vol": 0.07336100931944298,
+      "calibration_ratio": 1.3488820602086207
+     },
+     "1970s": {
+      "ann_vol": 0.10243933850195534,
+      "calibration_ratio": 1.5141093652273263
+     }
+    }
+   },
+   "LW-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08740290658008508,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.3747182172088306,
+    "ell": 0.32066433542109674,
+    "qlike": -9.631987709955764,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.14548035032930287,
+    "enh": 2.55051561745008,
+    "max_weight": 0.4281283031183287,
+    "short_share": -0.6249322202099055,
+    "net_wealth_5bp": 20.043930546633966,
+    "max_drawdown_5bp": 0.6040796948296744,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.1314829391774302,
+      "calibration_ratio": 3.4628269935072002
+     },
+     "1930s": {
+      "ann_vol": 0.12800678235946594,
+      "calibration_ratio": 1.2720833868350325
+     },
+     "1940s": {
+      "ann_vol": 0.06893837557166484,
+      "calibration_ratio": 1.1812524770830235
+     },
+     "1950s": {
+      "ann_vol": 0.043195213524527744,
+      "calibration_ratio": 1.2194539288028212
+     },
+     "1960s": {
+      "ann_vol": 0.06816882866082886,
+      "calibration_ratio": 1.5249010282001334
+     },
+     "1970s": {
+      "ann_vol": 0.08304491459180639,
+      "calibration_ratio": 1.6451068256693457
+     }
+    }
+   },
+   "LW-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.1130368930294515,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.2236731449240368,
+    "ell": 0.20363030613649458,
+    "qlike": -9.286356852838622,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.04662077968070871,
+    "enh": 3.352337643478249,
+    "max_weight": 0.49750507164819036,
+    "short_share": -9.769861430136431e-22,
+    "net_wealth_5bp": 27.160073008698422,
+    "max_drawdown_5bp": 0.7195513209136564,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.16601651464752426,
+      "calibration_ratio": 3.857916997336633
+     },
+     "1930s": {
+      "ann_vol": 0.17821654437877227,
+      "calibration_ratio": 1.155603057756197
+     },
+     "1940s": {
+      "ann_vol": 0.07886405094537598,
+      "calibration_ratio": 0.9781457641218426
+     },
+     "1950s": {
+      "ann_vol": 0.0526548526241618,
+      "calibration_ratio": 1.0884593901859987
+     },
+     "1960s": {
+      "ann_vol": 0.07325525674717558,
+      "calibration_ratio": 1.310387062161578
+     },
+     "1970s": {
+      "ann_vol": 0.1027642143238494,
+      "calibration_ratio": 1.492565215745007
+     }
+    }
+   },
+   "LWZ-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08718839502455973,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.5006260389464103,
+    "ell": 0.40811837225410885,
+    "qlike": -9.586504604029084,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.15330270017779685,
+    "enh": 2.1772639887224403,
+    "max_weight": 0.49676094845659857,
+    "short_share": -0.6344178468981087,
+    "net_wealth_5bp": 17.601751098002484,
+    "max_drawdown_5bp": 0.5823478613667856,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.12880885913118684,
+      "calibration_ratio": 3.6067077050469103
+     },
+     "1930s": {
+      "ann_vol": 0.1276842713908733,
+      "calibration_ratio": 1.4182659805850426
+     },
+     "1940s": {
+      "ann_vol": 0.06922537672753795,
+      "calibration_ratio": 1.2594271638405923
+     },
+     "1950s": {
+      "ann_vol": 0.04302427985624727,
+      "calibration_ratio": 1.3486237184369871
+     },
+     "1960s": {
+      "ann_vol": 0.06848855273301091,
+      "calibration_ratio": 1.6150266379516727
+     },
+     "1970s": {
+      "ann_vol": 0.08250827590622893,
+      "calibration_ratio": 1.699221581666
+     }
+    }
+   },
+   "LWZ-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.11297665481844078,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.27578204294305,
+    "ell": 0.24523418862193258,
+    "qlike": -9.263767046890045,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.04730730343872568,
+    "enh": 3.0127062099222095,
+    "max_weight": 0.5467041851603718,
+    "short_share": -1.0320277376599075e-21,
+    "net_wealth_5bp": 24.59446006472702,
+    "max_drawdown_5bp": 0.7107790151813034,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.16481568564698298,
+      "calibration_ratio": 3.9654043162087422
+     },
+     "1930s": {
+      "ann_vol": 0.17804699891913361,
+      "calibration_ratio": 1.201457525853555
+     },
+     "1940s": {
+      "ann_vol": 0.07925140689319135,
+      "calibration_ratio": 1.0359398748103186
+     },
+     "1950s": {
+      "ann_vol": 0.05275212323256587,
+      "calibration_ratio": 1.1628154603596452
+     },
+     "1960s": {
+      "ann_vol": 0.07334376180854886,
+      "calibration_ratio": 1.36795261400259
+     },
+     "1970s": {
+      "ann_vol": 0.10248569702752316,
+      "calibration_ratio": 1.5261160077371991
+     }
+    }
+   },
+   "SPEC-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08989024408260075,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.5844006900058605,
+    "ell": 0.4624458931966309,
+    "qlike": -9.42684863844567,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.09713331272149851,
+    "enh": 2.2315117444015544,
+    "max_weight": 0.48614079267896493,
+    "short_share": -0.6285718879464234,
+    "net_wealth_5bp": 19.787648818281482,
+    "max_drawdown_5bp": 0.6343300844160086,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.13150334098816369,
+      "calibration_ratio": 3.889983962985432
+     },
+     "1930s": {
+      "ann_vol": 0.1324233445245337,
+      "calibration_ratio": 1.3724026254726245
+     },
+     "1940s": {
+      "ann_vol": 0.07041531847104189,
+      "calibration_ratio": 1.5919328918243287
+     },
+     "1950s": {
+      "ann_vol": 0.0451186392334283,
+      "calibration_ratio": 1.5713147391439213
+     },
+     "1960s": {
+      "ann_vol": 0.06960615109126252,
+      "calibration_ratio": 1.926295422663471
+     },
+     "1970s": {
+      "ann_vol": 0.0870461702264389,
+      "calibration_ratio": 2.1928207321801936
+     }
+    }
+   },
+   "SPEC-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.1118507660690884,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.1494022871433416,
+    "ell": 0.14084753456837118,
+    "qlike": -9.27369096389279,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.04655213331612884,
+    "enh": 2.7766236761866407,
+    "max_weight": 0.5714248730258413,
+    "short_share": -9.638200821945496e-22,
+    "net_wealth_5bp": 22.291039876906204,
+    "max_drawdown_5bp": 0.7106636204108203,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.16543078691355928,
+      "calibration_ratio": 3.722675267823504
+     },
+     "1930s": {
+      "ann_vol": 0.17466808319392996,
+      "calibration_ratio": 1.0445650663158688
+     },
+     "1940s": {
+      "ann_vol": 0.08004836123900703,
+      "calibration_ratio": 1.0083192993719423
+     },
+     "1950s": {
+      "ann_vol": 0.05278784602033221,
+      "calibration_ratio": 1.1267596627927507
+     },
+     "1960s": {
+      "ann_vol": 0.07393342536461837,
+      "calibration_ratio": 1.307371368376346
+     },
+     "1970s": {
+      "ann_vol": 0.10013065796219539,
+      "calibration_ratio": 1.442936981728598
+     }
+    }
+   },
+   "QIS-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08734342277800979,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.469094543678655,
+    "ell": 0.3870317866664035,
+    "qlike": -9.616535557150973,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.1584572295949506,
+    "enh": 2.3121594277827615,
+    "max_weight": 0.47149153824147216,
+    "short_share": -0.6395548931560018,
+    "net_wealth_5bp": 19.485011378228293,
+    "max_drawdown_5bp": 0.5745339762113311,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.13025446374598032,
+      "calibration_ratio": 3.565222129916732
+     },
+     "1930s": {
+      "ann_vol": 0.12772198090729853,
+      "calibration_ratio": 1.3905207798224872
+     },
+     "1940s": {
+      "ann_vol": 0.06955810963170302,
+      "calibration_ratio": 1.2398722902330583
+     },
+     "1950s": {
+      "ann_vol": 0.04318231771502273,
+      "calibration_ratio": 1.2779440563630482
+     },
+     "1960s": {
+      "ann_vol": 0.06805435876757013,
+      "calibration_ratio": 1.5597288376384957
+     },
+     "1970s": {
+      "ann_vol": 0.08400860037882209,
+      "calibration_ratio": 1.7002976180036573
+     }
+    }
+   },
+   "QIS-C1": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.11312871657558556,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.2360948390014108,
+    "ell": 0.2136879399140379,
+    "qlike": -9.285176737198368,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.04797649844858539,
+    "enh": 3.1539582860892175,
+    "max_weight": 0.5243582159562254,
+    "short_share": -1.087818254976132e-21,
+    "net_wealth_5bp": 26.09892774136596,
+    "max_drawdown_5bp": 0.7131681438559372,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.16499753641418768,
+      "calibration_ratio": 3.796844723739415
+     },
+     "1930s": {
+      "ann_vol": 0.17840195027006042,
+      "calibration_ratio": 1.1712050514346872
+     },
+     "1940s": {
+      "ann_vol": 0.07932452472885117,
+      "calibration_ratio": 0.9925122158672841
+     },
+     "1950s": {
+      "ann_vol": 0.052740060951495756,
+      "calibration_ratio": 1.096242451865244
+     },
+     "1960s": {
+      "ann_vol": 0.07311769044941839,
+      "calibration_ratio": 1.3145256615391767
+     },
+     "1970s": {
+      "ann_vol": 0.10327497188912582,
+      "calibration_ratio": 1.4921810911101914
+     }
+    }
+   },
+   "EW": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.17589990363904925,
+    "missing_forecasts": 11806,
+    "turnover_one_way_monthly": 0.014637291554351006,
+    "enh": 32.0,
+    "max_weight": 0.03125,
+    "short_share": 0.0,
+    "net_wealth_5bp": 55.646856171137884,
+    "max_drawdown_5bp": 0.849607617600799,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.2659629130875109
+     },
+     "1930s": {
+      "ann_vol": 0.2757164424136757
+     },
+     "1940s": {
+      "ann_vol": 0.12790694991290733
+     },
+     "1950s": {
+      "ann_vol": 0.09045261117305772
+     },
+     "1960s": {
+      "ann_vol": 0.10064131043161323
+     },
+     "1970s": {
+      "ann_vol": 0.16159056118707535
+     }
+    }
+   },
+   "EWforecast-S": {
+    "qlike": -8.369635926669421,
+    "ell": 0.008273966258167176,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-LW": {
+    "qlike": -8.36447645611243,
+    "ell": 0.037885243619063036,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-LWZ": {
+    "qlike": -8.365350756885174,
+    "ell": 0.03288681762434953,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-SPEC": {
+    "qlike": -8.369951813173115,
+    "ell": 0.009180932767885674,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "EWforecast-QIS": {
+    "qlike": -8.368270739675017,
+    "ell": 0.011001671012877745,
+    "days": 11806,
+    "excluded_days": 0
+   },
+   "SC-U": {
+    "days": 11806,
+    "holding_days": 11806,
+    "complete": true,
+    "failures": 0,
+    "ann_vol": 0.08744660728779106,
+    "missing_forecasts": 0,
+    "calibration_ratio": 1.3832348647119717,
+    "ell": 0.3265732244642672,
+    "qlike": -9.64110731283487,
+    "forecast_days": 11806,
+    "turnover_one_way_monthly": 0.16869488232801663,
+    "enh": 2.037632192014818,
+    "max_weight": 0.5127480421843175,
+    "short_share": -0.6806101774571742,
+    "net_wealth_5bp": 16.583972730443833,
+    "max_drawdown_5bp": 0.5640917246881598,
+    "decades": {
+     "1920s": {
+      "ann_vol": 0.12806870773199025,
+      "calibration_ratio": 3.203252940607334
+     },
+     "1930s": {
+      "ann_vol": 0.1278489778129306,
+      "calibration_ratio": 1.3228613491390457
+     },
+     "1940s": {
+      "ann_vol": 0.07007886958261518,
+      "calibration_ratio": 1.1623736641411169
+     },
+     "1950s": {
+      "ann_vol": 0.043258856249768135,
+      "calibration_ratio": 1.235610725111005
+     },
+     "1960s": {
+      "ann_vol": 0.0687849486686789,
+      "calibration_ratio": 1.4513242451584076
+     },
+     "1970s": {
+      "ann_vol": 0.0825395581793954,
+      "calibration_ratio": 1.5206803707418968
+     }
+    }
+   }
+  }
+ }
+}

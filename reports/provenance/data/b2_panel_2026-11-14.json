@@ -1,0 +1,862 @@
+{
+ "record": "Study B2 daily total-return panel (protocol Study B2; return definition with amendment A1)",
+ "built": "2026-11-14",
+ "exposure": "Only data-quality items are computed: extreme-day list, stale runs, zero-volume bars, warm-up equality. No mean, volatility, Sharpe, correlation or cumulative return of any period was computed or reported.",
+ "universe_sha256": "6ecb5eec9f6a0adcb6c94365ee3f6812ba0133ce6b6fa144fab39f16587154e7",
+ "universe_record_sha256": "a5911bc9133195eb3b6f8b0ab7aaad011cf610d05fbd84b16042f90f2dbc5534",
+ "universe_txt_sha256": "a0ce6e38fd7f9ce6e0c2c7dd3ce71960ad306ebc0036023af67b7cf1af5a4d2f",
+ "panel_file": "data/work/b2/b2_panel_returns.npz",
+ "panel_sha256": "c44385df4bd207555be190353989ca9a3c9e87e54c7a64164f7720ff288e1bda",
+ "panel_arrays": {
+  "dates": "datetime64[D], sessions[1:]",
+  "symbols": "universe order",
+  "returns": "T x p float64 simple total returns",
+  "universe_sha256": "sha256 of the newline-joined symbols"
+ },
+ "inputs_sha256": {
+  "alpaca_raw_manifest": "ecd38290d269ceff42cbc79f4e2cdca9d12dc5a417352e40e3efc84923e6d24e",
+  "alpaca_actions_manifest": "c16875824daf62f3ad3853980db55223997ae5592320da753fbc7ec1eb6ec1ab",
+  "crypto_close_prices_npz": "f13f43b9db805bdbad63653d369add307b821ef29329b2109814dc1b0ddbabc5",
+  "rules": "0541c443018ac51193c35d1606ec4e86ec28e1376c4415826ec16fa431cf6033"
+ },
+ "code_sha256": {
+  "scripts/data_build_b2_panel.py": "eae98bca950a3994fad308662f3307df8bfb909e1881de28f6569c0fb99045bc",
+  "src/robust_portfolio/data/b2_returns.py": "c9f5c6cce0f3618029b2c12fbd15d3882545787c1ebec214d26c06f3491f9c5c",
+  "src/robust_portfolio/data/b2_panel.py": "5109e32867de38b69c5d54afb64186fba54927de368e887d54e04882b9c3685c",
+  "src/robust_portfolio/data/b2_actions.py": "c2c0ce6e015f8219760db8b083f58ebcb1c0e944ee4d74b009f278d4d5dd3be7",
+  "src/robust_portfolio/data/calendar.py": "d1da31172e7fca6ab562f10bb195105fc7fd2453447dfc046b24261399d8572e"
+ },
+ "sessions": {
+  "first": "2016-06-01",
+  "last": "2026-10-30",
+  "count": 2620
+ },
+ "T": 2619,
+ "p": 200,
+ "return_dates": {
+  "first": "2016-06-02",
+  "last": "2026-10-30"
+ },
+ "first_decision_date": {
+  "value": "2018-06-29",
+  "definition": "first month-end close t (last session of a calendar month) with at least 504 daily returns ending at t, i.e. the n = 504 window of the walk-forward rule is full",
+  "alternative_503_returns": "2018-05-31",
+  "alternative_note": "2018-05-31 is the 504th session (end of the initial warm-up) but has only 503 returns; the protocol text says 'about May 2018'",
+  "monthly_decisions_through_last_holdable_month_end": 100,
+  "last_decision": "2026-09-30"
+ },
+ "warmup_equality": {
+  "symbols": [
+   "SPY",
+   "EWJ",
+   "BTC"
+  ],
+  "sessions": 504,
+  "returns": 503,
+  "function": "scripts/data_b2_screens.py warmup_returns (same function as stage2/stage3)",
+  "bitwise_equal": {
+   "SPY": true,
+   "EWJ": true,
+   "BTC": true
+  }
+ },
+ "extreme_returns": {
+  "threshold_abs": 0.25,
+  "symbols": 9,
+  "days": 22,
+  "days_abs_gt_0.5": 4,
+  "days_on_action_date": 0,
+  "judgement_counts": {
+   "real market move": 17,
+   "data error": 4,
+   "unresolved, suspected data error": 1
+  },
+  "by_symbol": {
+   "USO": {
+    "n_abs_gt_0.25": 1,
+    "n_abs_gt_0.5": 0,
+    "days": [
+     {
+      "date": "2020-03-09",
+      "previous_session": "2020-03-06",
+      "calendar_days": 3,
+      "return": "[omitted]",
+      "raw_close_prev_t": "[omitted]",
+      "split_factor": null,
+      "cash": null,
+      "action_on_date": false,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     }
+    ]
+   },
+   "GDX": {
+    "n_abs_gt_0.25": 1,
+    "n_abs_gt_0.5": 1,
+    "days": [
+     {
+      "date": "2020-03-17",
+      "previous_session": "2020-03-16",
+      "calendar_days": 1,
+      "return": "[omitted]",
+      "raw_close_prev_t": "[omitted]",
+      "split_factor": null,
+      "cash": null,
+      "action_on_date": false,
+      "judgement": "unresolved, suspected data error",
+      "evidence": "[omitted]"
+     }
+    ]
+   },
+   "ETH": {
+    "n_abs_gt_0.25": 11,
+    "n_abs_gt_0.5": 1,
+    "days": [
+     {
+      "date": "2016-06-17",
+      "previous_session": "2016-06-16",
+      "calendar_days": 1,
+      "return": "[omitted]",
+      "price_prev_t": "[omitted]",
+      "action_on_date": null,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2017-03-13",
+      "previous_session": "2017-03-10",
+      "calendar_days": 3,
+      "return": "[omitted]",
+      "price_prev_t": "[omitted]",
+      "action_on_date": null,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2017-05-22",
+      "previous_session": "2017-05-19",
+      "calendar_days": 3,
+      "return": "[omitted]",
+      "price_prev_t": "[omitted]",
+      "action_on_date": null,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2017-05-30",
+      "previous_session": "2017-05-26",
+      "calendar_days": 4,
+      "return": "[omitted]",
+      "price_prev_t": "[omitted]",
+      "action_on_date": null,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2017-06-26",
+      "previous_session": "2017-06-23",
+      "calendar_days": 3,
+      "return": "[omitted]",
+      "price_prev_t": "[omitted]",
+      "action_on_date": null,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2017-07-18",
+      "previous_session": "2017-07-17",
+      "calendar_days": 1,
+      "return": "[omitted]",
+      "price_prev_t": "[omitted]",
+      "action_on_date": null,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2017-12-12",
+      "previous_session": "2017-12-11",
+      "calendar_days": 1,
+      "return": "[omitted]",
+      "price_prev_t": "[omitted]",
+      "action_on_date": null,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2018-12-24",
+      "previous_session": "2018-12-21",
+      "calendar_days": 3,
+      "return": "[omitted]",
+      "price_prev_t": "[omitted]",
+      "action_on_date": null,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2020-03-12",
+      "previous_session": "2020-03-11",
+      "calendar_days": 1,
+      "return": "[omitted]",
+      "price_prev_t": "[omitted]",
+      "action_on_date": null,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2021-01-04",
+      "previous_session": "2020-12-31",
+      "calendar_days": 4,
+      "return": "[omitted]",
+      "price_prev_t": "[omitted]",
+      "action_on_date": null,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2022-06-13",
+      "previous_session": "2022-06-10",
+      "calendar_days": 3,
+      "return": "[omitted]",
+      "price_prev_t": "[omitted]",
+      "action_on_date": null,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     }
+    ]
+   },
+   "SLV": {
+    "n_abs_gt_0.25": 1,
+    "n_abs_gt_0.5": 0,
+    "days": [
+     {
+      "date": "2026-01-30",
+      "previous_session": "2026-01-29",
+      "calendar_days": 1,
+      "return": "[omitted]",
+      "raw_close_prev_t": "[omitted]",
+      "split_factor": null,
+      "cash": null,
+      "action_on_date": false,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     }
+    ]
+   },
+   "XOP": {
+    "n_abs_gt_0.25": 1,
+    "n_abs_gt_0.5": 0,
+    "days": [
+     {
+      "date": "2020-03-09",
+      "previous_session": "2020-03-06",
+      "calendar_days": 3,
+      "return": "[omitted]",
+      "raw_close_prev_t": "[omitted]",
+      "split_factor": null,
+      "cash": null,
+      "action_on_date": false,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     }
+    ]
+   },
+   "PINC": {
+    "n_abs_gt_0.25": 1,
+    "n_abs_gt_0.5": 1,
+    "days": [
+     {
+      "date": "2026-06-11",
+      "previous_session": "2026-06-10",
+      "calendar_days": 1,
+      "return": "[omitted]",
+      "raw_close_prev_t": "[omitted]",
+      "split_factor": null,
+      "cash": null,
+      "action_on_date": false,
+      "judgement": "data error",
+      "evidence": "[omitted]"
+     }
+    ]
+   },
+   "AMZA": {
+    "n_abs_gt_0.25": 2,
+    "n_abs_gt_0.5": 0,
+    "days": [
+     {
+      "date": "2020-03-09",
+      "previous_session": "2020-03-06",
+      "calendar_days": 3,
+      "return": "[omitted]",
+      "raw_close_prev_t": "[omitted]",
+      "split_factor": null,
+      "cash": null,
+      "action_on_date": false,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2020-03-18",
+      "previous_session": "2020-03-17",
+      "calendar_days": 1,
+      "return": "[omitted]",
+      "raw_close_prev_t": "[omitted]",
+      "split_factor": null,
+      "cash": null,
+      "action_on_date": false,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     }
+    ]
+   },
+   "MLPA": {
+    "n_abs_gt_0.25": 1,
+    "n_abs_gt_0.5": 0,
+    "days": [
+     {
+      "date": "2020-03-09",
+      "previous_session": "2020-03-06",
+      "calendar_days": 3,
+      "return": "[omitted]",
+      "raw_close_prev_t": "[omitted]",
+      "split_factor": null,
+      "cash": null,
+      "action_on_date": false,
+      "judgement": "real market move",
+      "evidence": "[omitted]"
+     }
+    ]
+   },
+   "XONE": {
+    "n_abs_gt_0.25": 3,
+    "n_abs_gt_0.5": 1,
+    "days": [
+     {
+      "date": "2021-02-08",
+      "previous_session": "2021-02-05",
+      "calendar_days": 3,
+      "return": "[omitted]",
+      "raw_close_prev_t": "[omitted]",
+      "split_factor": null,
+      "cash": null,
+      "action_on_date": false,
+      "judgement": "data error",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2021-08-12",
+      "previous_session": "2021-08-11",
+      "calendar_days": 1,
+      "return": "[omitted]",
+      "raw_close_prev_t": "[omitted]",
+      "split_factor": null,
+      "cash": null,
+      "action_on_date": false,
+      "judgement": "data error",
+      "evidence": "[omitted]"
+     },
+     {
+      "date": "2022-09-15",
+      "previous_session": "2022-09-14",
+      "calendar_days": 1,
+      "return": "[omitted]",
+      "raw_close_prev_t": "[omitted]",
+      "split_factor": null,
+      "cash": null,
+      "action_on_date": false,
+      "judgement": "data error",
+      "evidence": "[omitted]"
+     }
+    ]
+   }
+  }
+ },
+ "split_days_in_panel": {
+  "count": 46,
+  "all_below_0.25": true,
+  "days": [
+   {
+    "symbol": "IAU",
+    "date": "2021-05-24",
+    "factor": 0.5,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "IJR",
+    "date": "2017-01-19",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "USO",
+    "date": "2020-04-29",
+    "factor": 0.125,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "UNG",
+    "date": "2018-01-05",
+    "factor": 0.25,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "UNG",
+    "date": "2024-01-24",
+    "factor": 0.25,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "XLE",
+    "date": "2025-12-05",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "EWJ",
+    "date": "2016-11-07",
+    "factor": 0.25,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "EMLC",
+    "date": "2018-10-26",
+    "factor": 0.5,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "XLU",
+    "date": "2025-12-05",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "DXJ",
+    "date": "2026-10-09",
+    "factor": 3.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "HYD",
+    "date": "2018-10-26",
+    "factor": 0.5,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "BWX",
+    "date": "2016-09-29",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "BIL",
+    "date": "2017-11-30",
+    "factor": 0.5,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "PPLT",
+    "date": "2026-05-18",
+    "factor": 10.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "ITM",
+    "date": "2018-10-26",
+    "factor": 0.5,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "IGOV",
+    "date": "2017-08-31",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "EWT",
+    "date": "2016-11-07",
+    "factor": 0.5,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "SCHO",
+    "date": "2024-10-11",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "PALL",
+    "date": "2026-05-18",
+    "factor": 5.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "HYMB",
+    "date": "2023-01-12",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "REM",
+    "date": "2016-11-07",
+    "factor": 0.25,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "XOP",
+    "date": "2020-03-30",
+    "factor": 0.25,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "CMF",
+    "date": "2017-10-18",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "XLY",
+    "date": "2025-12-05",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "EWU",
+    "date": "2016-11-07",
+    "factor": 0.5,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "SCHR",
+    "date": "2024-10-11",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "HEDJ",
+    "date": "2023-08-10",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "AMZA",
+    "date": "2020-03-31",
+    "factor": 0.1,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "SCHZ",
+    "date": "2024-10-11",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "MLPA",
+    "date": "2020-04-28",
+    "factor": 0.16666666666666666,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "IBB",
+    "date": "2017-12-01",
+    "factor": 3.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "XLB",
+    "date": "2025-12-05",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "SMH",
+    "date": "2023-05-05",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "EWI",
+    "date": "2016-11-07",
+    "factor": 0.5,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "OIH",
+    "date": "2020-04-15",
+    "factor": 0.05,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "IWR",
+    "date": "2018-10-26",
+    "factor": 4.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "MLPX",
+    "date": "2020-04-28",
+    "factor": 0.3333333333333333,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "ISTB",
+    "date": "2016-07-25",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "EWM",
+    "date": "2016-11-07",
+    "factor": 0.25,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "HDV",
+    "date": "2026-04-29",
+    "factor": 5.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "IUSB",
+    "date": "2016-07-25",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "IYT",
+    "date": "2024-03-07",
+    "factor": 4.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "ITA",
+    "date": "2020-12-07",
+    "factor": 2.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "EWS",
+    "date": "2016-11-07",
+    "factor": 0.5,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "SCHD",
+    "date": "2024-10-11",
+    "factor": 3.0,
+    "abs_return_below_0.25": true
+   },
+   {
+    "symbol": "IGV",
+    "date": "2024-03-07",
+    "factor": 5.0,
+    "abs_return_below_0.25": true
+   }
+  ]
+ },
+ "stale_prices": {
+  "rule": "ETP with exactly zero return on more than 5 consecutive sessions",
+  "symbols": 9,
+  "runs": 23,
+  "sessions_in_runs": 503,
+  "runs_with_zero_volume": 2,
+  "by_symbol": {
+   "SHV": [
+    {
+     "first": "2020-09-04",
+     "last": "2020-09-28",
+     "sessions": 16,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2020-10-20",
+     "last": "2020-10-28",
+     "sessions": 7,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2020-11-12",
+     "last": "2020-11-25",
+     "sessions": 10,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2021-01-12",
+     "last": "2021-01-26",
+     "sessions": 10,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2021-02-12",
+     "last": "2021-02-24",
+     "sessions": 8,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    }
+   ],
+   "BIL": [
+    {
+     "first": "2016-08-04",
+     "last": "2016-08-17",
+     "sessions": 10,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2016-09-14",
+     "last": "2016-09-21",
+     "sessions": 6,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2017-07-18",
+     "last": "2017-07-25",
+     "sessions": 6,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2017-08-03",
+     "last": "2017-08-10",
+     "sessions": 6,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2017-09-20",
+     "last": "2017-09-27",
+     "sessions": 6,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2020-11-16",
+     "last": "2020-11-24",
+     "sessions": 7,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2021-10-06",
+     "last": "2021-10-13",
+     "sessions": 6,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    }
+   ],
+   "FLRN": [
+    {
+     "first": "2021-02-09",
+     "last": "2021-02-17",
+     "sessions": 6,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    }
+   ],
+   "VGSH": [
+    {
+     "first": "2020-10-22",
+     "last": "2020-10-30",
+     "sessions": 7,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    }
+   ],
+   "PINC": [
+    {
+     "first": "2025-11-25",
+     "last": "2026-06-10",
+     "sessions": 135,
+     "zero_volume_sessions": 135,
+     "assessment": "zero-volume filler bars repeating the last close (ticker reuse, see extreme_returns): data error"
+    }
+   ],
+   "FTSM": [
+    {
+     "first": "2021-04-12",
+     "last": "2021-04-19",
+     "sessions": 6,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    }
+   ],
+   "XONE": [
+    {
+     "first": "2021-11-12",
+     "last": "2022-09-14",
+     "sessions": 210,
+     "zero_volume_sessions": 210,
+     "assessment": "zero-volume filler bars repeating the last close (ticker reuse, see extreme_returns): data error"
+    }
+   ],
+   "GSY": [
+    {
+     "first": "2017-12-11",
+     "last": "2017-12-20",
+     "sessions": 8,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2021-08-12",
+     "last": "2021-08-20",
+     "sessions": 7,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2021-09-03",
+     "last": "2021-09-14",
+     "sessions": 7,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    }
+   ],
+   "FLTR": [
+    {
+     "first": "2018-03-06",
+     "last": "2018-03-14",
+     "sessions": 7,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2026-04-10",
+     "last": "2026-04-17",
+     "sessions": 6,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    },
+    {
+     "first": "2026-09-21",
+     "last": "2026-09-28",
+     "sessions": 6,
+     "zero_volume_sessions": 0,
+     "assessment": "traded on every session of the run (volume > 0): a cash-like fund (T-bill, ultra-short or floating-rate) whose price did not move by a cent; tick-size effect, not stale data"
+    }
+   ]
+  }
+ },
+ "zero_volume_bars": {
+  "symbols": 2,
+  "by_symbol": {
+   "PINC": {
+    "bars": 137,
+    "first": "2025-11-25",
+    "last": "2026-06-22"
+   },
+   "XONE": {
+    "bars": 210,
+    "first": "2021-11-12",
+    "last": "2022-09-14"
+   }
+  }
+ },
+ "open_problems": [
+  "PINC and XONE are ticker-reuse splices (delisted stock, zero-volume filler bars, then the ETF). Their warm-up returns, liquidity and de-duplication used the wrong security. Proposed fix (author decision, universe amendment): exclude both with reason 'ticker reuse', add a screen rejecting zero-volume bars, recompute stage3 so the next eligible products enter.",
+  "GDX 2020-03-17 close print is suspect and cannot be resolved from local Alpaca data; check against issuer closing prices."
+ ]
+}

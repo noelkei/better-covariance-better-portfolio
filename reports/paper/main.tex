@@ -1,0 +1,62 @@
+\documentclass[11pt]{article}
+
+\usepackage[a4paper,margin=2.3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage[round,authoryear]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!50!black,citecolor=blue!50!black,urlcolor=blue!50!black,pdftitle={Does a better covariance estimate give a better portfolio?},pdfauthor={Noel Pedrosa}]{hyperref}
+
+% With \raggedbottom the default section penalty (-300) breaks pages early.
+\makeatletter\@secpenalty=0\makeatother
+\renewcommand{\topfraction}{0.85}
+\renewcommand{\textfraction}{0.1}
+\renewcommand{\floatpagefraction}{0.8}
+\graphicspath{{../runs/study_t/2026-11-14-scientific/}{../runs/study_a/2026-11-14-scientific/}{../runs/eda/2026-11-14-dev-b2v3/}}
+
+% Year-less bibliography entries (year not yet verified in references.bib).
+\defcitealias{elkaroui_realized}{El Karoui, 2013}
+\defcitealias{frenchlibrary}{French, Data Library}
+
+% Notation
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\E}{\mathrm{E}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\DL}{\mathrm{DL}}
+\newcommand{\qeff}{q_{\mathrm{eff}}}
+
+% Numbers generated from the run artifacts (scripts/make_generated.py).
+\input{generated/macros}
+
+\title{Does a better covariance estimate give a better portfolio?\\[0.3em]
+\large Estimation error, decision loss and risk calibration in minimum-variance allocation}
+\author{Noel Pedrosa\\ Independent research project}
+\date{September--November 2026}
+
+\begin{document}
+\maketitle
+
+\input{sections/abstract}
+\input{sections/introduction}
+\input{sections/setup}
+\input{sections/study_t}
+\input{sections/study_a}
+\input{sections/study_b}
+\input{sections/study_h}
+\input{sections/discussion}
+\input{sections/limitations}
+\input{sections/reproducibility}
+
+\bibliographystyle{plainnat}
+\bibliography{../../references/references}
+
+\appendix
+\input{sections/appendix}
+
+\end{document}

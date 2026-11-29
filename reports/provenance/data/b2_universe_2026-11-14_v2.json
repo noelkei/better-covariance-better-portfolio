@@ -1,0 +1,2548 @@
+{
+ "version": "v2 (amendment A4)",
+ "rules_sha256": "0541c443018ac51193c35d1606ec4e86ec28e1376c4415826ec16fa431cf6033",
+ "p": 200,
+ "universe": [
+  "SPY",
+  "IEF",
+  "VWO",
+  "LQD",
+  "VNQ",
+  "IAU",
+  "TIP",
+  "HYG",
+  "EMB",
+  "DBC",
+  "IJR",
+  "XLF",
+  "EWZ",
+  "MUB",
+  "USO",
+  "DBA",
+  "DBB",
+  "FXE",
+  "BTC",
+  "QQQ",
+  "SHY",
+  "VEA",
+  "VCSH",
+  "VTIP",
+  "BKLN",
+  "BNDX",
+  "GDX",
+  "FXI",
+  "SHM",
+  "UNG",
+  "CORN",
+  "ETH",
+  "TLT",
+  "VCIT",
+  "SLV",
+  "XLE",
+  "EWJ",
+  "TFI",
+  "BSV",
+  "FXY",
+  "VCLT",
+  "CEF",
+  "STIP",
+  "HYS",
+  "EMLC",
+  "XLU",
+  "DXJ",
+  "HYD",
+  "PFF",
+  "RWX",
+  "STPZ",
+  "SHYG",
+  "BWX",
+  "XLI",
+  "EWW",
+  "VTEB",
+  "MBB",
+  "FXC",
+  "PPLT",
+  "TDTT",
+  "VWOB",
+  "EWY",
+  "ITM",
+  "EZU",
+  "VNQI",
+  "SRLN",
+  "IGOV",
+  "XLV",
+  "EWT",
+  "SUB",
+  "SCHO",
+  "TDTF",
+  "ANGL",
+  "LEMB",
+  "PZA",
+  "VGSH",
+  "CORP",
+  "PALL",
+  "FTSL",
+  "EMHY",
+  "XLP",
+  "INDA",
+  "HYMB",
+  "CWB",
+  "GVI",
+  "SLQD",
+  "REM",
+  "HYEM",
+  "USMV",
+  "XOP",
+  "BAB",
+  "PGX",
+  "RWO",
+  "GLTR",
+  "WIP",
+  "EWH",
+  "CMF",
+  "VMBS",
+  "EMLP",
+  "EBND",
+  "XLY",
+  "EWU",
+  "FMB",
+  "HEDJ",
+  "IGF",
+  "XBI",
+  "EWC",
+  "PWZ",
+  "AMZA",
+  "IBND",
+  "KRE",
+  "SCHZ",
+  "MLPA",
+  "PGHY",
+  "IBB",
+  "EWA",
+  "FPE",
+  "XLB",
+  "EWP",
+  "VT",
+  "KBWY",
+  "DVY",
+  "SMH",
+  "EZA",
+  "DBEF",
+  "XRT",
+  "EWI",
+  "BOND",
+  "OIH",
+  "EWL",
+  "EFAV",
+  "REZ",
+  "XME",
+  "VRP",
+  "NFRA",
+  "SDY",
+  "ASHR",
+  "LMBS",
+  "IWR",
+  "ITB",
+  "EIDO",
+  "PGF",
+  "MLPX",
+  "ISTB",
+  "XHB",
+  "EWM",
+  "HDV",
+  "THD",
+  "IUSB",
+  "MTUM",
+  "IYT",
+  "ECH",
+  "PSK",
+  "VFH",
+  "PFXF",
+  "DBEU",
+  "ITA",
+  "EWS",
+  "AGZ",
+  "SCHD",
+  "FDN",
+  "TUR",
+  "FBND",
+  "EWD",
+  "SPFF",
+  "SPHD",
+  "EPHE",
+  "EPOL",
+  "VPL",
+  "ACWV",
+  "IGV",
+  "EUFN",
+  "GREK",
+  "IJJ",
+  "VNM",
+  "IHI",
+  "GUNR",
+  "KWEB",
+  "IYZ",
+  "IUSV",
+  "DWX",
+  "VIGI",
+  "ROBO",
+  "FEP",
+  "FV",
+  "VOX",
+  "PID",
+  "SDOG",
+  "FDT",
+  "RPG",
+  "KIE",
+  "IDLV",
+  "GWX",
+  "AIA",
+  "EWX",
+  "FXU",
+  "FDD",
+  "XMLV",
+  "FBT",
+  "FEM"
+ ],
+ "universe_sha256": "8e06ae98b559f4ed9184b5a47c9b06faaeac0ce865291bafe4643b9a797b0fa9",
+ "families": {
+  "equity_us_broad": 2,
+  "bond_treasury": 6,
+  "equity_region": 21,
+  "bond_corporate": 6,
+  "real_estate_infra": 13,
+  "precious_metals": 6,
+  "bond_inflation": 6,
+  "bond_high_yield": 7,
+  "bond_international": 13,
+  "broad_commodities": 1,
+  "equity_us_size_style": 15,
+  "equity_sector_theme": 34,
+  "equity_country": 28,
+  "bond_muni": 13,
+  "energy_commodities": 2,
+  "agriculture": 2,
+  "base_metals": 1,
+  "currencies": 3,
+  "crypto": 2,
+  "bond_other": 19
+ },
+ "excluded_v2": {
+  "FXB": "no regular-session trade on 5 consecutive sessions",
+  "IAGG": "no regular-session trade on 5 consecutive sessions",
+  "PINC": "no regular-session trade on 136 consecutive sessions",
+  "XONE": "no regular-session trade on 210 consecutive sessions",
+  "GLIN": "no regular-session trade on 9 consecutive sessions",
+  "SCJ": "no regular-session trade on 8 consecutive sessions",
+  "EWK": "no regular-session trade on 10 consecutive sessions",
+  "INTL": "no regular-session trade on 609 consecutive sessions",
+  "FLOW": "no regular-session trade on 318 consecutive sessions",
+  "SHLD": "no regular-session trade on 518 consecutive sessions",
+  "GLBL": "no regular-session trade on 840 consecutive sessions",
+  "AFDM": "no regular-session trade on 7 consecutive sessions",
+  "GMF": "no regular-session trade on 5 consecutive sessions",
+  "TLTD": "no regular-session trade on 5 consecutive sessions",
+  "AGQI": "no regular-session trade on 6 consecutive sessions",
+  "BKF": "no regular-session trade on 8 consecutive sessions",
+  "HYSA": "no regular-session trade on 9 consecutive sessions",
+  "AMID": "no regular-session trade on 775 consecutive sessions",
+  "TILT": "no regular-session trade on 6 consecutive sessions",
+  "FVC": "no regular-session trade on 9 consecutive sessions",
+  "JPUS": "no regular-session trade on 12 consecutive sessions",
+  "AIVL": "no regular-session trade on 5 consecutive sessions",
+  "ARKK": "no regular-session trade on 11 consecutive sessions",
+  "IPAY": "no regular-session trade on 13 consecutive sessions",
+  "IBUY": "no regular-session trade on 6 consecutive sessions",
+  "XLRE": "no regular-session trade on the first session",
+  "USCI": "stale: no trade in the last 60 minutes on 43 sessions (> 1%)",
+  "FXA": "stale: no trade in the last 60 minutes on 160 sessions (> 1%)",
+  "FXF": "stale: no trade in the last 60 minutes on 123 sessions (> 1%)",
+  "IGHG": "stale: no trade in the last 60 minutes on 30 sessions (> 1%)",
+  "MLRG": "stale: no trade in the last 60 minutes on 45 sessions (> 1%)",
+  "IFGL": "stale: no trade in the last 60 minutes on 61 sessions (> 1%)",
+  "ELD": "stale: no trade in the last 60 minutes on 186 sessions (> 1%)",
+  "SPTM": "stale: no trade in the last 60 minutes on 69 sessions (> 1%)",
+  "WOOD": "stale: no trade in the last 60 minutes on 112 sessions (> 1%)",
+  "DBJP": "stale: no trade in the last 60 minutes on 171 sessions (> 1%)",
+  "IMVP": "stale: no trade in the last 60 minutes on 46 sessions (> 1%)",
+  "EPU": "stale: no trade in the last 60 minutes on 55 sessions (> 1%)",
+  "DFE": "stale: no trade in the last 60 minutes on 160 sessions (> 1%)",
+  "DFJ": "stale: no trade in the last 60 minutes on 122 sessions (> 1%)",
+  "ENZL": "stale: no trade in the last 60 minutes on 133 sessions (> 1%)",
+  "EWO": "stale: no trade in the last 60 minutes on 89 sessions (> 1%)",
+  "JPIN": "stale: no trade in the last 60 minutes on 32 sessions (> 1%)",
+  "ARGT": "stale: no trade in the last 60 minutes on 70 sessions (> 1%)",
+  "KBA": "stale: no trade in the last 60 minutes on 36 sessions (> 1%)",
+  "IFV": "stale: no trade in the last 60 minutes on 29 sessions (> 1%)",
+  "BBH": "stale: no trade in the last 60 minutes on 86 sessions (> 1%)",
+  "FEMS": "stale: no trade in the last 60 minutes on 33 sessions (> 1%)",
+  "PJP": "stale: no trade in the last 60 minutes on 59 sessions (> 1%)",
+  "EEMS": "stale: no trade in the last 60 minutes on 35 sessions (> 1%)",
+  "SPEU": "stale: no trade in the last 60 minutes on 30 sessions (> 1%)",
+  "RSPH": "stale: no trade in the last 60 minutes on 53 sessions (> 1%)",
+  "EMQQ": "stale: no trade in the last 60 minutes on 35 sessions (> 1%)",
+  "CFO": "stale: no trade in the last 60 minutes on 54 sessions (> 1%)",
+  "IHE": "stale: no trade in the last 60 minutes on 101 sessions (> 1%)",
+  "SLX": "stale: no trade in the last 60 minutes on 30 sessions (> 1%)",
+  "IMCB": "stale: no trade in the last 60 minutes on 64 sessions (> 1%)",
+  "RSPF": "stale: no trade in the last 60 minutes on 46 sessions (> 1%)",
+  "IXG": "stale: no trade in the last 60 minutes on 50 sessions (> 1%)",
+  "PSCT": "stale: no trade in the last 60 minutes on 109 sessions (> 1%)",
+  "QABA": "stale: no trade in the last 60 minutes on 96 sessions (> 1%)",
+  "IVOG": "stale: no trade in the last 60 minutes on 72 sessions (> 1%)",
+  "IMCV": "stale: no trade in the last 60 minutes on 100 sessions (> 1%)",
+  "CFA": "stale: no trade in the last 60 minutes on 87 sessions (> 1%)",
+  "SPSM": "stale: no trade in the last 60 minutes on 38 sessions (> 1%)",
+  "XNTK": "stale: no trade in the last 60 minutes on 32 sessions (> 1%)",
+  "SOCL": "stale: no trade in the last 60 minutes on 109 sessions (> 1%)",
+  "XTN": "stale: no trade in the last 60 minutes on 27 sessions (> 1%)",
+  "VIOG": "stale: no trade in the last 60 minutes on 59 sessions (> 1%)",
+  "IXP": "stale: no trade in the last 60 minutes on 76 sessions (> 1%)",
+  "RSPN": "stale: no trade in the last 60 minutes on 43 sessions (> 1%)",
+  "SBIO": "stale: no trade in the last 60 minutes on 52 sessions (> 1%)",
+  "SHV": "cash-like (amendment A4): iShares 0-1 Year Treasury Bond ETF",
+  "BIL": "cash-like (amendment A4): State Street SPDR Bloomberg 1-3 Month T-Bill ETF",
+  "FLRN": "cash-like (amendment A4): State Street SPDR Bloomberg Investment Grade Floating Rate ETF",
+  "MINT": "cash-like (amendment A4): PIMCO Enhanced Short Maturity Active Exchange-Traded Fund",
+  "FLOT": "cash-like (amendment A4): iShares Floating Rate Bond ETF",
+  "NEAR": "cash-like (amendment A4): iShares Short Duration Bond Active ETF",
+  "FTSM": "cash-like (amendment A4): First Trust Enhanced Short Maturity ETF",
+  "GSY": "cash-like (amendment A4): Invesco Ultra Short Duration ETF",
+  "FLTR": "cash-like (amendment A4): VanEck IG Floating Rate ETF"
+ },
+ "validation_failed": {
+  "AMLP": [
+   "1 flagged days"
+  ],
+  "SPSB": [
+   "15 flagged days"
+  ],
+  "SPIB": [
+   "15 flagged days"
+  ],
+  "IFLN": [
+   "115 flagged days"
+  ],
+  "SPIP": [
+   "29 flagged days"
+  ],
+  "IGLB": [
+   "24 flagged days"
+  ],
+  "SPLB": [
+   "16 flagged days"
+  ],
+  "SPTI": [
+   "39 flagged days"
+  ],
+  "SMIN": [
+   "1 flagged days"
+  ],
+  "SPTL": [
+   "16 flagged days"
+  ],
+  "RSPT": [
+   "29 flagged days"
+  ],
+  "SPAB": [
+   "16 flagged days"
+  ]
+ },
+ "dropped_as_duplicates": {
+  "AGG": [
+   "IEF",
+   0.9582027635132343
+  ],
+  "IYR": [
+   "VNQ",
+   0.9874653609591351
+  ],
+  "GLD": [
+   "IAU",
+   0.9980982883032188
+  ],
+  "GSG": [
+   "DBC",
+   0.9698302301822954
+  ],
+  "IWM": [
+   "IJR",
+   0.9879572536691276
+  ],
+  "BND": [
+   "IEF",
+   0.9588466199477994
+  ],
+  "UUP": [
+   "FXE",
+   -0.9618207961090368
+  ],
+  "IVV": [
+   "SPY",
+   0.9999437454302738
+  ],
+  "VSS": [
+   "VEA",
+   0.9551688646098622
+  ],
+  "SCHP": [
+   "TIP",
+   0.9751988219229328
+  ],
+  "SJNK": [
+   "HYG",
+   0.9511563760484807
+  ],
+  "PCY": [
+   "EMB",
+   0.9571159786609837
+  ],
+  "PDBC": [
+   "DBC",
+   0.9895302605584574
+  ],
+  "MDY": [
+   "IJR",
+   0.9502249387788201
+  ],
+  "DBO": [
+   "USO",
+   0.9789124402406076
+  ],
+  "VOO": [
+   "SPY",
+   0.9999384515263493
+  ],
+  "EEM": [
+   "VWO",
+   0.9898926685787632
+  ],
+  "IWD": [
+   "SPY",
+   0.9592148001683234
+  ],
+  "BNO": [
+   "USO",
+   0.9715775256440435
+  ],
+  "VTI": [
+   "SPY",
+   0.9955215744803169
+  ],
+  "IEI": [
+   "IEF",
+   0.9727645921460267
+  ],
+  "EFA": [
+   "VEA",
+   0.9943366140422465
+  ],
+  "PHYS": [
+   "IAU",
+   0.967560179592942
+  ],
+  "IJH": [
+   "IJR",
+   0.9507027528425418
+  ],
+  "IWB": [
+   "SPY",
+   0.998800371052914
+  ],
+  "IEMG": [
+   "VWO",
+   0.9903130206578985
+  ],
+  "SCHH": [
+   "VNQ",
+   0.9932261332610011
+  ],
+  "IWF": [
+   "SPY",
+   0.9685420594028141
+  ],
+  "DIA": [
+   "SPY",
+   0.9567312663869847
+  ],
+  "BIV": [
+   "IEF",
+   0.9705560614603769
+  ],
+  "OEF": [
+   "SPY",
+   0.9917080216698497
+  ],
+  "GOVT": [
+   "IEF",
+   0.9762537691061817
+  ],
+  "SGOL": [
+   "IAU",
+   0.9971202230304125
+  ],
+  "IWN": [
+   "IJR",
+   0.9793030739915777
+  ],
+  "ITOT": [
+   "SPY",
+   0.9943858593510628
+  ],
+  "IEFA": [
+   "VEA",
+   0.9955317627327784
+  ],
+  "RWR": [
+   "VNQ",
+   0.992795397888319
+  ],
+  "PSLV": [
+   "SLV",
+   0.976185341505793
+  ],
+  "VTV": [
+   "SPY",
+   0.9691860391024871
+  ],
+  "GDXJ": [
+   "GDX",
+   0.9586361101329971
+  ],
+  "EWG": [
+   "EZU",
+   0.9634181509359191
+  ],
+  "SCHX": [
+   "SPY",
+   0.9989330309250075
+  ],
+  "VGK": [
+   "EZU",
+   0.9766446109190623
+  ],
+  "ICF": [
+   "VNQ",
+   0.9888004157779209
+  ],
+  "IWO": [
+   "IJR",
+   0.9561355821718578
+  ],
+  "SCHB": [
+   "SPY",
+   0.9950966748012832
+  ],
+  "ACWI": [
+   "SPY",
+   0.9517304783521343
+  ],
+  "SIVR": [
+   "SLV",
+   0.9986201546031781
+  ],
+  "MCHI": [
+   "FXI",
+   0.9523519082876795
+  ],
+  "IWV": [
+   "SPY",
+   0.9952424833612209
+  ],
+  "VGIT": [
+   "IEF",
+   0.9723409796527902
+  ],
+  "VEU": [
+   "VEA",
+   0.9890663214210661
+  ],
+  "VB": [
+   "IJR",
+   0.9687543622396644
+  ],
+  "XLK": [
+   "QQQ",
+   0.9755946312568144
+  ],
+  "VV": [
+   "SPY",
+   0.9990168782888263
+  ],
+  "EDV": [
+   "TLT",
+   0.9878991095036213
+  ],
+  "FEZ": [
+   "EZU",
+   0.9935367091618237
+  ],
+  "VUG": [
+   "QQQ",
+   0.9677485009221174
+  ],
+  "ONEQ": [
+   "QQQ",
+   0.9721330455371222
+  ],
+  "SCHR": [
+   "IEF",
+   0.9550795561102121
+  ],
+  "IVW": [
+   "SPY",
+   0.9700146458791917
+  ],
+  "MGC": [
+   "SPY",
+   0.9946931758227621
+  ],
+  "VGLT": [
+   "TLT",
+   0.9940063766412097
+  ],
+  "AAXJ": [
+   "VWO",
+   0.9517448914882478
+  ],
+  "IVE": [
+   "SPY",
+   0.9554416954356589
+  ],
+  "EPI": [
+   "INDA",
+   0.9788520342767396
+  ],
+  "IYY": [
+   "SPY",
+   0.9896822125119386
+  ],
+  "SCZ": [
+   "VEA",
+   0.9630852100711395
+  ],
+  "SPLV": [
+   "USMV",
+   0.9705622529984884
+  ],
+  "TLH": [
+   "IEF",
+   0.9780975623964722
+  ],
+  "SCHF": [
+   "VEA",
+   0.9979157178949096
+  ],
+  "VYM": [
+   "SPY",
+   0.9705335615713073
+  ],
+  "BLV": [
+   "TLT",
+   0.9640851866833234
+  ],
+  "VONE": [
+   "SPY",
+   0.990152699416766
+  ],
+  "ZROZ": [
+   "TLT",
+   0.9848672325769446
+  ],
+  "FREL": [
+   "VNQ",
+   0.982054928050492
+  ],
+  "VIG": [
+   "SPY",
+   0.9501601050308374
+  ],
+  "ILF": [
+   "EWZ",
+   0.9601929064999386
+  ],
+  "REET": [
+   "RWO",
+   0.9658216934819636
+  ],
+  "RSP": [
+   "SPY",
+   0.9665864954867115
+  ],
+  "VO": [
+   "SPY",
+   0.9525154109985159
+  ],
+  "HEWJ": [
+   "DXJ",
+   0.9838128439581975
+  ],
+  "VXUS": [
+   "VEA",
+   0.9885541585134203
+  ],
+  "KBE": [
+   "KRE",
+   0.9952681649407653
+  ],
+  "EEMV": [
+   "VWO",
+   0.9629637702735522
+  ],
+  "FRI": [
+   "VNQ",
+   0.9940157623761288
+  ],
+  "HEFA": [
+   "DBEF",
+   0.9970539555969018
+  ],
+  "VBR": [
+   "IJR",
+   0.9701448165180174
+  ],
+  "SOXX": [
+   "SMH",
+   0.9883775334357726
+  ],
+  "EWQ": [
+   "EZU",
+   0.9837344144142461
+  ],
+  "IEV": [
+   "EZU",
+   0.978266400958395
+  ],
+  "IWS": [
+   "IWR",
+   0.9800917299954012
+  ],
+  "ACWX": [
+   "VEA",
+   0.9879101069767654
+  ],
+  "VGT": [
+   "QQQ",
+   0.9748746968045499
+  ],
+  "IXUS": [
+   "VEA",
+   0.9877023884490546
+  ],
+  "HEZU": [
+   "HEDJ",
+   0.9872008339341397
+  ],
+  "IWP": [
+   "IWR",
+   0.973040893784082
+  ],
+  "VOE": [
+   "IWR",
+   0.981370773133306
+  ],
+  "EPP": [
+   "EWA",
+   0.9610552865521571
+  ],
+  "IDV": [
+   "VEA",
+   0.9573156921681591
+  ],
+  "SCHA": [
+   "IJR",
+   0.982078295654354
+  ],
+  "IYF": [
+   "VFH",
+   0.9730776273458303
+  ],
+  "SCHE": [
+   "VWO",
+   0.9946226374877374
+  ],
+  "IYE": [
+   "XLE",
+   0.9979310790399507
+  ],
+  "EFV": [
+   "VEA",
+   0.9763577222242248
+  ],
+  "VXF": [
+   "IWR",
+   0.9656109052205185
+  ],
+  "VHT": [
+   "XLV",
+   0.9915493757610546
+  ],
+  "VBK": [
+   "IWR",
+   0.9516153677560442
+  ],
+  "IYW": [
+   "QQQ",
+   0.9762428319365488
+  ],
+  "GXC": [
+   "FXI",
+   0.9538477224980436
+  ],
+  "IJK": [
+   "IWR",
+   0.9667879741500289
+  ],
+  "VDE": [
+   "XLE",
+   0.9966029148335416
+  ],
+  "INDY": [
+   "INDA",
+   0.9755161236674692
+  ],
+  "EFG": [
+   "VEA",
+   0.9726920764845182
+  ],
+  "IJS": [
+   "IJR",
+   0.9889108633900611
+  ],
+  "EWN": [
+   "EZU",
+   0.9505910859323892
+  ],
+  "DEM": [
+   "VWO",
+   0.9612975339996147
+  ],
+  "SCHG": [
+   "SPY",
+   0.9755763343761921
+  ],
+  "IEUR": [
+   "EZU",
+   0.9753731463041021
+  ],
+  "IJT": [
+   "IJR",
+   0.989995089553336
+  ],
+  "VPU": [
+   "XLU",
+   0.996034201567644
+  ],
+  "FNDF": [
+   "VEA",
+   0.9857029873747044
+  ],
+  "VDC": [
+   "XLP",
+   0.9954314652931092
+  ],
+  "FNDE": [
+   "VWO",
+   0.9608731102643725
+  ],
+  "NOBL": [
+   "SDY",
+   0.9604168946820028
+  ],
+  "CWI": [
+   "VEA",
+   0.9854706183249042
+  ],
+  "FVD": [
+   "SDY",
+   0.9616040165737286
+  ],
+  "QUAL": [
+   "SPY",
+   0.9773043659005416
+  ],
+  "SCHC": [
+   "VEA",
+   0.9604199234063768
+  ],
+  "IUSG": [
+   "SPY",
+   0.973942330583933
+  ],
+  "VIS": [
+   "XLI",
+   0.9921080489320682
+  ],
+  "DGS": [
+   "VWO",
+   0.9538742330672703
+  ],
+  "SCHV": [
+   "SPY",
+   0.9766533734488413
+  ],
+  "DLS": [
+   "VEA",
+   0.9542621502304284
+  ],
+  "IYG": [
+   "VFH",
+   0.9841974440257806
+  ],
+  "VOT": [
+   "IWR",
+   0.9690478340785792
+  ],
+  "IYH": [
+   "XLV",
+   0.9952188350954733
+  ],
+  "DGRO": [
+   "SPY",
+   0.9777469342725191
+  ],
+  "QTEC": [
+   "SMH",
+   0.9557925925985772
+  ],
+  "PRF": [
+   "IUSV",
+   0.9894502170761864
+  ],
+  "KBWB": [
+   "VFH",
+   0.9699574168116856
+  ],
+  "FNDC": [
+   "VEA",
+   0.9647287489738152
+  ],
+  "SCHM": [
+   "IWR",
+   0.9898163718009757
+  ],
+  "XES": [
+   "OIH",
+   0.9825582418403982
+  ],
+  "VYMI": [
+   "VEA",
+   0.9761554731923954
+  ],
+  "MGK": [
+   "QQQ",
+   0.9703739177510495
+  ],
+  "VAW": [
+   "XLB",
+   0.9871033550761503
+  ],
+  "VLUE": [
+   "IUSV",
+   0.9609839368392623
+  ],
+  "FNDX": [
+   "IUSV",
+   0.9829416432970149
+  ],
+  "VCR": [
+   "XLY",
+   0.9928030054081934
+  ],
+  "SPDW": [
+   "VEA",
+   0.9833756659407624
+  ],
+  "DON": [
+   "IWR",
+   0.9652035600482693
+  ],
+  "IDU": [
+   "XLU",
+   0.9966504541757152
+  ],
+  "PXH": [
+   "VWO",
+   0.9588014074238399
+  ],
+  "IYM": [
+   "XLB",
+   0.9846233775027102
+  ],
+  "FTEC": [
+   "QQQ",
+   0.9742023634121851
+  ],
+  "IPAC": [
+   "VPL",
+   0.9767893764380056
+  ],
+  "FNDA": [
+   "IJJ",
+   0.9780411169753006
+  ],
+  "GEM": [
+   "VWO",
+   0.9793412242692937
+  ],
+  "VTWO": [
+   "IJR",
+   0.986968184881099
+  ],
+  "FNCL": [
+   "VFH",
+   0.9984014912809233
+  ],
+  "FDL": [
+   "HDV",
+   0.9675354135945305
+  ],
+  "XAR": [
+   "ITA",
+   0.9763599556348564
+  ],
+  "GSLC": [
+   "SPY",
+   0.9884074304311714
+  ],
+  "IAT": [
+   "KRE",
+   0.9858858440992925
+  ],
+  "DES": [
+   "IJR",
+   0.9599212489400956
+  ],
+  "FXN": [
+   "XOP",
+   0.9673408278962586
+  ],
+  "IQDF": [
+   "VEA",
+   0.9714137588471129
+  ],
+  "VOOG": [
+   "RPG",
+   0.9669724700883794
+  ],
+  "RPV": [
+   "IUSV",
+   0.954982296147399
+  ],
+  "IYJ": [
+   "XLI",
+   0.9850779920399044
+  ],
+  "PXF": [
+   "VEA",
+   0.9781913419692961
+  ],
+  "DGRW": [
+   "SPY",
+   0.972826780033118
+  ],
+  "FCG": [
+   "XOP",
+   0.9733842828470819
+  ],
+  "DWM": [
+   "VEA",
+   0.982111800982479
+  ],
+  "SLYV": [
+   "IJR",
+   0.9834401595559139
+  ],
+  "FEX": [
+   "IWR",
+   0.9828564366227227
+  ],
+  "IXC": [
+   "XLE",
+   0.9668679139886132
+  ],
+  "SLYG": [
+   "IJR",
+   0.981035820177753
+  ],
+  "IGE": [
+   "XLE",
+   0.9758983697430937
+  ],
+  "IOO": [
+   "VT",
+   0.96595882575377
+  ],
+  "PDP": [
+   "RPG",
+   0.9503475815026944
+  ],
+  "RING": [
+   "GDX",
+   0.9889688269746354
+  ],
+  "GSIE": [
+   "VEA",
+   0.977481177498752
+  ],
+  "VONG": [
+   "RPG",
+   0.9703129479085363
+  ],
+  "SPHQ": [
+   "SPY",
+   0.9604230572424451
+  ],
+  "IEO": [
+   "XOP",
+   0.9796983100192671
+  ],
+  "MGV": [
+   "IUSV",
+   0.9782397134505939
+  ],
+  "URTH": [
+   "VT",
+   0.9586340798986761
+  ],
+  "DLN": [
+   "SPY",
+   0.9741207291519186
+  ],
+  "FHLC": [
+   "XLV",
+   0.9901171667770776
+  ],
+  "FGD": [
+   "VEA",
+   0.952117623942994
+  ],
+  "SPYG": [
+   "SPY",
+   0.9651182897278128
+  ],
+  "PRFZ": [
+   "IJR",
+   0.9803052091755929
+  ],
+  "GNR": [
+   "GUNR",
+   0.9802948522382668
+  ],
+  "VONV": [
+   "IUSV",
+   0.9929710319709211
+  ],
+  "VIOO": [
+   "IJR",
+   0.9965427455076988
+  ],
+  "PPA": [
+   "ITA",
+   0.977837403487192
+  ],
+  "IWC": [
+   "IJR",
+   0.9519154968331351
+  ],
+  "IXJ": [
+   "XLV",
+   0.9649484862599638
+  ],
+  "DOL": [
+   "VEA",
+   0.9754562029419385
+  ],
+  "PWV": [
+   "IUSV",
+   0.9519430807807159
+  ],
+  "IYC": [
+   "XLY",
+   0.9729626038909166
+  ],
+  "FTA": [
+   "IUSV",
+   0.9523165182541543
+  ],
+  "DSI": [
+   "SPY",
+   0.9868468229114409
+  ],
+  "IXN": [
+   "QQQ",
+   0.9597867697974801
+  ],
+  "QDF": [
+   "IUSV",
+   0.9631199226125083
+  ],
+  "FENY": [
+   "XLE",
+   0.9962382604499244
+  ],
+  "IGM": [
+   "QQQ",
+   0.976577940989226
+  ],
+  "IWY": [
+   "QQQ",
+   0.966537910750141
+  ],
+  "RSPS": [
+   "XLP",
+   0.9507726881215656
+  ],
+  "MDYG": [
+   "IWR",
+   0.9551852335403997
+  ],
+  "IVOO": [
+   "IJJ",
+   0.9829214631163641
+  ],
+  "DHS": [
+   "HDV",
+   0.9587986528130358
+  ],
+  "FTC": [
+   "RPG",
+   0.9653084218851287
+  ],
+  "MDYV": [
+   "IJJ",
+   0.9864842838191624
+  ],
+  "VOOV": [
+   "IUSV",
+   0.9901143664871674
+  ],
+  "PSI": [
+   "SMH",
+   0.951293993211325
+  ],
+  "EZM": [
+   "IJJ",
+   0.9684638265021212
+  ],
+  "FNX": [
+   "IJJ",
+   0.9672656797954194
+  ],
+  "XLG": [
+   "SPY",
+   0.9688810126458206
+  ],
+  "FIDU": [
+   "XLI",
+   0.9854049648946575
+  ],
+  "QQEW": [
+   "RPG",
+   0.9508132945874869
+  ],
+  "FYX": [
+   "IJR",
+   0.9851281339960293
+  ],
+  "ILCG": [
+   "QQQ",
+   0.9581189681743771
+  ],
+  "OUSA": [
+   "SCHD",
+   0.9651584351240609
+  ],
+  "FUTY": [
+   "XLU",
+   0.9936794817106264
+  ],
+  "FDIS": [
+   "XLY",
+   0.9862803290894924
+  ],
+  "IVOV": [
+   "IJJ",
+   0.9934222932936101
+  ],
+  "IEZ": [
+   "OIH",
+   0.9951984082526182
+  ],
+  "FSTA": [
+   "XLP",
+   0.9905285826849534
+  ],
+  "FMAT": [
+   "XLB",
+   0.9834304537185933
+  ],
+  "SPYV": [
+   "IUSV",
+   0.9578926461436755
+  ],
+  "RSPG": [
+   "XLE",
+   0.9670670287881307
+  ],
+  "EES": [
+   "IJR",
+   0.9640606593241355
+  ]
+ },
+ "entered_vs_v1": [
+  "AIA",
+  "DWX",
+  "EWX",
+  "FBT",
+  "FDD",
+  "FDT",
+  "FEM",
+  "FEP",
+  "FV",
+  "FXU",
+  "GREK",
+  "GUNR",
+  "GWX",
+  "IDLV",
+  "IHI",
+  "IJJ",
+  "IUSV",
+  "IYZ",
+  "KIE",
+  "KWEB",
+  "PID",
+  "ROBO",
+  "RPG",
+  "SDOG",
+  "VIGI",
+  "VNM",
+  "VOX",
+  "VT",
+  "XMLV"
+ ],
+ "left_vs_v1": [
+  "AAXJ",
+  "ACWI",
+  "BIL",
+  "ELD",
+  "EWN",
+  "FLOT",
+  "FLRN",
+  "FLTR",
+  "FTSM",
+  "FXA",
+  "FXB",
+  "FXF",
+  "GOVT",
+  "GSY",
+  "IAGG",
+  "IGHG",
+  "MCHI",
+  "MINT",
+  "NEAR",
+  "PCY",
+  "PINC",
+  "SCHR",
+  "SHV",
+  "SJNK",
+  "USCI",
+  "VGIT",
+  "VIG",
+  "WOOD",
+  "XONE"
+ ],
+ "close_quality": {
+  "SPY": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "IEF": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "VWO": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "LQD": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "VNQ": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "IAU": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "TIP": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "HYG": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "EMB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "DBC": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "IJR": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "XLF": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EWZ": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "MUB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "USO": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "DBA": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "DBB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.00916030534351145
+  },
+  "FXE": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.004961832061068702
+  },
+  "QQQ": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "SHY": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "VEA": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "VCSH": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "VTIP": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "BKLN": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "BNDX": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "GDX": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "FXI": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "SHM": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "UNG": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "CORN": {
+   "missing_sessions": 4,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0183206106870229
+  },
+  "TLT": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "VCIT": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "SLV": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "XLE": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EWJ": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "TFI": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "BSV": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "FXY": {
+   "missing_sessions": 1,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0022900763358778627
+  },
+  "VCLT": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "CEF": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "STIP": {
+   "missing_sessions": 1,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.012595419847328244
+  },
+  "HYS": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0007633587786259542
+  },
+  "EMLC": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "XLU": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "DXJ": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "HYD": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "PFF": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "RWX": {
+   "missing_sessions": 4,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.021755725190839695
+  },
+  "STPZ": {
+   "missing_sessions": 1,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.03931297709923664
+  },
+  "SHYG": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "BWX": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "XLI": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EWW": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "VTEB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0007633587786259542
+  },
+  "MBB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "FXC": {
+   "missing_sessions": 20,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.057633587786259544
+  },
+  "PPLT": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0053435114503816794
+  },
+  "TDTT": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.026717557251908396
+  },
+  "VWOB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0011450381679389313
+  },
+  "EWY": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "ITM": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0011450381679389313
+  },
+  "EZU": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "VNQI": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "SRLN": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "IGOV": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0022900763358778627
+  },
+  "XLV": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EWT": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "SUB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0011450381679389313
+  },
+  "SCHO": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "TDTF": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.05877862595419847
+  },
+  "ANGL": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "LEMB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.013740458015267175
+  },
+  "PZA": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "VGSH": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0019083969465648854
+  },
+  "CORP": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.025190839694656488
+  },
+  "PALL": {
+   "missing_sessions": 15,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.04923664122137405
+  },
+  "FTSL": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0007633587786259542
+  },
+  "EMHY": {
+   "missing_sessions": 6,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.029770992366412213
+  },
+  "XLP": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "INDA": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "HYMB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0007633587786259542
+  },
+  "CWB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "GVI": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.004580152671755725
+  },
+  "SLQD": {
+   "missing_sessions": 5,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.01870229007633588
+  },
+  "REM": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "HYEM": {
+   "missing_sessions": 2,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.008396946564885497
+  },
+  "USMV": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "XOP": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "BAB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0015267175572519084
+  },
+  "PGX": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "RWO": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.007633587786259542
+  },
+  "GLTR": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.046946564885496186
+  },
+  "WIP": {
+   "missing_sessions": 3,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.04389312977099236
+  },
+  "EWH": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "CMF": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.013740458015267175
+  },
+  "VMBS": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "EMLP": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EBND": {
+   "missing_sessions": 6,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.016412213740458016
+  },
+  "XLY": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EWU": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "FMB": {
+   "missing_sessions": 12,
+   "longest_missing_run": 2,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.03244274809160305
+  },
+  "HEDJ": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0061068702290076335
+  },
+  "IGF": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "XBI": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EWC": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "PWZ": {
+   "missing_sessions": 25,
+   "longest_missing_run": 2,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.08511450381679389
+  },
+  "AMZA": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.01183206106870229
+  },
+  "IBND": {
+   "missing_sessions": 12,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.08358778625954198
+  },
+  "KRE": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "SCHZ": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "MLPA": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0007633587786259542
+  },
+  "PGHY": {
+   "missing_sessions": 8,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.05152671755725191
+  },
+  "IBB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "EWA": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "FPE": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "XLB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EWP": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "VT": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "KBWY": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.009541984732824428
+  },
+  "DVY": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "SMH": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EZA": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "DBEF": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "XRT": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EWI": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "BOND": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "OIH": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EWL": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EFAV": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "REZ": {
+   "missing_sessions": 2,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.019465648854961833
+  },
+  "XME": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "VRP": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "NFRA": {
+   "missing_sessions": 8,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.07480916030534351
+  },
+  "SDY": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "ASHR": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "LMBS": {
+   "missing_sessions": 2,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0061068702290076335
+  },
+  "IWR": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "ITB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "EIDO": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "PGF": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "MLPX": {
+   "missing_sessions": 3,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.009541984732824428
+  },
+  "ISTB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0007633587786259542
+  },
+  "XHB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EWM": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "HDV": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "THD": {
+   "missing_sessions": 1,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0011450381679389313
+  },
+  "IUSB": {
+   "missing_sessions": 1,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.01183206106870229
+  },
+  "MTUM": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "IYT": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "ECH": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "PSK": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0019083969465648854
+  },
+  "VFH": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "PFXF": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0007633587786259542
+  },
+  "DBEU": {
+   "missing_sessions": 4,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.046564885496183206
+  },
+  "ITA": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EWS": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "AGZ": {
+   "missing_sessions": 11,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.12442748091603054
+  },
+  "SCHD": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "FDN": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "TUR": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0007633587786259542
+  },
+  "FBND": {
+   "missing_sessions": 1,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.017557251908396947
+  },
+  "EWD": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "SPFF": {
+   "missing_sessions": 2,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.06641221374045801
+  },
+  "SPHD": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EPHE": {
+   "missing_sessions": 2,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0026717557251908397
+  },
+  "EPOL": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "VPL": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "ACWV": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "IGV": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "EUFN": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "GREK": {
+   "missing_sessions": 15,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.02251908396946565
+  },
+  "IJJ": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "VNM": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "IHI": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "GUNR": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "KWEB": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0007633587786259542
+  },
+  "IYZ": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "IUSV": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0015267175572519084
+  },
+  "DWX": {
+   "missing_sessions": 8,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.05076335877862596
+  },
+  "VIGI": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.007633587786259542
+  },
+  "ROBO": {
+   "missing_sessions": 6,
+   "longest_missing_run": 2,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.012977099236641221
+  },
+  "FEP": {
+   "missing_sessions": 17,
+   "longest_missing_run": 2,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.08206106870229007
+  },
+  "FV": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0
+  },
+  "VOX": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "PID": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.004580152671755725
+  },
+  "SDOG": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.014122137404580152
+  },
+  "FDT": {
+   "missing_sessions": 3,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.046946564885496186
+  },
+  "RPG": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "KIE": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0003816793893129771
+  },
+  "IDLV": {
+   "missing_sessions": 5,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.06984732824427481
+  },
+  "GWX": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.016412213740458016
+  },
+  "AIA": {
+   "missing_sessions": 1,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.019083969465648856
+  },
+  "EWX": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.034732824427480914
+  },
+  "FXU": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.0022900763358778627
+  },
+  "FDD": {
+   "missing_sessions": 4,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.03969465648854962
+  },
+  "XMLV": {
+   "missing_sessions": 1,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.02366412213740458
+  },
+  "FBT": {
+   "missing_sessions": 2,
+   "longest_missing_run": 1,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.03549618320610687
+  },
+  "FEM": {
+   "missing_sessions": 0,
+   "longest_missing_run": 0,
+   "median_staleness_s": 0.0,
+   "share_stale_over_10min": 0.01450381679389313
+  }
+ },
+ "closes_manifest_sha256": "b0de0f3842513c4d4d21426827bef052374504bddef40ff4db71863a2d310a87",
+ "outcomes_computed": false,
+ "script_sha256": "38ff090c4772c196fd24a79bad447031ebc3f8f1f359f0262a187be886215599"
+}

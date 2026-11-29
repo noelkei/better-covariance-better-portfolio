@@ -1,0 +1,123 @@
+\section{Setup}\label{sec:setup}
+
+\subsection{Portfolios and constraint sets}
+
+Let $X$ be an $n\times p$ matrix of simple returns with rows ordered in
+time and columns in a fixed asset order. Each training window is centred on
+its own column means, which removes one degree of freedom; we write
+$\qeff=p/(n-1)$. For a covariance matrix $H$ and a constraint set
+$\mathcal C$ the GMV portfolio is $w_{\mathcal C}(H)=\arg\min_{w\in\mathcal C} w'Hw$ with
+\[
+\text{U: } \{w:\one'w=1\},\qquad
+\text{C1: } \{w:\one'w=1,\ w\ge 0\},\qquad
+\text{C2: } \{w:\one'w=1,\ 0\le w_i\le 2/p\}.
+\]
+Under U and a positive-definite $H$ the solution is
+$w_{\mathrm U}(H)=H^{-1}\one/(\one'H^{-1}\one)$, computed by a linear solve.
+C1 and C2 are quadratic programmes solved with OSQP; the output is
+accepted only after KKT checks, and a failure yields no weights (no fallback
+to equal weights). U and C1 are primary; C2 is a secondary ablation. The
+population GMV variance under U is $\sigma^2=1/(\one'\Sigma^{-1}\one)$.
+
+\subsection{Estimators}
+
+All estimators receive the same centred training window.
+\begin{description}\setlength\itemsep{0.15em}
+\item[S] the sample covariance $S_n=X_c'X_c/n$ (divisor $n$). It is
+singular when $p\ge n$, and the exact results below need $n\ge p+2$; when
+$n-1<p$ it is reported as \emph{not defined}, not as a failure and not
+repaired.
+\item[LW] linear shrinkage towards a scaled identity,
+$(1-\hat\delta)S_n+\hat\delta\,(\tr S_n/p)\,I$, with the intensity of
+\citet[Section~3.2, eq.~14]{ledoitwolf2004} as implemented in
+scikit-learn~1.9.1.
+\item[SPEC] a deliberately simple spectral clipping rule inspired by
+\citet{laloux1999}: compute the sample correlation matrix, replace all its
+eigenvalues at or below the fixed unit-noise edge
+$\lambda_+=(1+\sqrt{\qeff})^2$ by their average, rescale to unit diagonal
+and restore the sample variances. With the noise scale fixed at one, SPEC
+can absorb weak factors into the noise bulk, a failure mode stated before
+any study ran. SPEC is not rotation-equivariant.
+\item[QIS] quadratic-inverse shrinkage of the sample eigenvalues
+\citep[eqs.~4.13--4.16, 5.2--5.3, 6.3]{ledoitwolf2022qis}, including its
+branch for $p>n$ (implementation checks: Section~\ref{sec:limits}).
+\item[LWZ] (secondary) LW applied to standardised returns, with the sample
+variances restored; this makes the estimator scale-equivariant.
+\item[ORC] the rotation-equivariant oracle $U_S\,\mathrm{diag}(u_i'\Sigma u_i)\,U_S'$,
+where $u_i$ are the sample eigenvectors \citep{ledoitwolf2017rfs,ledoitwolf2022review}.
+It requires $\Sigma$, so it is a simulation benchmark, never a strategy.
+It is the Frobenius-optimal estimator among those that keep the sample
+eigenvectors (S, LW, QIS); it is a benchmark, not a lower bound on their
+decision loss or calibration error (under C1 in A5, S and LW have lower
+decision loss), and it does not cover SPEC or LWZ.
+\item[EW] equal weights $\one/p$, a benchmark that uses no covariance
+information \citep[cf.][]{demiguel2009}.
+\end{description}
+S is rotation- and scale-equivariant; LW and QIS are rotation- but not
+scale-equivariant (for a diagonal rescaling $D$ of the returns their
+estimate is not $D\hat\Sigma D$);
+LWZ and SPEC are scale- but not rotation-equivariant.
+No estimator has a tuning parameter chosen on any study outcome.
+
+\subsection{An exact correction of the sample risk forecast (SC)}
+
+Under iid Gaussian rows with unknown mean and $n\ge p+2$, the sample GMV
+portfolio $\hat w=w_{\mathrm U}(S_n)$ satisfies (Section~\ref{sec:studyt})
+\[
+\E[\hat w'\Sigma\hat w]=\sigma^2\,\frac{n-2}{n-p-1},
+\qquad
+\E[\hat w'S_n\hat w]=\sigma^2\,\frac{n-p}{n}.
+\]
+The forecast SC keeps the S portfolio and multiplies its forecast
+$\hat w'S_n\hat w$ by the ratio of these expectations,
+\[
+\kappa(n,p)=\frac{n(n-2)}{(n-p)(n-p-1)} .
+\]
+For $p=\PDim$, $\kappa=\KappaSixtyThree$, \KappaOneTwentySix,
+\KappaTwoFiftyTwo{} and \KappaFiveOhFour{} at $n=63$, 126, 252 and 504.
+SC is fixed in advance and never fitted. It corrects a ratio of
+expectations, so it is not conditionally unbiased, and nothing guarantees
+it under heavy tails or nonstationarity; measuring that is part of R5.
+Because SC and S hold the same portfolio, SC enters only the calibration
+analyses, never decision loss.
+
+\subsection{Losses and calibration}
+
+For a constraint set $\mathcal C$, let $w^*_{\mathcal C}=w_{\mathcal C}(\Sigma)$ be the
+population oracle under the \emph{same} constraints. The primary outcome is
+the decision loss
+\[
+\DL_{\mathcal C}(\hat w)=\frac{\hat w'\Sigma\hat w}{w^{*\prime}_{\mathcal C}\Sigma w^*_{\mathcal C}}-1\;\ge 0,
+\]
+the proportional excess true variance over the best portfolio attainable
+under $\mathcal C$. Losses under different constraint sets have different
+denominators and are not compared directly. Matrix recovery is measured by
+the relative Frobenius error $\|\hat\Sigma-\Sigma\|_F/\|\Sigma\|_F$ and by
+the minimum-variance (MV) loss of
+\citet[Definition~1]{ledoitwolf2017rfs} and \citet{englelw2019},
+\[
+\mathcal L_{\mathrm{MV}}(\hat\Sigma,\Sigma)=
+\frac{\tr(\hat\Sigma^{-1}\Sigma\hat\Sigma^{-1})/p}{\bigl(\tr(\hat\Sigma^{-1})/p\bigr)^2}
+-\frac{1}{\tr(\Sigma^{-1})/p},
+\]
+which is scale-invariant and zero if and only if $\hat\Sigma\propto\Sigma$.
+The risk forecast of the selected portfolio is judged by the calibration
+ratio
+\[
+c(\hat w)=\frac{\hat w'\hat\Sigma\hat w}{\hat w'\Sigma\hat w},
+\]
+where $\hat\Sigma$ is the estimate that selected $\hat w$ (for SC,
+$\kappa\,S_n$). We report the mean and median of $\log c$ and the ratio of
+mean predicted to mean true variance; a value below one means the risk is
+under-predicted. In historical data $\Sigma$ is unknown and the
+corresponding statistic, with the opposite sign convention ($\ell>0$ when
+risk is under-predicted), is the log second-moment calibration ratio
+$\ell=\log\sum_d r_{p,d}^2-\log\sum_d\hat v_d$, where $r_{p,d}$ is the
+portfolio's daily return and $\hat v_d$ its forecast variance for the
+drifted holdings (Section~\ref{sec:studyb}).
+
+For R2, in each replication we rank S, LW, SPEC and QIS by Frobenius error
+and by decision loss and compute Kendall's $\tau$ between the two rankings
+($\tau=1$: identical; $\tau=-1$: reversed). For R4, the attenuation ratio
+is the range of mean decision loss across the same four estimators under C1
+divided by the range under U.

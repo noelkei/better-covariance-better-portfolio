@@ -1,0 +1,15 @@
+# Unit and fixture tests on every push. No data, keys or network access beyond
+# installing the locked environment; the scientific runs are not repeated here.
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          version: "0.10.12"
+      - run: uv python install 3.12
+      - run: uv sync --locked
+      - run: uv run --locked python -m pytest -q

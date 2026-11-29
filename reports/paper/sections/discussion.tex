@@ -1,0 +1,73 @@
+\section{Discussion and conclusion}\label{sec:discussion}
+
+\paragraph{A better matrix is not by itself a better decision.} In the
+simulations, the Frobenius error ranks estimators well only where little is
+at stake (A1, A2, with $n\ge126$). In the industry population A5 it is
+nearly unrelated to the risk of the selected portfolio among S, LW and QIS,
+and choosing by it costs on average \RegFrobAFiveSixtyThree{} times the
+population GMV variance more than the best of the four candidates at $n=63$,
+mostly when the sample covariance has the smallest Frobenius error. The
+minimum-variance loss tracks decision loss closely, as its construction
+implies. The practical reading is modest and familiar: evaluate a covariance
+estimator with a loss matched to its use. The A3 results add a caution: an
+estimator that is not rotation-equivariant can win or lose with the
+orientation of a simulated population relative to the asset axes.
+
+\paragraph{The risk forecast is a separate problem.} Under Gaussian rows the
+exact factor $\kappa(n,p)$ removes the average bias of the sample forecast,
+as theory requires, but it does not make each forecast accurate, and under
+$t_5$ rows it misses by about as much as El Karoui's elliptical limits
+imply. Shrinkage reduces the bias without removing it. The result we
+consider most informative is the one that is not a replication: with a
+market-like covariance, an estimator with oracle eigenvalues still
+under-predicts the risk of the portfolio it selects, and the
+under-prediction is associated with the alignment of the budget vector with
+the market eigenvector. Correcting eigenvalues, which is what nonlinear
+shrinkage does, therefore need not correct the forecast of the one
+portfolio an investor holds. Our evidence for the association is a confounded
+comparison (A5 against A5H) plus the calibrated A3 design; an experiment
+that varies the angle between $\one$ and the market eigenvector would test it
+more directly and was not run.
+
+\paragraph{What the historical studies show.}
+% BEGIN-RESULTS
+In B1 the under-prediction of the selected portfolio's risk transferred:
+the heavy-tailed A5t cell reproduces \BOneTfiveShareMin--\BOneTfiveShareMax\%
+of it, and the gap excludes zero for LW and QIS.
+The signs of LW$-$S and SPEC$-$LW under U transferred; the
+size of the LW gain and the small C1 disadvantages of shrinkage did not
+(\BOneDeltaOutside{} of 6 predictions outside the interval, against
+\DevDeltaOutside{} of 6 on development data). B2 adds what Study A's frozen design could not
+show: with very heterogeneous scales, an estimator that is not
+scale-equivariant appears to lose for that reason, and an explanatory
+known-truth cell with B2's volatilities reproduces the mechanism, with a
+larger effect than B2's. The 1928--1971 holdout (Study H), not previously
+used in this project, replicates the under-prediction, including the part
+beyond iid Gaussian theory (with intervals that include zero once the
+crisis windows are removed), finds long-only LW and S equivalent within \HTostMargin{}
+in log variance, and is too
+imprecise to test the unconstrained shrinkage gain.
+% END-RESULTS
+The B1 long-only pattern matches that of \citet{jagannathanma2003}, who draw
+500 large NYSE/AMEX stocks at random each year (1968--1999, monthly returns,
+60-month windows, annual rebalancing): with no short sales, the estimators,
+shrinkage included, give similar risk. Data and design differ, so only the
+pattern, not the magnitudes, carries over.
+
+\paragraph{Conclusion.} The simulator reproduces exact finite-sample theory.
+Against that anchor, matrix accuracy and decision quality agree in simple
+populations and come apart in structured ones, long-only constraints mostly
+tame the sample estimator, and the risk forecast of the selected portfolio
+is biased in a way that oracle eigenvalues did not fix in the
+market-aligned population. A fixed exact correction calibrates
+the sample forecast under iid Gaussian returns only.
+% BEGIN-RESULTS
+In the 1990--2024 industry data, shrinkage helps a little without constraints, the
+long-only constraint makes the tested estimators equivalent within a
+prespecified margin, and every
+forecast of the selected portfolio's risk is too low; in the multi-asset
+panel (2018--2026) the ranking appears to depend on the scale of the
+estimator's target, and the sample covariance has the lowest unconstrained variance,
+contrary to the T1 check. On 1928--1971 data not previously used, the
+under-prediction holds again and long-only LW and S are again equivalent.
+% END-RESULTS

@@ -1,0 +1,157 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[margin=1.9cm,top=1.6cm,bottom=1.7cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{enumitem}
+\usepackage[hidelinks,pdftitle={Does a better covariance estimate give a better portfolio? Two-page summary},pdfauthor={Noel Pedrosa}]{hyperref}
+\usepackage{titlesec}
+\usepackage[font=small]{caption}
+\titleformat{\section}{\normalfont\large\bfseries}{}{0pt}{}
+\titlespacing*{\section}{0pt}{0.9em}{0.35em}
+\setlist{nosep,leftmargin=1.3em,topsep=0.25em}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.4em}
+\newcommand{\one}{\mathbf 1}
+% Every number below is generated from the run artifacts (same macros as the full report).
+\input{../paper/generated/macros}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Does a better covariance estimate give a better portfolio?}\\[0.45em]
+{\large Estimation error, decision loss and risk calibration in global minimum-variance allocation}\\[0.5em]
+Noel Pedrosa \quad Independent research project \quad September--November 2026\\[0.2em]
+{\small Two-page summary of the full report (35 pages) and its code}
+\end{center}
+
+\section{Question}
+Covariance estimators are ranked by how close $\hat\Sigma$ is to the true
+$\Sigma$, yet an investor bears the risk of the portfolio $\hat\Sigma$
+selects and relies on the risk $\hat\Sigma$ forecasts for it. For the global
+minimum-variance (GMV) portfolio, which needs no expected returns and whose
+weights depend on $\hat\Sigma^{-1}$, errors in the smallest estimated
+variances matter most. We ask whether a more accurate matrix gives a
+portfolio with lower true risk, and whether that portfolio's forecast risk
+is calibrated. To answer both, we separate matrix loss, \emph{decision loss}
+(excess true variance of the selected portfolio over the population GMV
+portfolio under the same constraints) and \emph{calibration}, measured in
+historical data by $\ell=\log\sum_d r_d^2-\log\sum_d\hat v_d$ for the
+portfolio's daily returns $r_d$ and forecast variances $\hat v_d$
+($\ell>0$: risk under-predicted).
+
+\section{Design}
+\begin{itemize}
+\item \textbf{Estimators:} the sample covariance S, Ledoit--Wolf linear
+shrinkage (LW), quadratic-inverse nonlinear shrinkage (QIS), a simple
+spectral clipping rule (SPEC), an exact finite-sample correction of the
+sample risk forecast (SC) and, in simulation, the rotation-equivariant oracle
+(ORC), a Frobenius-optimal benchmark. Constraints: budget only (U) and
+long-only (C1).
+\item \textbf{Study T} checks the simulator against exact finite-sample GMV
+theory: all \TNChecksTOneThree{} moment checks and both identity checks pass.
+\textbf{Study A} is a paired simulation with known $\Sigma$ (five
+populations, $p=49$, $n$ from 63 to 504, \AReps{} replications per cell).
+\item \textbf{Historical studies}, walk-forward with monthly rebalancing,
+evaluated once after the method, data and inference were fixed: B1, 49 US
+industry portfolios, 1990--2024 (\BOneEvalMonths{} decisions); B2,
+\BTwoNEtp{} US-listed exchange-traded products plus bitcoin and ether
+(\BTwoP{} assets), 2018--2026; and H, a holdout on the same industry file in
+1928--1971, specified after the B results and before any of its returns were
+analysed.
+\item \textbf{Inference:} autocorrelation-robust fixed-$b$ (EWC) $t$-tests
+with Holm adjustment within prespecified families, and checks that repeat
+each test with a robust scale measure and without crisis periods. Measured by
+resampling development data, the family-wise error is
+\FwerVarRescale\% (variance family) and \FwerRFive\% (calibration family) at
+a nominal 5\%, so borderline $p$-values are read with that in mind. Every
+number in the report is generated from run artifacts with recorded hashes.
+\end{itemize}
+
+\section{Findings}
+\begin{enumerate}[label=\arabic*.,leftmargin=1.5em]
+\item \textbf{A more accurate matrix need not give a better portfolio.} In
+identity and spiked populations the Frobenius loss ranks estimators well
+once $n\ge126$. In a population built from the 49 industry portfolios, the
+Frobenius and decision-loss rankings of S, LW and QIS are nearly unrelated
+(mean Kendall $\tau\le\SupTauAFiveNoSpecMax$). In a supplementary analysis,
+choosing the estimator with the smallest Frobenius loss gives, at $n=63$, a
+true variance on average \RegFrobAFiveSixtyThree{} population GMV variances
+above the best of S, LW, SPEC and QIS in the same replication, mostly when it
+picks S; at $n=252$ the gap falls to \RegFrobAFiveTwoFiftyTwo. Choosing by
+the minimum-variance loss of Engle, Ledoit and Wolf costs at most
+\RegMvlMaxU{} in any budget-only cell.
+\item \textbf{The forecast risk of the selected portfolio is too low, even
+with oracle eigenvalues.} In the industry population the oracle's predicted
+variance is \ROrcAFiveMin--\ROrcAFiveMax{} of the true variance of its
+portfolio. This is associated with the alignment of the budget vector with
+the market eigenvector: in a rotated control that turns the budget vector
+away from it (and also changes the GMV problem) the under-prediction
+disappears. SC is calibrated under iid Gaussian returns but captures only
+\RSCAFourSixtyThree--\RSCAFourFiveOhFour{} of the true variance under $t_5$
+returns.
+\item \textbf{Industry data, 1990--2024 (B1): shrinkage helps slightly,
+long-only makes the estimators equivalent.} Without constraints LW has lower
+out-of-sample variance than S (log-variance difference \BOneLwSUDelta, Holm
+$p=\BOneLwSUPHolm$; \BOneVolLwU\% against \BOneVolSU\% annualised
+volatility). Long-only, the tested contrasts are equivalent within a
+prespecified margin (\BOneVolCOneRange\% for all, against \BOneVolEw\% for
+equal weights). All four tested risk forecasts of the selected portfolio
+under-predict ($\ell$ from \BOneEllMin{} to \BOneEllMax{}, Holm-significant):
+realised variance is 1.3 to 2.5 times the forecast. A heavy-tailed simulation
+cell reproduces \BOneTfiveShareMin--\BOneTfiveShareMax\% of the shortfall.
+\item \textbf{Holdout, 1928--1971 (H): the under-prediction replicates.} It
+includes the part that iid Gaussian theory does not explain
+($\ell_{\mathrm{SC}}=\HFortyEllSc$, $\ell_{\mathrm{LW}}=\HFortyEllLw$, Holm
+$p=\HFortyEllScHolm$), although without the crisis years the intervals
+include zero, and long-only LW and S are again equivalent. The unconstrained
+shrinkage gain is not established: the test is too imprecise (standard error
+\HSeRatio{} times B1's, \HSeRatioExcl{} times without the crisis windows).
+\item \textbf{Multi-asset data, 2018--2026 (B2): scale matters.} The panel
+spans variances that differ by a factor of about 24{,}000. LW, whose identity
+target is not scale-equivariant, has higher variance than QIS and SPEC, while
+its standardised version has lower variance than both (unadjusted); a
+known-truth simulation with B2's volatilities reproduces this mechanism. The
+sample covariance has the lowest unconstrained volatility (\BTwoVolSU\% a
+year against \BTwoVolLwU\% for LW), contrary to the iid-Gaussian expectation,
+but its realised variance is about \BTwoCalSU{} times its forecast. The
+calibration tests are dominated by March 2020 and are inconclusive.
+\end{enumerate}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.88\linewidth]{../runs/study_b/2026-11-14-b1-eval/figure_study_b_calibration.pdf}
+\vspace{-0.4em}
+\caption*{B1, 1990--2024, budget constraint: calibration $\ell$ of each
+estimator's own risk forecast by estimation window $n$ ($\ell>0$: risk
+under-predicted). Every estimator under-predicts the risk of the portfolio
+it selects; the exact correction SC reduces the bias but does not remove
+it.}
+\end{figure}
+
+\section{What the project is and is not}
+It is a controlled comparison under a stated design, not a new estimator or
+new theory: every estimator and exact result comes from the literature. Its
+contribution is the separation of matrix loss, decision loss and
+calibration on the same draws; a simulator checked against exact theory
+before it compares estimators; and historical studies with prespecified
+tests, transfer predictions from the simulation and a single evaluation.
+Limitations, stated in the report: the main simulation has one dimension
+($p=49$); the historical panels are US-listed; the industry portfolios are a
+small, widely studied universe (leading studies use hundreds of individual
+stocks, which are not freely available); the test size is borrowed from
+development data and exceeds the nominal level; and heavy tails make the
+historical intervals approximate. Nothing here concerns expected returns or
+is investment advice.
+
+\section{Reproducibility}
+Python code with unit, leakage and accounting tests; fixed seeds and named
+random streams; a freeze before each scientific run; a manifest with code,
+data and protocol hashes for every run; a report whose tables and numbers are
+generated from the run artifacts. Study T, Study A and the industry studies
+rerun from public data (Kenneth R.\ French's data library); B2 needs the
+reader's own market-data access, and raw data are not redistributed.
+
+\end{document}

@@ -1,0 +1,630 @@
+{
+ "source": "data/sources/french/2026-11-13/49_Industry_Portfolios_daily_CSV.zip",
+ "source_sha256": "18c29af8ef5b7eb41a8d8e6c7653ac9319c9d3e7c27d88c252432fd1e08e2342",
+ "scope": "missing-value mask, calendar (1926-07-01..1971-03-11) and monthly firm counts (1926-07..1971-02) only; no return statistic computed",
+ "first_date": "1926-07-01",
+ "last_date": "1971-03-11",
+ "rows": 12332,
+ "columns": {
+  "Agric": {
+   "missing_days": 0
+  },
+  "Food": {
+   "missing_days": 0
+  },
+  "Soda": {
+   "missing_days": 10420,
+   "first_missing": "1926-07-01",
+   "last_missing": "1963-06-28",
+   "complete_after": "1963-07-01",
+   "contiguous_from_start": true
+  },
+  "Beer": {
+   "missing_days": 0
+  },
+  "Smoke": {
+   "missing_days": 0
+  },
+  "Toys": {
+   "missing_days": 0
+  },
+  "Fun": {
+   "missing_days": 0
+  },
+  "Books": {
+   "missing_days": 0
+  },
+  "Hshld": {
+   "missing_days": 0
+  },
+  "Clths": {
+   "missing_days": 0
+  },
+  "Hlth": {
+   "missing_days": 11903,
+   "first_missing": "1926-07-01",
+   "last_missing": "1969-06-30",
+   "complete_after": "1969-07-01",
+   "contiguous_from_start": true
+  },
+  "MedEq": {
+   "missing_days": 0
+  },
+  "Drugs": {
+   "missing_days": 0
+  },
+  "Chems": {
+   "missing_days": 0
+  },
+  "Rubbr": {
+   "missing_days": 1487,
+   "first_missing": "1926-07-01",
+   "last_missing": "1944-06-30",
+   "complete_after": "1944-07-01",
+   "contiguous_from_start": false
+  },
+  "Txtls": {
+   "missing_days": 0
+  },
+  "BldMt": {
+   "missing_days": 0
+  },
+  "Cnstr": {
+   "missing_days": 0
+  },
+  "Steel": {
+   "missing_days": 0
+  },
+  "FabPr": {
+   "missing_days": 10420,
+   "first_missing": "1926-07-01",
+   "last_missing": "1963-06-28",
+   "complete_after": "1963-07-01",
+   "contiguous_from_start": true
+  },
+  "Mach": {
+   "missing_days": 0
+  },
+  "ElcEq": {
+   "missing_days": 0
+  },
+  "Autos": {
+   "missing_days": 0
+  },
+  "Aero": {
+   "missing_days": 0
+  },
+  "Ships": {
+   "missing_days": 0
+  },
+  "Guns": {
+   "missing_days": 10420,
+   "first_missing": "1926-07-01",
+   "last_missing": "1963-06-28",
+   "complete_after": "1963-07-01",
+   "contiguous_from_start": true
+  },
+  "Gold": {
+   "missing_days": 10420,
+   "first_missing": "1926-07-01",
+   "last_missing": "1963-06-28",
+   "complete_after": "1963-07-01",
+   "contiguous_from_start": true
+  },
+  "Mines": {
+   "missing_days": 0
+  },
+  "Coal": {
+   "missing_days": 0
+  },
+  "Oil": {
+   "missing_days": 0
+  },
+  "Util": {
+   "missing_days": 0
+  },
+  "Telcm": {
+   "missing_days": 0
+  },
+  "PerSv": {
+   "missing_days": 299,
+   "first_missing": "1926-07-01",
+   "last_missing": "1927-06-30",
+   "complete_after": "1927-07-01",
+   "contiguous_from_start": true
+  },
+  "BusSv": {
+   "missing_days": 0
+  },
+  "Hardw": {
+   "missing_days": 0
+  },
+  "Softw": {
+   "missing_days": 10924,
+   "first_missing": "1926-07-01",
+   "last_missing": "1965-06-30",
+   "complete_after": "1965-07-01",
+   "contiguous_from_start": true
+  },
+  "Chips": {
+   "missing_days": 0
+  },
+  "LabEq": {
+   "missing_days": 0
+  },
+  "Paper": {
+   "missing_days": 893,
+   "first_missing": "1926-07-01",
+   "last_missing": "1929-06-29",
+   "complete_after": "1929-07-01",
+   "contiguous_from_start": true
+  },
+  "Boxes": {
+   "missing_days": 0
+  },
+  "Trans": {
+   "missing_days": 0
+  },
+  "Whlsl": {
+   "missing_days": 0
+  },
+  "Rtail": {
+   "missing_days": 0
+  },
+  "Meals": {
+   "missing_days": 0
+  },
+  "Banks": {
+   "missing_days": 0
+  },
+  "Insur": {
+   "missing_days": 0
+  },
+  "RlEst": {
+   "missing_days": 0
+  },
+  "Fin": {
+   "missing_days": 0
+  },
+  "Other": {
+   "missing_days": 0
+  }
+ },
+ "complete_columns": [
+  "Agric",
+  "Food",
+  "Beer",
+  "Smoke",
+  "Toys",
+  "Fun",
+  "Books",
+  "Hshld",
+  "Clths",
+  "MedEq",
+  "Drugs",
+  "Chems",
+  "Txtls",
+  "BldMt",
+  "Cnstr",
+  "Steel",
+  "Mach",
+  "ElcEq",
+  "Autos",
+  "Aero",
+  "Ships",
+  "Mines",
+  "Coal",
+  "Oil",
+  "Util",
+  "Telcm",
+  "BusSv",
+  "Hardw",
+  "Chips",
+  "LabEq",
+  "Boxes",
+  "Trans",
+  "Whlsl",
+  "Rtail",
+  "Meals",
+  "Banks",
+  "Insur",
+  "RlEst",
+  "Fin",
+  "Other"
+ ],
+ "n_complete_columns": 40,
+ "sessions_per_year": {
+  "1926": 150,
+  "1927": 301,
+  "1928": 295,
+  "1929": 291,
+  "1930": 298,
+  "1931": 300,
+  "1932": 302,
+  "1933": 285,
+  "1934": 301,
+  "1935": 301,
+  "1936": 301,
+  "1937": 299,
+  "1938": 301,
+  "1939": 300,
+  "1940": 302,
+  "1941": 301,
+  "1942": 301,
+  "1943": 301,
+  "1944": 298,
+  "1945": 286,
+  "1946": 281,
+  "1947": 283,
+  "1948": 283,
+  "1949": 282,
+  "1950": 281,
+  "1951": 283,
+  "1952": 271,
+  "1953": 251,
+  "1954": 252,
+  "1955": 252,
+  "1956": 251,
+  "1957": 252,
+  "1958": 252,
+  "1959": 253,
+  "1960": 252,
+  "1961": 250,
+  "1962": 252,
+  "1963": 251,
+  "1964": 253,
+  "1965": 252,
+  "1966": 252,
+  "1967": 251,
+  "1968": 226,
+  "1969": 250,
+  "1970": 254,
+  "1971": 48
+ },
+ "saturday_sessions_per_year": {
+  "1926": 23,
+  "1927": 51,
+  "1928": 45,
+  "1929": 42,
+  "1930": 47,
+  "1931": 48,
+  "1932": 52,
+  "1933": 43,
+  "1934": 52,
+  "1935": 51,
+  "1936": 48,
+  "1937": 49,
+  "1938": 51,
+  "1939": 51,
+  "1940": 51,
+  "1941": 51,
+  "1942": 50,
+  "1943": 51,
+  "1944": 47,
+  "1945": 40,
+  "1946": 31,
+  "1947": 33,
+  "1948": 32,
+  "1949": 32,
+  "1950": 32,
+  "1951": 34,
+  "1952": 21
+ },
+ "calendar_gaps_over_4_days": [
+  [
+   "1929-11-27",
+   "1929-12-02",
+   5
+  ],
+  [
+   "1933-03-03",
+   "1933-03-15",
+   12
+  ],
+  [
+   "1956-12-21",
+   "1956-12-26",
+   5
+  ],
+  [
+   "1958-12-24",
+   "1958-12-29",
+   5
+  ],
+  [
+   "1961-05-26",
+   "1961-05-31",
+   5
+  ],
+  [
+   "1968-07-03",
+   "1968-07-08",
+   5
+  ]
+ ],
+ "monthly_source": "data/sources/french/2026-11-14/49_Industry_Portfolios_CSV.zip",
+ "monthly_source_sha256": "1226aa3764ac454bac9509e57a8cbe99882ef3009aa2d3d99f613d4fdcb1f796",
+ "firms_per_complete_industry_1926_07_to_1971_02": {
+  "Agric": {
+   "min": 2,
+   "min_month": "193002",
+   "median": 2.0,
+   "months_below_5": 517,
+   "months_below_10": 536
+  },
+  "Food": {
+   "min": 40,
+   "min_month": "192607",
+   "median": 62.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Beer": {
+   "min": 3,
+   "min_month": "192607",
+   "median": 11.0,
+   "months_below_5": 96,
+   "months_below_10": 240
+  },
+  "Smoke": {
+   "min": 10,
+   "min_month": "196912",
+   "median": 14.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Toys": {
+   "min": 1,
+   "min_month": "192607",
+   "median": 3.0,
+   "months_below_5": 312,
+   "months_below_10": 444
+  },
+  "Fun": {
+   "min": 6,
+   "min_month": "192607",
+   "median": 10.0,
+   "months_below_5": 0,
+   "months_below_10": 223
+  },
+  "Books": {
+   "min": 1,
+   "min_month": "192607",
+   "median": 4.0,
+   "months_below_5": 323,
+   "months_below_10": 432
+  },
+  "Hshld": {
+   "min": 8,
+   "min_month": "192607",
+   "median": 23.0,
+   "months_below_5": 0,
+   "months_below_10": 12
+  },
+  "Clths": {
+   "min": 12,
+   "min_month": "192607",
+   "median": 18.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "MedEq": {
+   "min": 2,
+   "min_month": "192607",
+   "median": 3.0,
+   "months_below_5": 444,
+   "months_below_10": 456
+  },
+  "Drugs": {
+   "min": 2,
+   "min_month": "193006",
+   "median": 14.0,
+   "months_below_5": 76,
+   "months_below_10": 168
+  },
+  "Chems": {
+   "min": 17,
+   "min_month": "192607",
+   "median": 40.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Txtls": {
+   "min": 12,
+   "min_month": "192702",
+   "median": 24.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "BldMt": {
+   "min": 12,
+   "min_month": "192706",
+   "median": 49.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Cnstr": {
+   "min": 1,
+   "min_month": "192607",
+   "median": 4.0,
+   "months_below_5": 348,
+   "months_below_10": 444
+  },
+  "Steel": {
+   "min": 41,
+   "min_month": "192711",
+   "median": 69.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Mach": {
+   "min": 19,
+   "min_month": "192607",
+   "median": 57.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "ElcEq": {
+   "min": 11,
+   "min_month": "192607",
+   "median": 28.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Autos": {
+   "min": 39,
+   "min_month": "192607",
+   "median": 51.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Aero": {
+   "min": 1,
+   "min_month": "192607",
+   "median": 18.0,
+   "months_below_5": 47,
+   "months_below_10": 132
+  },
+  "Ships": {
+   "min": 9,
+   "min_month": "196806",
+   "median": 13.0,
+   "months_below_5": 0,
+   "months_below_10": 31
+  },
+  "Mines": {
+   "min": 13,
+   "min_month": "193410",
+   "median": 19.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Coal": {
+   "min": 4,
+   "min_month": "196911",
+   "median": 10.0,
+   "months_below_5": 16,
+   "months_below_10": 234
+  },
+  "Oil": {
+   "min": 36,
+   "min_month": "194311",
+   "median": 44.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Util": {
+   "min": 21,
+   "min_month": "192607",
+   "median": 51.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Telcm": {
+   "min": 4,
+   "min_month": "192704",
+   "median": 7.0,
+   "months_below_5": 125,
+   "months_below_10": 389
+  },
+  "BusSv": {
+   "min": 6,
+   "min_month": "192607",
+   "median": 9.0,
+   "months_below_5": 0,
+   "months_below_10": 444
+  },
+  "Hardw": {
+   "min": 4,
+   "min_month": "192607",
+   "median": 9.0,
+   "months_below_5": 48,
+   "months_below_10": 312
+  },
+  "Chips": {
+   "min": 2,
+   "min_month": "192607",
+   "median": 5.0,
+   "months_below_5": 254,
+   "months_below_10": 402
+  },
+  "LabEq": {
+   "min": 1,
+   "min_month": "192607",
+   "median": 2.0,
+   "months_below_5": 384,
+   "months_below_10": 444
+  },
+  "Boxes": {
+   "min": 6,
+   "min_month": "192607",
+   "median": 23.0,
+   "months_below_5": 0,
+   "months_below_10": 24
+  },
+  "Trans": {
+   "min": 64,
+   "min_month": "194402",
+   "median": 75.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Whlsl": {
+   "min": 2,
+   "min_month": "192607",
+   "median": 10.0,
+   "months_below_5": 24,
+   "months_below_10": 228
+  },
+  "Rtail": {
+   "min": 33,
+   "min_month": "192607",
+   "median": 63.0,
+   "months_below_5": 0,
+   "months_below_10": 0
+  },
+  "Meals": {
+   "min": 6,
+   "min_month": "192607",
+   "median": 8.0,
+   "months_below_5": 0,
+   "months_below_10": 444
+  },
+  "Banks": {
+   "min": 2,
+   "min_month": "192612",
+   "median": 10.0,
+   "months_below_5": 114,
+   "months_below_10": 216
+  },
+  "Insur": {
+   "min": 1,
+   "min_month": "196301",
+   "median": 3.0,
+   "months_below_5": 414,
+   "months_below_10": 485
+  },
+  "RlEst": {
+   "min": 2,
+   "min_month": "192607",
+   "median": 3.0,
+   "months_below_5": 444,
+   "months_below_10": 444
+  },
+  "Fin": {
+   "min": 5,
+   "min_month": "192607",
+   "median": 16.0,
+   "months_below_5": 0,
+   "months_below_10": 48
+  },
+  "Other": {
+   "min": 4,
+   "min_month": "192607",
+   "median": 5.0,
+   "months_below_5": 110,
+   "months_below_10": 536
+  }
+ },
+ "script_sha256": "5fe3578f9ed9df15a0c7e0cec3ffbcbb64cf112754ed33a96e567e786a88be42"
+}

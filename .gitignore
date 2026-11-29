@@ -1,0 +1,8 @@
+# Source material stays local until redistribution rights are reviewed.
+/data/
+/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+/build/

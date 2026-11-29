@@ -1,0 +1,221 @@
+\section{Study A: a known-truth simulation}\label{sec:studya}
+
+\subsection{Design}
+
+We follow the aims--data--estimands--methods--performance structure of
+\citet{morris2019}. The aims are R2--R5. Rows are iid with $p=\PDim$,
+matching Study B1, under five data-generating processes: \textbf{A1}
+identity covariance (LW's target is the truth, so LW is favoured by
+construction); \textbf{A2} spiked, $I+V\mathrm{diag}(5,2)V'$ with a random
+orthonormal $p\times2$ matrix $V$; \textbf{A3} three factors,
+$B\,\mathrm{diag}(1,0.5,0.25)\,B'+D$ with mean-zero Gaussian loadings (so no
+market-like factor) and residual variances spread evenly between 0.2 and 1;
+\textbf{A4} A3 with multivariate $t_5$ rows of the same covariance; and \textbf{A5}
+the sample covariance of the 49 industry portfolios over 1971-03-12 to
+1989-12-29 (the B1 development period), which has one dominant, market-like
+eigenvector. Rows are Gaussian except in A4.
+A2 and A3 are normalised to mean diagonal one and drawn once from a fixed
+seed. Sample sizes $n\in\{63,126,252,504\}$ match the Study B windows
+($\qeff=0.790$, 0.392, 0.195, 0.097); a cell with $n=40<p$ is run for LW,
+SPEC, QIS and EW only (appendix). In each replication every method receives
+the same draw. Measures are decision loss (primary), Frobenius error, MV loss,
+the calibration ratio and failures, each with its Monte Carlo standard error
+(MCSE). A
+smoke run and a 100-replication pilot, used only for runtime and MCSE,
+preceded the simulation freeze, which fixed \AReps{} replications per cell
+(the MCSE of a mean is then \AMcseShare\% of its standard deviation), the
+random stream and the solver settings. The scientific run covers
+\ANCells{} cells in \ASeconds{}~s with \AFailures{} solver failures; no
+replication was filtered.
+
+After the freeze, a \emph{supplementary} run (stream \SupStream,
+\SupReps{} paired replications per cell) added rotated versions of A3 and
+A5, a common-GARCH version of A3 (cell A6) and A3 at $p=200$; cell A5t uses
+the A5 covariance with $t_5$ rows. A rotation
+$\Sigma\mapsto Q\Sigma Q'$ with $Q$ Haar on the orthogonal complement of
+$\one$ (designs A3R, A5R) leaves the budget-only GMV problem unchanged up to
+coordinates; an unrestricted Haar $Q$ (A3H, A5H) also turns the budget
+vector, which changes the GMV problem itself, so comparisons with A5H are
+confounded and are labelled as such. All supplementary results are
+descriptive and outside the frozen design. A further explanatory cell, added
+after the Study B evaluation under amendment A7 (stream \ScaleStream, \ScaleReps{} paired
+replications), keeps the A3p200 correlation and gives the assets the daily
+volatilities of the B2 warm-up, assigned by one fixed random permutation
+(variance ratio about 24{,}000), against the same correlation with equal
+volatilities on the same draws; it tests the scale-mismatch reading of B2
+and is reported with B2 (Section~\ref{sec:bresults}, Appendix~\ref{app:scale}).
+
+\subsection{Matrix loss versus decision loss (R2)}\label{sec:r2}
+
+\begin{table}[t]
+\centering\small
+\caption{R2. Left: mean over replications of Kendall's $\tau$ between the
+Frobenius-error and decision-loss rankings of S, LW, SPEC and QIS under U
+(three estimators at $n=40$); largest MCSE \ATauMcseMax. Right: selection
+regret, the mean excess decision loss of the estimator with the smallest
+Frobenius error over the best of the four in the same replication; largest
+MCSE \RegMcseMax. \AReps{} paired replications per cell, $p=\PDim$. Full
+results: Tables~\ref{tab:app-r2r4} and~\ref{tab:app-supp-r2}.}\label{tab:r2}
+\setlength{\tabcolsep}{4pt}
+\input{generated/tab_a_r2}
+\end{table}
+
+Table~\ref{tab:r2} answers R2. In A1 and A2 the two rankings agree well for
+$n\ge126$ (mean $\tau$ between \ATauAOneTwoMin{} and \ATauAOneTwoMax), and
+choosing by Frobenius error costs almost nothing. In the structured designs
+they do not agree: for $n\ge 63$ the mean $\tau$ ranges from \ATauAThreeMin{}
+to \ATauAThreeMax{} in A3, from \ATauAFourMin{} to \ATauAFourMax{} in A4 and
+from \ATauAFiveMin{} to \ATauAFiveMax{} in A5. The cost is large in short
+windows. In A5, choosing by the smallest Frobenius error loses
+\RegFrobAFiveSixtyThree{} in decision loss at $n=63$, \RegFrobAFiveOneTwentySix{}
+at $n=126$ and \RegFrobAFiveTwoFiftyTwo{} at $n=252$. In an exploratory
+decomposition, \RegDecContribS{} of the \RegFrobAFiveSixtyThree{} comes from
+the \RegDecShareS\% of replications in which S has the smallest Frobenius
+error; among LW, SPEC and QIS alone the regret is at most \RegDecNoSMax{}
+(U, $n\ge63$, any design).
+
+The two structured designs disagree for different reasons. In A5, the real
+industry basis, the rankings of S, LW and QIS alone are nearly unrelated at
+every $n$ (mean $\tau$ \SupTauAFiveNoSpec{} at $n=63$, 126, 252, 504), and this
+survives the budget-preserving rotation A5R. Part of it is a near-tie: at
+$n=504$ the decision losses of S, LW and QIS are \SupNearTie, so a low
+$\tau$ there says little about cost. In A3 the negative $\tau$ is
+basis-dependent. SPEC keeps the sample variances and cleans only the
+correlation matrix, which pays when the residual variances are
+heterogeneous in the asset basis. Under the rotation A3R, which leaves S, LW,
+QIS and ORC unchanged draw by draw (largest per-draw difference over
+A3R and A5R $\SupEquivMax$), SPEC's decision loss at $n=252$ rises from \SupSpecAThree{}
+to \SupSpecAThreeR, its paired difference to LW turns from \SupSpecLwAThree{}
+to \SupSpecLwAThreeR, and $\tau$ becomes \SupTauAThreeRTwoFiftyTwo{} and
+\SupTauAThreeRFiveOhFour{} at $n=252$ and 504. The asset basis is meaningful
+in real data, so this is an advantage that rotation-equivariant estimators
+cannot have, not an error; in A5 SPEC fails anyway (Section~\ref{sec:r3}).
+
+The minimum-variance loss of \citet{englelw2019} is the large-$p$ limit of
+the excess variance for an isotropic random linear constraint, so it should
+rank estimators like decision loss, and it does: its per-replication $\tau$ with the decision-loss
+ranking is at least \SupTauMvlAllMin{} in every supplementary cell, and
+choosing by MV loss costs at most \RegMvlMaxU{} under U in every cell. The
+informative part is where it is lowest: in A5 ($\tau$ \SupTauMvlAFiveMin--\SupTauMvlAFiveMax)
+rather than in A3R (\SupTauMvlAThreeRMin--\SupTauMvlAThreeRMax). The budget
+vector's alignment with the market eigenvector is where a random direction
+and the actual constraint differ most. Under C1 the MV loss is not the
+matched loss, and in A5 its regret (\RegMvlAFiveCOneMin--\RegMvlAFiveCOneMax)
+is not smaller than that of the Frobenius error
+(\RegFrobAFiveCOneMin--\RegFrobAFiveCOneMax).
+
+\subsection{Decision loss across estimators (R3) and constraints (R4)}\label{sec:r3}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figure_study_a_dl.pdf}
+\caption{Study A. Mean decision loss (log scale) against $\qeff=p/(n-1)$,
+$p=\PDim$, \AReps{} paired replications per cell, under U (top) and C1
+(bottom). Each panel uses its own oracle. In A1, ORC and EW coincide with
+the oracle (decision loss zero) and are not drawn. MCSE are smaller than the
+markers; values are in Tables~\ref{tab:app-dl-U}--\ref{tab:app-dl-C2}.}
+\label{fig:studya-dl}
+\end{figure}
+
+Figure~\ref{fig:studya-dl} summarises decision loss; the best estimator in
+each cell is in Table~\ref{tab:best} and paired differences against LW in
+Table~\ref{tab:app-paired}. These are descriptive results of the declared
+cells, not general rankings. The sample estimator under U is dominated
+whenever it is defined: its mean decision loss is \ASAOneSixtyThreeU{} at
+$n=63$ in every Gaussian design, within \ASTheoryMaxZ{} MCSE of the exact
+value $(n-2)/(n-p-1)-1$ in every Gaussian cell (T1 holds for any $\Sigma$), and
+\ASAFourSixtyThreeU{} under $t_5$. No estimator is uniformly best. LW is best
+in A1, where its target is the truth. In A3 and A4 SPEC has the lowest loss
+in every cell, below even the rotation-equivariant oracle
+(\ASpecAThreeUFiveOhFour{} against \AOrcAThreeUFiveOhFour{} at $n=504$ in
+A3), an advantage that is basis-dependent (Section~\ref{sec:r2}). In A5 SPEC
+fails: its decision loss under U barely falls with the window, from
+\ASpecAFiveUSixtyThree{} at $n=63$ to \ASpecAFiveUFiveOhFour{} at $n=504$,
+while S, LW, QIS and ORC reach \ASAFiveUFiveOhFour, \ALwAFiveUFiveOhFour,
+\AQisAFiveUFiveOhFour{} and \AOrcAFiveUFiveOhFour. This is consistent with
+the failure mode stated before the run (a noise scale fixed at one averages
+eigenvalues that carry population structure); we have not verified that
+mechanism separately. QIS comes close to ORC in A5 for $n\ge126$.
+
+Long-only constraints compress estimator differences mainly by taming the
+sample estimator. At $n=63$ the range of mean decision loss across S, LW,
+SPEC and QIS under C1 is \AAttSixtyThreeMin--\AAttSixtyThreeMax{} of the
+range under U in A1--A4, but among LW, SPEC and QIS alone it is
+\AAttNoSSixtyThreeMin--\AAttNoSSixtyThreeMax{} (\AAttNoSAFiveSixtyThree{} in
+A5). The sample estimator's loss falls from \ASAOneSixtyThreeU{} under U to
+\ASAOneSixtyThreeCOne{} under C1 in A1 at $n=63$, as the Jagannathan--Ma view
+of the constraint as shrinkage suggests. For $n\ge252$ the constraint changes
+little in A1--A4 (ratio \AAttLargeMin--\AAttLargeMax). In A5 the constraint
+reorders the estimators: the sample estimator has the lowest long-only loss
+for $n\ge126$ and ties with SPEC at $n=63$. C1 is not rotation-invariant, and
+this ordering is specific to the asset basis, which is also the B1 basis:
+in A5R the sample advantage disappears (S, LW, QIS: \SupAFiveRCOne{} at
+$n=252$, against \SupAFiveCOne{} in A5; supplement draws, paired with A5R).
+
+\subsection{Calibration of the selected portfolio's risk forecast (R5)}\label{sec:r5}
+
+Figure~\ref{fig:studya-r5} in the appendix answers R5. \emph{The sample forecast is badly
+biased}: across the defined cells it captures between \RSMin{} and \RSMax{}
+of the true variance of the portfolio it selects. \emph{The exact correction
+removes the bias under Gaussian data}: the SC ratio of means is within 3 SE
+of one in \RSCNWithin{} of the \RSCNCells{} A1--A3 cells (largest
+$|z|=\RSCMaxZ$) and in all four A5 cells. This follows from T1--T2, so it is
+a consistency check rather than a finding. \emph{Under $t_5$ it does not}: in
+A4 the SC ratio is \RSCAFourSixtyThree, \RSCAFourOneTwentySix,
+\RSCAFourTwoFiftyTwo{} and \RSCAFourFiveOhFour{} at $n=63$, 126, 252 and 504.
+Combining $\kappa$ with El Karoui's elliptical limits gives
+\RSCEKSixtyThree, \RSCEKOneTwentySix, \RSCEKTwoFiftyTwo{} and
+\RSCEKFiveOhFour, so the heavy-tail shortfall of SC is close to what the
+asymptotic theory implies.
+
+\emph{When the budget vector is aligned with a market factor, even oracle
+eigenvalues under-predict.} In A5 the predicted-to-true ratio of ORC, which
+keeps the sample eigenvectors and uses the true variance in each of their
+directions, is \SupOrcAFive{} at $n=63$, 126, 252 and 504, and it is
+\SupOrcAFiveRSame{} in A5R, where the budget-only problem is unchanged. QIS
+follows the same pattern (\SupQisAFiveMin--\SupQisAFiveMax). In A3, which has
+no factor aligned with $\one$, ORC is calibrated
+(\SupOrcAThreeMin--\SupOrcAThreeMax) and QIS nearly so
+(\SupQisAThreeMin--\SupQisAThreeMax). In A5H, where an unrestricted rotation
+turns the budget vector away from the market eigenvector, ORC gives
+\SupOrcAFiveH{} and QIS \SupQisAFiveHMin--\SupQisAFiveHMax. Because the
+rotation in A5H also changes the GMV problem, this comparison shows an
+association, not a mechanism isolated by design. It is consistent with the
+assumption of \citet[Section~7.1.3]{bunbouchaudpotters2017} that the
+prediction vector is random and independent of the estimator: the budget
+vector of a market-factor population is not. In our reading of their
+equations (7.22) and (7.29)--(7.30), under that averaging the oracle's
+predicted and realised risks coincide; their empirical test of the
+minimum-variance case (their Section~8.3) concerns out-of-sample risk only,
+not the ratio of predicted to realised risk. LW under-predicts in every design (A3
+\SupLwAThreeMin--\SupLwAThreeMax, A5 \SupLwAFiveMin--\SupLwAFiveMax, A5H
+\SupLwAFiveHMin--\SupLwAFiveHMax), the separate bias of linear shrinkage.
+Only SC, a fixed finite-sample correction of S, is calibrated in every
+Gaussian cell. SPEC under-predicts in A5 at every $n$
+(\RSpecAFiveMin--\RSpecAFiveMax).
+
+\emph{Calibration on average is not accuracy per replication.} SC inherits
+the sampling noise of the sample forecast. Across the 20 cells with
+$n\ge63$, QIS and SPEC have a smaller mean absolute log ratio than SC in
+\RAbsQisBetter{} and \RAbsSpecBetter{} cells, and LW in \RAbsLwBetter{}
+(Table~\ref{tab:app-r5abs}). Which forecast is preferable depends on
+whether the user needs an unbiased average or a small error in each period.
+
+\emph{Bridges to historical data.} In the common-GARCH cell A6 (A3
+covariance, one parameterisation, kurtosis \SupGarchKurt), the Study B
+analogue $\ell$ of SC at $n=252$ is only \SupGarchEllSC{} (SE
+\SupGarchEllSCse), small against the \DevEllSC{} measured on the
+development data. The A5t cell, with the A5 covariance
+and $t_5$ rows (\AFivetReps{} replications), gives $\ell$ of
+\AFivetEllSC{} (SC), \AFivetEllLw{} (LW), \AFivetEllQis{} (QIS) and
+\AFivetEllSpec{} (SPEC), against \DevEllSC, \DevEllLw, \DevEllQis{} and
+\DevEllSpec{} on the 1971--1989 development data
+(\DevEllEchoSC, \DevEllEchoLw, \DevEllEchoQis{} and \DevEllEchoSpec{}
+excluding 1987-Q4 and the following 252 sessions). A stationary model with
+the market-aligned covariance and heavy common-scale tails therefore
+reproduces \AFivetShareMin--\AFivetShareMax\% of the full development values
+and \AFivetShareEchoMin--\AFivetShareEchoMax\% of the crisis-excluded ones. The
+remainder (one crash, nonstationarity, tails heavier than $t_5$) is not
+decomposed further, and we make no causal claim. The A5 and A5t values were
+recorded as transfer predictions for Study B1 before any evaluation output
+(Section~\ref{sec:studyb}).

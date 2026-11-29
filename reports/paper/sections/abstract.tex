@@ -1,0 +1,35 @@
+\begin{abstract}
+\noindent
+Covariance estimators are usually ranked by how close the estimated matrix
+is to the true one. In portfolio selection the matrix is only an input: the
+investor bears the risk of the portfolio it selects and relies on the risk
+it forecasts for that portfolio. We compare global minimum-variance (GMV)
+portfolios built from the sample covariance (S), Ledoit--Wolf linear
+shrinkage (LW), quadratic-inverse shrinkage (QIS) and a simple spectral
+clipping rule, under a budget constraint and a long-only constraint. We
+separate matrix loss, decision loss (excess true variance over the
+population GMV portfolio under the same constraints) and the calibration of
+each selected portfolio's risk forecast, after checking the simulator
+against exact finite-sample theory. In a simulated population built from 49
+US industry portfolios, the Frobenius and decision-loss rankings of S, LW
+and QIS are nearly unrelated (mean Kendall $\tau\le\SupTauAFiveNoSpecMax$;
+supplementary analysis), and every estimator under-predicts the risk of the
+portfolio it selects, even with oracle eigenvalues (predicted over true
+variance \ROrcAFiveMin--\ROrcAFiveMax), an under-prediction associated with
+the alignment of the budget vector with the market eigenvector. An exact
+finite-sample correction of the sample forecast is calibrated under iid
+Gaussian returns but not under heavy tails.
+% BEGIN-RESULTS
+In prespecified walk-forward studies on the industry portfolios (1990--2024),
+LW has lower unconstrained variance than S (log-variance difference
+\BOneLwSUDelta, Holm $p=\BOneLwSUPHolm$), the long-only portfolios are
+equivalent within a prespecified margin, and every tested risk forecast
+under-predicts (log ratio \BOneEllMin--\BOneEllMax). On \BTwoNEtp{} US-listed
+exchange-traded products plus bitcoin and ether (2018--2026), LW's losses
+track its target's lack of scale equivariance and the calibration tests are
+inconclusive. A holdout on 1928--1971 industry data replicates the
+under-prediction beyond iid Gaussian theory ($\ell_{\mathrm{SC}}=\HFortyEllSc$,
+Holm $p=\HFortyEllScHolm$), although without the crisis years the interval
+includes zero.
+% END-RESULTS
+\end{abstract}

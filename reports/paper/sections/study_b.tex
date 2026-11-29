@@ -1,0 +1,313 @@
+\section{Studies B1 and B2: historical walk-forward}\label{sec:studyb}
+
+Studies B1 and B2 ask whether the simulated patterns transfer to historical
+data and whether they depend on the correlation structure (R6), and they
+test calibration in historical data (R5). Both use the same code path and
+rules. Their evaluation runs were executed once, from commit
+\texttt{\BOneEvalHead}, after an empirical freeze of data hashes, universe,
+code and the inference procedure. No evaluation-period outcome had been
+computed at the freeze (the provenance records state it: B1
+\BOneOutcomes, B2 \BTwoOutcomes). The
+B1 development period (1971--1989) and the B2 warm-up (2016-06 to 2018-05)
+were used for pipeline checks and diagnostics.
+
+\subsection{Common rules}
+
+At each month-end close $t$ every strategy fits its covariance on the last
+$n\in\{63,126,252,504\}$ daily returns ending at $t$, forms its portfolio
+under U, C1 and C2 (C2 secondary), trades at that close, lets the holdings
+drift daily and rebalances at the next month-end. Strategies are S, LW,
+SPEC and QIS under each constraint set, EW rebalanced monthly, and SC with S
+under U for R5. A secondary estimator, LWZ, applies LW to standardised
+returns and restores the sample variances (Section~\ref{sec:setup}),
+because LW's scaled-identity target is not scale-equivariant. There are no expected returns, no tuning
+and no risk-free asset. Gross returns are primary; net wealth and drawdown
+at 5 basis points of traded notional are secondary (0 and 20 in the
+appendix).
+Outcomes are the annualised realised volatility, average one-way monthly
+turnover, effective number of holdings and failures. For R5, the forecast of
+day $d$ is $\hat v_d=w_d'\hat\Sigma w_d$ with the drifted pre-trade holdings
+and the covariance of the last rebalance, and the statistic is
+$\ell=\log\sum_d r_{p,d}^2-\log\sum_d\hat v_d$ (positive: risk
+under-predicted). QLIKE losses \citep{patton2011}, wealth paths and drawdowns
+are descriptive.
+
+\subsection{Inference}\label{sec:binference}
+
+\paragraph{Test and families.} Each statistic is a smooth function of daily
+means, and we test it with an equal-weighted-cosine (EWC) fixed-b $t$-test
+on its delta-method influence series, with $q=4$ cosine terms and a
+Student $t_4$ reference \citep{muller2014,lazarus2018}. The variance contrast
+is $\Delta=\log\widehat{\mathrm{var}}(r_a)-\log\widehat{\mathrm{var}}(r_b)$
+for two strategies on the same days. Each panel has two prespecified
+families at $n=252$, each with Holm's adjustment \citep{holm1979}: a
+\emph{variance family} of six contrasts (LW$-$S, QIS$-$LW and SPEC$-$LW under
+U and C1), and an \emph{R5 family} of four tests of $\ell=0$ under U (SC, LW,
+SPEC and QIS). S is reported descriptively, since
+$\ell_{\mathrm S}=\ell_{\mathrm{SC}}+\log\kappa$ exactly and its expected
+under-prediction under iid Gaussian rows is known. Holm's procedure targets a
+5\% family-wise error within each of the four families (Study H adds a fifth,
+Section~\ref{sec:h}); the measured rates are given below, and there is no
+control across families. Everything else, including other windows, C2,
+costs and LWZ, is reported with unadjusted intervals and is not called
+significant.
+
+\paragraph{Why this test, and its measured error.} The originally specified
+procedure, the variance test of \citet{ledoitwolf2011variance} with a
+prewhitened HAC standard error and a studentised block bootstrap, rejected a
+true null in \SizeVOneSepMin--\SizeVOneSepMax\% of simulated samples when the
+two strategies had separate persistent volatilities
+(Appendix~\ref{app:size}). It was replaced before any evaluation output
+(amendment A4; Appendix~\ref{app:amend}); its $p$-values are kept as
+labelled secondary output. EWC with $q=4$ had size at most
+\SizeVThreeWorstB\% ($T=8{,}817$) and \SizeVThreeWorstBTwo\% ($T=2{,}100$) on a
+grid of synthetic nulls. Under nulls with separate fitted volatilities (size
+study v4) its worst-case size was \SizeVFourWorstB--\SizeVFourWorstBTwo\%;
+the resampling of real development pairs (v6, v6x) replaced that null as
+unrealistic for the B1 pairs. On null-imposed block resamples of the B1
+development strategy pairs, the unconditional family-wise error of the
+variance family is \FwerVarRescale\% under a rescaling null and
+\FwerVarExchange\% under an exchangeability null, and that of the R5 family
+is \FwerRFive\% (rescaling null only; \FwerRFiveBTwo\% at $T=2{,}100$, the B2
+length). Conditional on whether the October 1987 crash is in the
+resample, the rates move in opposite directions under the two nulls, so the
+conditional split depends on how the null is built and is not used. The B2
+figures are borrowed from B1 pairs, because B2 has no development period.
+
+\paragraph{Robustness companions and tiers.} On development data the daily
+GMV returns have Hill tail indices of about 3.0--3.5, and the influence series of
+$\Delta$ near 2, so the interval for $\Delta$ is approximate. Next to every
+$\Delta$ we report $\Delta_{\mathrm{abs}}$, the log ratio of mean absolute
+deviations, which needs only finite second moments, with its own interval
+and $p$-value. If $\Delta$ is not significant while $\Delta_{\mathrm{abs}}$
+is (Holm-adjusted within the same family), we report ``a difference in scale, not established as a difference in
+variance''. A
+second companion recomputes each statistic without the crisis windows
+(2008-09 to 2009-06 and 2020-02-15 to 2020-05-31 for B1; the latter for B2)
+and the 252 sessions after each, because the following year's forecasts and
+weights still use windows that contain the crisis. A result is
+\emph{significant} if its Holm-adjusted $p<0.05$ (tier~1), and
+\emph{significant and robust} if, in addition, every companion has the same
+sign (tier~2). Tier~2 is a robustness label, not extra error control: it
+lowers the measured family-wise error by \TierTwoGain{} points, and because
+the crisis companion seldom disagrees (below), it mostly checks agreement
+with $\Delta_{\mathrm{abs}}$. When crisis
+days dominate the influence series, EWC with $q=4$ cannot reject (with one
+dominant cluster $|t|$ is at most about 1.27, and about 2.2 with two at
+B1's 2008 and 2020 positions, against a critical value of 2.776; the cap
+depends on where the clusters fall), so a significant
+result cannot rest on one crisis cluster alone; each estimate whose absolute value exceeds its
+standard error reports its crisis share. A tier-1 result that is not robust is reported with
+the reason, never dropped.
+
+\paragraph{Equivalence and transfer checks.} Intervals lead. For each
+statistic the \emph{equivalence bound} is the larger absolute limit of its
+90\% interval, the smallest margin at which a two one-sided test would pass.
+Reference margins are 0.05 for $\Delta$ (about 2.5\% of volatility) and
+0.10 for $\ell$. The 0.05 margin is larger than five of the six predicted B1
+effects, so equivalence at 0.05 does not mean no difference; the two
+one-sided tests use the same approximate $t_4$ reference. The R6 transfer predictions were written before any
+evaluation output. For B1 they come from Study A cell A5 at $n=252$:
+$\Delta\approx\log\{(1+\DL_a)/(1+\DL_b)\}$ for each contrast, and $\ell$ of
+0 (SC), \PredEllLw{} (LW), \PredEllQis{} (QIS) and \PredEllSpec{} (SPEC)
+under Gaussian rows, or \AFivetEllSC, \AFivetEllLw, \AFivetEllQis{} and
+\AFivetEllSpec{} with $t_5$ rows (A5t). We report the gap, estimate minus
+prediction, with its interval and sign agreement; whether the prediction lies
+inside the interval depends on precision and is not the criterion. On the
+development period itself, whose covariance is A5's, the same check puts the
+prediction outside the interval for \DevDeltaOutside{} of 6 $\Delta$
+contrasts and for \DevEllOutside{} of 4 values of $\ell$
+(Table~\ref{tab:app-devref}); the evaluation gaps are read against this
+reference. For B2, Study A has no matching cell: A3 at $p=200$ predicts only
+the direction of QIS$-$LW.
+
+\paragraph{B2 reading rules.} At $n=252$ and $p=\BTwoP$, LW$-$S under U is a
+check of T1, whose exact Gaussian risk inflation of the sample portfolio is
+\BTwoInflation, not a finding. LW's net weight in the \BTwoLowVolN{} products
+with warm-up volatility below 2\% a year is \BTwoBondLw{}, against
+\BTwoBondS{} (S), \BTwoBondLwz{} (LWZ), \BTwoBondSpec{} (SPEC) and
+\BTwoBondQis{} (QIS) at the end of the warm-up (U, $n=252$). Because LW is
+the reference in all three B2 contrasts, each is read next to its LWZ
+counterpart, and a B2 conclusion about shrinkage, as opposed to LW's
+target, needs both to agree in sign. B2 has about 100 monthly decisions, so
+a non-significant contrast is not evidence of equality unless its
+equivalence bound says so. Comparisons between B1 and B2 are descriptive.
+
+\subsection{Data}
+
+\paragraph{B1.} Daily value-weighted returns of the 49 industry portfolios,
+frozen December 2024 archive (SHA-256 prefix \BOneArchiveSha)
+(\citetalias{frenchlibrary}; \citealp{famafrench1997}). Development period
+1971-03-12 to 1989-12-29 (\BOneDevRows{} days); evaluation period 1990-01-02
+to 2024-12-31 (\BOneEvalRows{} days, \BOneEvalMonths{} monthly decisions).
+The portfolios are non-investable aggregates without portfolio-level
+survivorship and are widely studied, which is prior exposure for every
+researcher, including the author. They are a recognised secondary benchmark:
+the leading covariance studies test on hundreds of individual CRSP stocks
+\citep{ledoitwolf2017rfs,englelw2019}, which are not freely available with
+point-in-time constituents, and \citet[footnote 5]{ledoitwolf2022review}
+report that backtests on small universes of portfolios are inconclusive. B1
+therefore tests transfer at moderate $p/n$ ($q\approx0.2$ at $n=252$), not
+the high-dimensional regime.
+
+\paragraph{B2.} Non-crypto exposures enter through US-listed
+exchange-traded products priced at the last regular-session trade before
+each NYSE close; bitcoin and ether are sampled at the same clock from Kraken
+candles. The universe was built by rules fixed before price data were
+requested and never by returns: of \BTwoDirectory{} products in the Nasdaq
+Trader directory, \BTwoEligible{} had a price on 2016-06-01 and met the
+metadata rules (no leveraged, inverse, volatility, option-income,
+allocation, single-stock or crypto products); coverage and liquidity
+screens left \BTwoPassedStageOne{} series including BTC and ETH.
+Trading-activity rules excluded \BTwoActivityExcl{} products (stale or
+spliced prices) and a cash-like rule \BTwoCashExcl{} (a de facto risk-free
+asset); near-duplicate removal (absolute correlation above 0.95 at the daily
+or the weekly horizon, warm-up returns only) dropped \BTwoDupDropped,
+\BTwoDupWeekly{} of them at the weekly horizon only; return reconstruction
+from raw closes and dated actions failed validation for \BTwoValFailed; and a
+cap of $p=\BTwoP$, filled by a round-robin over \BTwoFamiliesVThree{} asset
+families, gives the universe (\texttt{\BTwoVThreeSha\ldots}). The panel
+(\texttt{\BTwoPanelSha\ldots}) has \BTwoT{} daily returns to 2026-10-30;
+evaluation decisions start on \BTwoFirstDecision, after a full 504-session
+warm-up. The universe holds 53 country and regional equity funds (among
+them China, India, Brazil, Korea, Taiwan, Japan, the euro area and broad
+emerging markets), so non-US exposure enters with returns synchronised at the
+NYSE close; daily index returns from markets that close at different times
+would bias correlations towards zero \citep{martenspoon2001}. In the 63- and
+126-day windows $p\ge n-1$, and S is reported as
+not defined (Appendix~\ref{app:data} summarises the data card).
+
+\subsection{Results}\label{sec:bresults}
+
+\begin{table}[t]
+\centering\footnotesize
+\caption{Variance family at $n=252$, EWC $q=4$, Holm within each panel.
+$\Delta=\log$ variance of the first strategy minus that of the second
+(negative: the first has lower variance); 95\% intervals unadjusted and
+approximate. Tier: robust, significant and robust; n.s., not significant.
+Companions: signs of $\Delta_{\mathrm{abs}}$ and of the
+crisis-and-echo-excluded estimate. Eq.\ bound: larger absolute limit of the
+90\% interval. Prediction: Study A cell A5 (B1) or the direction from A3 at
+$p=200$ (B2). $^\dagger$A check of T1, not a finding. LWZ: $\Delta$ of the
+LWZ counterpart (unadjusted, outside Holm). B2 size is borrowed from B1;
+see ``B2: calibration and validity'' and Table~\ref{tab:app-b-asspec}.}\label{tab:b-var}
+\setlength{\tabcolsep}{2pt}
+\resizebox{\linewidth}{!}{\input{generated/tab_b_var}}
+
+\vspace{0.6em}
+\caption{R5 family at $n=252$ under U, EWC $q=4$, Holm within each panel.
+$\ell>0$: risk under-predicted. Excl.\ crisis: $\ell$ without the crisis
+windows and the 252 sessions after each. Predictions of $\ell$ from Study A
+cell A5 (Gaussian rows) and from A5t ($t_5$ rows); the gap is taken against
+the $t_5$ prediction.}\label{tab:b-r5}
+\setlength{\tabcolsep}{3.5pt}
+\input{generated/tab_b_r5}
+\end{table}
+
+Tables~\ref{tab:b-var} and~\ref{tab:b-r5} have the layout fixed before the
+evaluation runs; secondary results, including rolling volatility
+(Figure~\ref{fig:b-vol}), are in Appendix~\ref{app:bsec}.
+
+% BEGIN-RESULTS
+\paragraph{B1: variance.} The one robust variance result is that, under U,
+LW has lower out-of-sample variance than S: $\Delta={}$\BOneLwSUDelta{}
+[\BOneLwSULo, \BOneLwSUHi], Holm $p=\BOneLwSUPHolm$, with $\Delta_{\mathrm{abs}}$
+and the crisis-excluded estimate also negative. The gain is small:
+\BOneVolLwU\% a year against \BOneVolSU\%. QIS and LW are equivalent within
+$\pm\BOneQisLwUEqB$ in $\Delta$. SPEC$-$LW is positive, \BOneSpecLwUDelta{}
+[\BOneSpecLwULo, \BOneSpecLwUHi], but not significant after Holm, and the
+data do not exclude a difference of up to \BOneSpecLwUEqB{}
+($p=\BOneSpecLwUPHolm$; $\Delta_{\mathrm{abs}}=\BOneSpecLwUAbs$, unadjusted
+$p=\BOneSpecLwUAbsP$, so the scale rule does not apply; crisis share \BOneSpecLwUCrisisShare). Under C1 the
+equivalence bounds are \BOneEqBCOneMin--\BOneEqBCOneMax: the long-only
+constraint makes the three tested contrasts equivalent within the
+prespecified margin, with annualised
+volatility \BOneVolCOneRange\% for all four against \BOneVolEw\% for EW. For the
+R6 transfer, the sign is as predicted for LW$-$S and SPEC$-$LW under U, but
+the LW gain is larger than predicted (gap \BOneLwSUGap{} [\BOneLwSUGapLo,
+\BOneLwSUGapHi]), and the small C1 disadvantages of shrinkage predicted by A5
+do not appear (gaps \BOneLwSCOneGap, \BOneQisLwCOneGap{} and
+\BOneSpecLwCOneGap, upper limits at or below zero). The prediction lies
+outside the interval for \BOneDeltaOutside{} of 6 contrasts (development
+reference: \DevDeltaOutside{} of 6).
+
+\paragraph{B1: calibration.} All four forecasts under-predict the risk of the
+portfolio they select, significantly and robustly (every Holm $p$ below
+1\%; S, descriptive: $\ell=\BOneEllS$). The Gaussian A5
+predictions are too low throughout. The A5t predictions (market-aligned
+covariance, $t_5$ tails) reproduce \BOneTfiveShareMin--\BOneTfiveShareMax\%
+of the evaluation values, with gaps whose intervals exclude zero for LW and
+QIS but not for SC and SPEC. The same fitted matrices nearly calibrate the risk
+of the fixed EW portfolio ($\ell$ over S, LW, LWZ, SPEC and QIS from
+\BOneEwEllMin{} to \BOneEwEllMax; B2: \BTwoEwEllMin{} to \BTwoEwEllMax), so
+the under-prediction belongs to the selected portfolio rather than to the
+covariance forecast in general. This comparison is descriptive and
+identifies no mechanism: EW is also far less exposed to near-null
+directions.
+
+\paragraph{B2: variance.} B2 differs from B1 and is dominated by the
+short-bond block: the mean net weight of the evaluation decisions ($n=252$,
+U) in the \BTwoLowVolN{} low-volatility products is \BTwoBondNetSU{} (S),
+\BTwoBondNetLwzU{} (LWZ), \BTwoBondNetQisU{} (QIS) and \BTwoBondNetLwU{} (LW).
+All six primary contrasts are significant and robust under the rules,
+although the originally specified block bootstrap does not reject
+\BTwoBootNoReject{} of the six (Table~\ref{tab:app-b-asspec}), and each
+contrast with LW is read with its LWZ counterpart. QIS and SPEC have lower variance than LW under U
+($\Delta={}$\BTwoQisLwUDelta{} [\BTwoQisLwULo, \BTwoQisLwUHi] and
+\BTwoSpecLwUDelta{} [\BTwoSpecLwULo, \BTwoSpecLwUHi]) and C1. Against the
+scale-equivariant LWZ the sign reverses: QIS$-$LWZ is \BTwoQisLwULwz{}
+[\BTwoQisLwULwzLo, \BTwoQisLwULwzHi] and SPEC$-$LWZ \BTwoSpecLwULwz{}
+[\BTwoSpecLwULwzLo, \BTwoSpecLwULwzHi] under U (unadjusted; also positive
+under C1). The two versions disagree, so B2 supports no conclusion about
+shrinkage as such: LW's losses are consistent with the scale mismatch of its
+target, which gives the low-volatility block less weight. A known-truth
+explanatory check designed after B2 (amendment A7) supports
+this reading: on the A3p200 correlation with the B2 warm-up volatilities,
+LW's mean DL at $n=252$ rises from \ScaleDlLwIU{} to \ScaleDlLwBTwoU{} under
+U while LWZ's barely moves (\ScaleDlLwzIU{} to \ScaleDlLwzBTwoU), and the
+implied LW$-$LWZ shift is \ScaleShareU\% (U) and \ScaleShareCOne\% (C1) of
+B2's. This meets the band of at least 50\% fixed in the amendment (added
+while the full run was in progress, after a 20-replication smoke output
+existed, and not changed afterwards), but because the cell overshoots, we read
+it as support for the mechanism, not as a decomposition of B2's loss. Scale also hurts
+QIS, which is rotation-equivariant but not scale-equivariant (implied
+QIS$-$LWZ from \ScaleQisLwzIU{} to \ScaleQisLwzBTwoU{} under U), so B2's
+QIS$-$LWZ $>0$ may be partly scale too. SPEC, which cleans correlations and
+is scale-equivariant, is not hurt (implied SPEC$-$LWZ \ScaleSpecLwzIU{} and
+\ScaleSpecLwzBTwoU), so B2's SPEC$-$LWZ $>0$ is not explained by scale in
+this cell. The
+cell uses one fixed random assignment of volatilities (its MCSE leaves out
+that variability) and breaks B2's correlated bond block, so it supports the
+mechanism, not B2's exact magnitude.
+The R6 direction check for QIS$-$LW holds, and reverses on the LWZ
+counterpart. The T1 check fails: T1 puts the variance of the sample
+portfolio at \BTwoInflation{} times the oracle's, yet LW$-$S under U is
+\BTwoLwSUDelta{} [\BTwoLwSULo, \BTwoLwSUHi], mostly from the 2020 crash
+(crisis share \BTwoLwSUCrisisShare; without crises \BTwoLwSUEcho{}
+[\BTwoLwSUEchoLo, \BTwoLwSUEchoHi]), and the LWZ$-$S interval includes zero
+(\BTwoLwSULwz, unadjusted). T1 assumes iid Gaussian returns, not a near-riskless
+bond block with variances spanning a ratio of about \EdaVarRatio. Unconstrained,
+S has the lowest realised volatility (\BTwoVolSU\% against
+\BTwoVolLwzU--\BTwoVolLwU\%), but realises about \BTwoCalSU{} times its
+forecast variance ($\ell=\BTwoEllS$), and its turnover gives it the lowest
+final wealth at 5 and 20 basis points (descriptive;
+Table~\ref{tab:app-b-desc}).
+
+\paragraph{B2: calibration and validity.} No $\ell$ is significant after
+Holm. The point estimates, \BTwoEllMin--\BTwoEllMax, are dominated by the
+March 2020 dislocation of bond exchange-traded products (crisis shares
+\BTwoEllSpecCrisisShare--\BTwoEllLwCrisisShare; crisis-excluded
+\BTwoEllEchoMin--\BTwoEllEchoMax), and the intervals neither establish nor
+exclude a large under-prediction. The influence series of $\Delta$ has a Hill
+index of \BTwoHillInflDeltaMin--\BTwoHillInflDeltaMax, and the top 1\% of
+days carry a share of \BTwoTopOneMin--\BTwoTopOneMax{} of $\sum u^2$ (B1:
+\BOneHillInflDeltaMin--\BOneHillInflDeltaMax{} and
+\BOneTopOneMin--\BOneTopOneMax), far heavier than in the B1 pairs that
+calibrated the size study. B2 $p$-values and intervals are therefore less
+reliable than B1's. In B2, $\Delta_{\mathrm{abs}}$ agrees in sign everywhere
+(unadjusted $p$ from \BTwoQisLwUAbsP{} to \BTwoQisLwCOneAbsP, and
+\BTwoLwSUAbsP{} for LW$-$S under U). Stale closes are rare (at most \BTwoStaleMax\% of
+sessions for each of the ten largest holdings), and the \BTwoFailures{}
+solver failures (B1: \BOneFailures) are all in secondary cells (LWZ under
+C1 at $n=63$ and 126, SPEC under C1 at $n=63$; holdings kept, no fallback).
+% END-RESULTS

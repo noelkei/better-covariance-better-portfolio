@@ -1,0 +1,457 @@
+\section{Full Study T and Study A tables}\label{app:tables}
+
+{\sloppy Study A tables are generated from the summary of run \texttt{\ARunId}
+in \texttt{reports/runs/study\_a/} (\AReps{} paired
+replications per cell, $p=\PDim$). MCSE (or bootstrap SE where stated) in
+parentheses; in decision-loss tables the MCSE has four decimals, and 0.0000
+means below 0.00005. ``---'': not defined ($n-1<p$ for S and SC) or not run
+(ORC at $n=40$). Under A1 the oracle under every constraint set is equal
+weights, so EW and ORC have decision loss zero up to rounding error. The
+$n=40$ column ($p>n$) is reported here only: there LW, SPEC and QIS remain
+defined, and under U the estimator with the lowest loss is the same as at
+$n=63$ in every design (Table~\ref{tab:best}).\par}
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Study T, checks T1--T3 ($p=\PDim$, \TReps{} replications per cell).
+Monte Carlo means with $z=(\text{MC}-\text{theory})/\text{MCSE}$ in
+parentheses. T3: relative Frobenius error of the Monte Carlo weight
+covariance and its acceptance limit (bootstrap noise mean plus three
+standard deviations).}\label{tab:t13}
+\setlength{\tabcolsep}{4pt}
+\input{generated/tab_t13}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figure_study_t.pdf}
+\caption{Study T. Realised (left, T1) and in-sample (right, T2) variance of
+the sample GMV portfolio relative to the population GMV variance, against
+$\qeff=p/(n-1)$ with $p=\PDim$. Lines: exact Gaussian theory and El Karoui's
+$t_5$ limit; markers: Monte Carlo means (\TReps{} replications per cell).}
+\label{fig:studyt}
+\end{figure}
+
+\begin{table}[H]
+\centering\small
+\caption{Study T, check T4: multivariate $t_5$ rows with the A3 covariance
+(\TReps{} replications per cell). Ratios to the population GMV variance.
+``Gauss.'' is the exact Gaussian value (T1, T2); ``El Karoui'' is the
+elliptical high-dimensional limit evaluated at $\rho=p/n$; ``gap'' is El
+Karoui relative to Monte Carlo, in percent. MCSE in parentheses.}\label{tab:t4}
+\setlength{\tabcolsep}{4pt}
+\input{generated/tab_t4}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Estimator (among S, LW, SPEC, QIS) with the lowest mean decision
+loss in each cell. ``X$\approx$Y'': the runner-up Y is within two MCSE of
+the paired difference; the paired MCSE is used when LW is one of the two,
+and the conservative unpaired one otherwise (marked $^*$).}\label{tab:best}
+\setlength{\tabcolsep}{4pt}
+\input{generated/tab_a_best}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{Mean decision loss, constraint U.}\label{tab:app-dl-U}
+\setlength{\tabcolsep}{3pt}
+\input{generated/tab_app_dl_U}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{Mean decision loss, constraint C1 (long-only), against the C1 oracle.}\label{tab:app-dl-C1}
+\setlength{\tabcolsep}{3pt}
+\input{generated/tab_app_dl_C1}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{Mean decision loss, constraint C2 (long-only, $w_i\le 2/p$), against the C2 oracle (secondary ablation).}\label{tab:app-dl-C2}
+\setlength{\tabcolsep}{3pt}
+\input{generated/tab_app_dl_C2}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{Paired differences in decision loss against LW (mean of the
+per-replication difference, with its MCSE). Negative: lower loss than LW.}\label{tab:app-paired}
+\setlength{\tabcolsep}{2pt}
+\input{generated/tab_app_paired}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{Matrix losses: mean relative Frobenius error and mean MV loss.
+Largest MCSE: \AFrobMcseMax{} (Frobenius) and \AMvlMcseMax{} (MV loss).
+The cell-mean ordering of S, LW, SPEC and QIS by MV loss equals the
+decision-loss ordering under U in \AMvOrderMatch{} of the \ANCells{} cells,
+against \AFrobOrderMatch{} for the Frobenius error.}\label{tab:app-matrix}
+\setlength{\tabcolsep}{3pt}
+\input{generated/tab_app_matrix}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{R2 and R4 in full: mean Kendall $\tau$ between the Frobenius and
+decision-loss rankings of S, LW, SPEC and QIS (MCSE), share of replications
+with identical rankings ($\tau=1$), and attenuation ratios, the range of
+mean decision loss across the four estimators under C1 (or C2) divided by
+the range under U (bootstrap SE).}\label{tab:app-r2r4}
+\setlength{\tabcolsep}{3.5pt}
+\input{generated/tab_app_r2r4}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{figure_study_a_r5.pdf}
+\caption{Study A, R5. Ratio of mean predicted to mean true variance of each
+estimator's selected portfolio under U, against $\qeff$ ($p=\PDim$,
+\AReps{} paired replications per cell). One means calibrated on average;
+below one, risk is under-predicted. SC holds the S portfolio with the
+forecast multiplied by $\kappa(n,p)$. Values with bootstrap SE:
+Table~\ref{tab:r5}.}
+\label{fig:studya-r5}
+\end{figure}
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{R5: ratio of mean predicted to mean true variance of the selected
+portfolio under U, with bootstrap SE.}\label{tab:r5}
+\setlength{\tabcolsep}{3pt}
+\input{generated/tab_a_r5}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{R5: mean log calibration ratio $\log(\hat w'\hat\Sigma\hat w/\hat w'\Sigma\hat w)$
+of the selected portfolio under U (MCSE). Zero is calibrated; negative
+values mean under-prediction.}\label{tab:app-r5log}
+\setlength{\tabcolsep}{3.5pt}
+\input{generated/tab_app_r5log}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{R5: paired difference of the absolute log calibration ratio against
+SC, $|\log c|-|\log c_{\mathrm{SC}}|$, under U (MCSE). Negative: the forecast
+is closer to the true variance than SC in a typical replication.}\label{tab:app-r5abs}
+\setlength{\tabcolsep}{3.5pt}
+\input{generated/tab_app_r5abs}
+\end{table}
+
+\section{Study A supplement}\label{app:supp}
+
+Supplementary and descriptive, run after the simulation freeze (stream
+\SupStream, \SupReps{} paired replications per cell,
+\texttt{reports/runs/study\_a\_supplement/2026-11-14-supplement}). A3R and
+A5R rotate $\Sigma$ by a Haar matrix that fixes $\one$; A5H uses an
+unrestricted Haar rotation, which also changes the GMV problem, so it is a
+confounded comparison.
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{Rank agreement under rotation (U): mean Kendall $\tau$ between the
+Frobenius and decision-loss rankings over S, LW, SPEC, QIS and over S, LW,
+QIS (no SPEC), and between the MV-loss and decision-loss rankings (four
+estimators), with MCSE; SPEC's decision loss and its paired difference to
+LW.}\label{tab:app-supp-r2}
+\setlength{\tabcolsep}{3.5pt}
+\input{generated/tab_app_supp_r2}
+\end{table}
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{R5 under rotation: ratio of mean predicted to mean true variance of
+the selected portfolio (U), bootstrap SE.}\label{tab:app-supp-r5}
+\setlength{\tabcolsep}{3.5pt}
+\input{generated/tab_app_supp_r5}
+\end{table}
+
+\section{Scale cell}\label{app:scale}
+
+The scale cell (amendment A7, an explanatory check designed after B2) keeps
+the A3 correlation at $p=200$ and draws $X_I=ZL'$ with $L$ the Cholesky factor
+of that correlation; the scaled population uses $X_D=X_I\,\mathrm{diag}(d)$ on
+the same $Z$, an exact draw from $N(0,DRD)$. The vector $d$ holds the daily
+standard deviations of the 200 B2 series over the warm-up, assigned to the
+assets by one fixed random permutation (seed 1729); stream \ScaleStream,
+\ScaleReps{} paired replications per cell. Each decision loss uses the oracle
+of the population simulated, for each constraint set. Over $n\in\{126, 252,
+504\}$ and both constraint sets, the change in the paired LW$-$LWZ decision
+loss from $D=I$ to the B2 profile lies between \ScaleChangeMin{} and
+\ScaleChangeMax, each more than 2 MCSE from zero (amendment item 18; the
+quantitative band is read at $n=252$ only, Section~\ref{sec:bresults}). The
+risk forecasts behave as the scale reading implies: at $n=252$ under U the
+ratio of mean predicted to mean true variance is \ScaleCalLwIU{} for LW at
+$D=I$ and \ScaleCalLwBTwoU{} at the B2 profile (\ScaleCalLwzIU{} and
+\ScaleCalLwzBTwoU{} for LWZ, \ScaleCalQisIU{} and \ScaleCalQisBTwoU{} for
+QIS, \ScaleCalSpecIU{} and \ScaleCalSpecBTwoU{} for SPEC): LW looks better
+calibrated at the B2 profile only because it selects a much riskier
+portfolio.
+
+\begin{table}[H]
+\centering\small
+\caption{Scale cell: mean decision loss over \ScaleReps{}
+paired replications, $p=200$, A3 correlation with equal volatilities
+($D=I$) or the B2 warm-up volatility profile. Largest MCSE \ScaleMcseMax.
+S is not defined at $n=126$. ORC is the Frobenius-optimal estimator among
+those that keep the sample eigenvectors; it is not a bound on decision loss
+(here S has lower loss under C1).}\label{tab:app-scale}
+\input{generated/tab_app_scale}
+\end{table}
+
+\section{Size of the Study B tests (borrowed by Study H)}\label{app:size}
+
+Table~\ref{tab:app-size-a} gives the per-test rejection rate at the 5\%
+level under simulated nulls, 2{,}000 simulations per cell. Study v1 showed
+that the specified procedure fails when two strategies have separate
+persistent volatilities; v3 selected EWC with $q=4$ on a grid of synthetic
+nulls (separate and common GARCH, a ten-asset factor-GARCH portfolio pair, a
+regime-switching volatility, and five forecast nulls for $\ell$).
+Table~\ref{tab:app-size-b} gives the family-wise error of Holm's procedure
+under null-imposed circular block resampling of the B1 development strategy
+pairs (\SizeDevRows{} days, blocks of 21, 63 and 250 days, \SizeSims{}
+resamples per cell; ranges over block lengths), split by whether the
+resample contains 1987-10-19. The rescaling null rescales each strategy to
+a common variance and each forecast to $\ell=0$ in the population; the
+exchangeability null holds in every resample. The split behaves in opposite
+ways under the two nulls, so it depends on how the null is built; the
+unconditional (``all'') column is the headline. At $T=8{,}817$ each
+population day appears about twice per resample, and B2 borrows these B1
+figures.
+
+History: v2 tested corrected bootstrap variants (still about 9--13\% size);
+v4 fitted separate-volatility nulls to development pairs, under which EWC
+rejected 27--31\%; v5 introduced the null-imposed resampling and first read
+the crash dependence the wrong way round, which v6 corrected. All six studies
+are in \texttt{reports/runs/size\_study/}, and all used simulated or
+development data only.
+
+\begin{table}[H]
+\centering\small
+\caption{Per-test size (\%) at the 5\% level under simulated nulls. $^a$Prewhitened
+HAC and studentised circular block bootstrap with blocks 1, 4, 10, as
+originally specified; ranges over the HAC and bootstrap $p$-values.
+$^b$Ranges over the nulls.}\label{tab:app-size-a}
+\setlength{\tabcolsep}{4pt}
+\input{generated/tab_app_size_a}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Family-wise error (\%) of the tier-1 rule (Holm $p<0.05$) and of
+tier 2, EWC $q=4$, under null-imposed resampling of B1 development pairs.
+The exchangeability null was run for the variance family only.}\label{tab:app-size-b}
+\setlength{\tabcolsep}{3.5pt}
+\input{generated/tab_app_size_b}
+\end{table}
+
+\section{Development reference for the transfer checks}\label{app:devref}
+
+\begin{table}[H]
+\centering\small
+\caption{B1 development period 1971--1989 (\DevDays{} days at $n=252$), not
+evaluation data. The covariance of Study A cell A5 is this period's own, so
+this is the most favourable case for the transfer predictions. $\ell$:
+predictions under Gaussian / $t_5$ rows.}\label{tab:app-devref}
+\setlength{\tabcolsep}{4pt}
+\input{generated/tab_app_devref}
+\end{table}
+
+\section{Study B secondary results}\label{app:bsec}
+
+Everything in this appendix is secondary: intervals and $p$-values are
+unadjusted and approximate (EWC $q=4$), and nothing here is called
+significant. The crisis-and-echo companion excludes \BOneEchoDays{} days in
+B1 and \BTwoEchoDays{} in B2. Hill indices use the top 2.5\% of
+observations.
+% BEGIN-RESULTS
+Hill tail indices: daily GMV returns
+\BOneHillRetMin--\BOneHillRetMax{} in B1 and \BTwoHillRetMin--\BTwoHillRetMax{}
+in B2; influence series of $\Delta$ \BOneHillInflDeltaMin--\BOneHillInflDeltaMax{}
+and \BTwoHillInflDeltaMin--\BTwoHillInflDeltaMax; of $\Delta_{\mathrm{abs}}$
+\BOneHillInflAbsMin--\BOneHillInflAbsMax{} and
+\BTwoHillInflAbsMin--\BTwoHillInflAbsMax. Descriptively, and outside the
+prespecified comparison: without the crises and their echo, B1 $\ell$ is
+\BOneEllLwEcho, \BOneEllSpecEcho{} and \BOneEllQisEcho{} for LW, SPEC and QIS,
+close to their A5t values (\AFivetEllLw, \AFivetEllSpec, \AFivetEllQis), and
+\BOneEllScEcho{} for SC, below its A5t value of \AFivetEllSC.
+% END-RESULTS
+Net wealth and drawdown are at 5 basis points of traded notional; final
+wealth is also shown at 0 and 20 basis points (the prespecified cost
+appendix).
+
+\begin{table}[!htbp]
+\centering\scriptsize
+\caption{Studies B1 and B2 by window $n$ and constraint: annualised
+volatility of daily gross returns (\%) and $\ell$ of each strategy's own
+forecast ($>0$: risk under-predicted). In B2, S is not defined for $n\le126$
+($p\ge n-1$). In B2, LWZ under C1 at $n=63$ and 126 and SPEC under C1 at
+$n=63$ include the decisions with solver failures (holdings kept).}\label{tab:app-b-windows}
+\setlength{\tabcolsep}{3pt}
+\input{generated/tab_app_b_windows}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{Secondary contrasts at $n=252$, unadjusted. Upper block: $\Delta$
+for the LWZ counterparts, for C2 and against EW. Lower block: difference in
+mean QLIKE loss when each estimator forecasts the variance of the fixed EW
+portfolio (negative: lower loss than LW).}\label{tab:app-b-sec}
+\setlength{\tabcolsep}{4pt}
+\input{generated/tab_app_b_sec}
+
+\vspace{1.2em}
+\caption{Portfolio descriptives at $n=252$: mean one-way monthly turnover,
+effective number of holdings, maximum drawdown and final wealth per unit
+invested (net of 5 basis points; also at 0 and 20 basis points), and $\ell$ when each estimator forecasts
+the variance of the fixed EW portfolio (common target).}\label{tab:app-b-desc}
+\setlength{\tabcolsep}{4pt}
+\input{generated/tab_app_b_desc}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\footnotesize
+\caption{The originally specified tests (prewhitened HAC and studentised
+block bootstrap, $b=10$), prespecified as labelled secondary output, next
+to the unadjusted EWC $p$-values, $n=252$. The as-specified variance tests are liberal
+under persistent volatility (size \SizeVThreePortHacMin--\SizeVOneSepMax\% in
+the size study, Appendix~\ref{app:size}).}\label{tab:app-b-asspec}
+\setlength{\tabcolsep}{4pt}
+\input{generated/tab_app_b_asspec}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{../runs/study_b/2026-11-14-b1-eval/figure_study_b_vol.pdf}
+
+\includegraphics[width=\linewidth]{../runs/study_b/2026-11-14-b2-eval/figure_study_b_vol.pdf}
+\caption{Rolling one-year annualised volatility of daily gross returns,
+$n=252$, under U (left) and C1 (right), EW for reference: Study B1 (top) and
+Study B2 (bottom).}\label{fig:b-vol}
+\end{figure}
+
+\section{Data and exploratory analysis}\label{app:data}
+
+Exploratory analysis used development data only (B1 1971--1989, B2 warm-up
+2016-06-02 to 2018-05-31); for Study H only metadata were examined before its run (missing values, calendar and monthly firm counts of 1926--1971). B1 industry returns are complete from 1971; one
+day with $|r|>0.3$ after 1971 was reviewed and kept. The B2 pipeline merges
+three sources on the NYSE close: the Nasdaq Trader directory (catalogue),
+Alpaca SIP bars and corporate actions (exchange-traded products) and Kraken
+candles (BTC, ETH). Total returns are reconstructed as
+$(P_ts_t+d_t)/P_{t-1}-1$ from regular-session closes, split factors $s_t$
+and cash amounts $d_t$, and validated against the vendor's adjusted series,
+with flagged events checked against issuer records. At the end of the
+warm-up, the \BTwoLowVolN{} products with volatility below 2\% a year carry a
+net GMV weight of \BTwoBondMin--\BTwoBondMax{} under S, LW and QIS (U and C1,
+$n=252$ and the full warm-up); the same diagnostic is printed for the
+evaluation decisions.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=0.9\linewidth]{fig_q1_tails.pdf}
+\caption{Hill tail indices of daily returns (top 2.5\%), B1 development
+period and B2 warm-up; grey band: 5--95\% of the same rule on iid $t_5$
+samples of the same size.}\label{fig:eda-tails}
+\end{figure}
+
+\section{Study H: further results}\label{app:h}
+
+Descriptive and unadjusted. H40, \HFortyDecisions{} monthly decisions from
+\HFortyFirstDecision. Before 1952 a 252-session window spans about ten
+months (Saturday sessions), and annualised volatilities use $\sqrt{252}$.
+The GMV returns have Hill tail indices of \HFortyHillMin--\HFortyHillMax{}
+(top 2.5\%), and the top 1\% of days carry at most \HFortyTopShare{} of
+their sum of squares.
+
+\begin{table}[H]
+\centering\scriptsize
+\caption{Study H (H40) by window $n$ and constraint: annualised volatility
+of daily gross returns (\%) and $\ell$ of each strategy's own forecast
+($>0$: risk under-predicted).}\label{tab:app-h-windows}
+\setlength{\tabcolsep}{3pt}
+\input{generated/tab_app_h_windows}
+\end{table}
+
+\begin{table}[H]
+\centering\small
+\caption{Study H (H40), other contrasts at $n=252$: $\Delta$ with unadjusted
+95\% EWC intervals (descriptive; LWZ$-$S is the target-mismatch check of
+Section~\ref{sec:h}).}\label{tab:app-h-sec}
+\input{generated/tab_app_h_sec}
+\end{table}
+
+\section{Amendment history}\label{app:amend}
+
+\begin{table}[H]
+\centering\footnotesize
+\caption{Protocol amendments. A1--A6 were recorded before any Study B
+evaluation output: A1--A3 preceded every study output; A4--A6 followed
+the Study T and Study A results, concern Study B only, and A5--A6 used B1
+development runs. A7 was recorded after the Study B evaluation, before any
+1926--1971 return was analysed and before the scale cell was run. Its
+revision after the pre-freeze review preceded the Study H freeze; it came
+after a 20-replication scale-cell smoke run (whose output was not read before the
+revision) and during the full scale run, when the reading band of the cell
+was added and not changed afterwards.
+Evidence and reasons for each amendment are recorded in the protocol
+(\texttt{docs/experimental\_protocol.md}).}\label{tab:amend}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{l l p{6.3cm} p{4.6cm}}
+\toprule
+ & date & what changed & evidence \\
+\midrule
+A1 & 2026-11-13 & B2 crypto from Kraken (Coinbase terms forbid derived works); returns reconstructed from raw closes and actions; metadata exclusions extended & data terms; cent rounding of adjusted closes \\
+A2 & 2026-11-13 & a validation flag is resolved when every cash amount matches an issuer source & issuer distribution table (one product readmitted) \\
+A3 & 2026-11-13 & R5 co-primary; exact correction SC; separate R5 test family & literature review of R2/R4 novelty \\
+A4 & 2026-11-14 & EWC $q=4$ replaces the HAC/bootstrap test; R5 family \{SC, LW, SPEC, QIS\}; equivalence margins; crisis sensitivity; LWZ; B2 regular-session closes and cash-like exclusion & size studies v1--v3; code and approach reviews \\
+A5 & 2026-11-14 & realistic size ranges; $\Delta_{\mathrm{abs}}$; a triangulation rule (superseded by A6) & size studies v4, v5 \\
+A6 & 2026-11-14 & unconditional family-wise error as headline; two tiers; crisis-and-echo companion; equivalence bound; R6 transfer predictions (A5, A5t); B2 universe v3 (weekly de-duplication); LWZ reading rule; $q$ frozen & size studies v6, v6x; cell A5t; bond-block diagnostic; reviews \\
+A7 & 2026-11-14 & Study H (1926--1971 holdout, panel rule on metadata, three-test family, reading rules for nulls); scale cell with a quantitative reading band; erratum: SPEC is scale-equivariant & metadata audit; coverage rule (drop assets rather than years); pre-freeze reviews \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Run manifests}\label{app:manifest}
+
+\begin{table}[H]
+\centering\small
+\caption{Run manifests (prefixes of SHA-256 hashes and commits). The
+protocol hash differs between the two runs because the freeze record was
+added to the protocol between them. Population structures use seed 1729;
+Monte Carlo draws use seed 20260920 with disjoint spawn keys for each stage
+and study.}\label{tab:repro}
+\begin{tabular}{lll}
+\toprule
+ & Study T & Study A \\
+\midrule
+Run id & \texttt{\TRunId} & \texttt{\ARunId} \\
+Started (UTC) & \TStarted & \AStarted \\
+Git commit (dirty tree) & \texttt{\TGitHead} (\TGitDirty) & \texttt{\AGitHead} (\AGitDirty) \\
+Git tag (results commit) & \texttt{study-t-2026-11-14} & \texttt{study-a-2026-11-14} \\
+Protocol SHA-256 & \texttt{\TProtocolSha} & \texttt{\AProtocolSha} \\
+Code files hashed & \TCodeFiles & \ACodeFiles \\
+Random stream & \TStream{} (T5: 22) & \AStream \\
+Replications per cell & \TReps & \AReps \\
+Runtime & \TSeconds~s & \ASeconds~s (\AWorkers{} processes) \\
+Python / NumPy & \TPython{} / \TNumpy & \APython{} / \ANumpy \\
+Data & --- & French archive \texttt{\AFrenchSha} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Run manifests of Study H and the scale cell (prefixes of SHA-256 hashes and
+commits). The Study H runs started from the commit tagged
+\texttt{hf-2026-11-14}. $^a$The scale cell started before the amendment's
+revision, from a tree in which its runner was not yet committed (the per-file
+code hashes match the later commit \texttt{c6035e9}), and records the
+protocol hash at the end of the run. $^b$The only untracked files were the
+outputs of the earlier Study H panels.}\label{tab:repro-v11}
+\input{generated/tab_repro_v11}
+\end{table}

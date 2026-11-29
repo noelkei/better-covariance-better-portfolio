@@ -1,0 +1,113 @@
+\section{Limitations}\label{sec:limits}
+
+Each limitation is stated with the direction of its likely effect where one
+can be given. The list was written against the development data before the
+evaluation runs; Study H has no development period, and its data were
+audited on metadata only.
+
+\paragraph{Simulation.} (i)~Study A has one dimension ($p=\PDim$, with a
+supplementary $p=200$ cell) and five populations; A1 favours LW by
+construction and A3 has no market factor. (ii)~Rows are Gaussian or $t_5$.
+Development returns have median Hill tail indices of \EdaHillBOne{} (B1) and
+\EdaHillBTwo{} (B2), between $t_4$ and $t_5$ under the same rule. Including the
+1987 crash, real tails are heavier than $t_5$, so the Study A calibration
+shortfalls probably understate the historical ones; excluding it, $t_5$ is at
+least as heavy as the data, and the direction of the error cannot be signed. (iii)~Rows are independent.
+Daily volatility is persistent (median GARCH persistence \EdaPersistBOne{} in B1);
+the common-GARCH cell A6 suggests that this matters little for the size of
+the calibration bias, but it matters for inference, whose residual error is
+given below. (iv)~Study A's main populations have no counterpart of B2's
+scale heterogeneity (largest-to-smallest variance ratio \EdaVarRatio{} over
+the warm-up); the scale cell (amendment A7) adds one, with the B2 volatilities
+randomly assigned, so it breaks the correlated bond block and its MCSE leaves
+out the variability of that assignment.
+
+\paragraph{Estimators.} SPEC is a deliberately simple rule with a noise
+edge fixed at the Gaussian Marchenko--Pastur value; on development windows
+the empirical noise edge is 0--19\% higher, but at most one sample eigenvalue
+per window lies between the two, so SPEC averages slightly less than an
+adapted edge would, a negligible effect. Its results concern this rule, not
+spectral cleaning in general. Our QIS implementation matches an independent
+transcription of the published algorithm to $10^{-10}$, but the authors'
+code was not executed, so a shared misreading would not be detected.
+
+\paragraph{Inference in Studies B and H.} (i)~The measured family-wise error of the
+tests is not exactly 5\%: up to \FwerVarMax\% for the variance family and up
+to \FwerRFiveMax\% for the R5 family under the unconditional nulls
+(Appendix~\ref{app:size}), and the B2 figures are borrowed from B1. Study H
+also borrows the B1 size evidence ($T=8{,}817$; H has \HFortyHoldDays{}
+holding sessions, \HFortyExclDays{} of them in the crisis windows and their
+echo). Size study v6 resampled a
+one-day crash, not a multi-year high-variance regime like 1929--33, and
+family H mixes one variance test with two $\ell$ tests, so the borrowed rates
+are indicative only. B2
+pairs differ more than B1 pairs (different bond-block weights), so the v4
+figures (LW$-$S under U: \SizeVFourLwSGauss--\SizeVFourLwSResid\%) may be
+closer to B2's true size.
+Size above nominal inflates false rejections. (ii)~The intervals for $\Delta$
+and $\ell$ are approximate, because both influence series are built from
+squared returns and have heavy tails: for $\Delta$, a Hill index near 2 on
+development data, \BOneHillInflDeltaMin--\BOneHillInflDeltaMax{} in the B1
+evaluation and \BTwoHillInflDeltaMin--\BTwoHillInflDeltaMax{} in B2. In
+Study H the GMV returns have Hill indices \HFortyHillMin--\HFortyHillMax, so
+the squared returns may lack a finite variance and the H-b and H-c
+$p$-values are indicative.
+(iii)~Each estimation window is assumed stationary, yet the B1 market
+eigenvalue share moves between \EdaLamMin{} and \EdaLamMax{} over 1971--1989. $\ell$ therefore
+mixes estimation error with regime change, in the direction of
+under-prediction after volatility rises, and an R6 gap also contains the
+change in $\Sigma$ between 1971--1989 and the evaluation period; it is read
+as ``beyond the stationary, development-based prediction''. (iv)~B1 industry
+returns are positively autocorrelated at lag one (median \EdaLagOne).
+Contrasts and $\ell$ are daily and internally consistent, but annualised
+volatilities ($\sqrt{252}$ times daily) understate longer-horizon risk, and
+no multi-period risk claim is made.
+
+\paragraph{B2 data.} (i)~The directory lists only products alive in
+November 2026, so closures since 2016 are absent. This survivor selection
+removes blow-ups, which biases B2's $\ell$ towards calibration and B2's
+variances downwards; contrasts between estimators are less affected.
+(ii)~The short-bond block dominates the B2 GMV portfolio (net weight
+\BTwoBondMin--\BTwoBondMax{} on \BTwoLowVolN{} products under S, LW and QIS at
+the end of the warm-up), so B2 measures estimator behaviour in a universe
+with very heterogeneous scales. (iii)~Bid--ask bounce inflates the daily
+variance of the low-volatility funds and penalises each strategy roughly in
+proportion to its weight there; LW holds less of that block than S, LWZ and
+SPEC, so bounce can favour LW in B2's daily contrasts. The LWZ reading rule
+is the guard; a weekly-horizon contrast was not added. (iv)~A near-duplicate
+left in the universe adds a near-null direction that the sample GMV exploits,
+which flatters shrinkage in contrasts with S; the 0.95 threshold was not
+varied. (v)~The trading-activity rules use activity over 2016--2026, never
+returns; restricted to the warm-up they would exclude fewer products.
+(vi)~The covariance is fitted on returns up to the decision close and the
+portfolio trades at that close; with B2 closes up to 60 minutes old, this can
+understate forecast errors on crash days for stale products.
+
+\paragraph{Study H data.} (i)~Before July 1962 the CRSP data behind the
+industry portfolios cover the NYSE only, so the early industries hold fewer
+and larger firms, and eight of the 40 have a median of two to four firms over
+1926--1971, close to single stocks (H32 drops them). (ii)~The panel keeps the
+industries that are complete over the whole span, a selection on data
+availability, not on returns. (iii)~One return spans the 12-day bank closure
+of March 1933, Saturday half-sessions are not adjusted, and before 1952 a
+252-session window covers about ten months; daily statistics remain well
+defined, but annualised volatilities are descriptive. (iv)~The period
+includes the 1929--33 regime, much more volatile than the B1 development data
+on which the size evidence was measured.
+
+\paragraph{Data considered and not used.} Considered after the Study B evaluation and not run,
+with the reason: extending B1 to 2025--2026 (about 440 sessions give an
+interval half-width near 0.08 for the LW$-$S contrast, larger than the B1
+estimate, and the current French vintage recomputes the whole history from a
+new CRSP format); the French developed-region daily portfolios (25 size and
+book-to-market portfolios per region, where small-universe backtests are
+expected to be inconclusive, with holiday returns that reflect exchange rates
+only); the 100-portfolio sets used as a robustness check by
+\citet{ledoitwolf2017rfs} (the same CRSP stocks and days as B1, so not
+independent evidence); free country index data (asynchronous closes, or terms
+that forbid storage); and individual stocks (no free point-in-time
+constituent lists).
+
+\paragraph{Scope.} Calibration is assessed on the second moment only.
+Nothing here concerns returns, Sharpe ratios or investor utility, and no
+result is investment advice.
