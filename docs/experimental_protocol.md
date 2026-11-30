@@ -2,7 +2,9 @@
 
 Version 1.0 (2026-11-13), with dated amendments A1–A7. Freeze points:
 simulation freeze `sf-2026-11-14`, empirical freeze `ef-2026-11-14` and
-Study H freeze `hf-2026-11-14`.
+Study H freeze `hf-2026-11-14`. Tags and commits cited here refer to the
+working repository; the SHA-256 hashes of every code file in each run
+manifest identify the code that was run.
 Definitions and the inference procedures are in the
 [report](../reports/paper/main.pdf) (Sections 2 and 5).
 This is an internal prospective specification, not a public preregistration.

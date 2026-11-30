@@ -76,10 +76,11 @@ criteria:
   heavy tails it falls short.
 - **Industry data, 1990–2024: shrinkage helps slightly; long-only makes the
   estimators equivalent.** Without constraints, LW has about 6% lower
-  variance than S (Holm p = 0.005); long-only, all estimators give about
-  12.4% annual volatility against 17.7% for equal weights. All four tested
-  risk forecasts under-predict: at n = 252, the realised second moment is 1.3
-  to 2.5 times the forecast.
+  variance than S (Holm p = 0.005); long-only, the tested contrasts are
+  equivalent within 0.05 in log variance, with about 12.4% annual
+  volatility against 17.7% for equal weights. All four tested risk forecasts
+  under-predict: at n = 252, the realised second moment is 1.3 to 2.5 times
+  the forecast.
 - **Holdout, 1928–1971: the under-prediction replicates**, including the
   part that iid Gaussian theory does not explain (ℓ = 0.373 for SC, Holm
   p = 0.003), although without the crisis years the interval includes zero.
